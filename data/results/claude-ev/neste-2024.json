@@ -1,0 +1,390 @@
+{
+  "id": "neste-2024",
+  "issuer": "Neste Oyj",
+  "type": "Corporate",
+  "sector": "Renewable fuels",
+  "country": "Finland",
+  "lens": "In the news",
+  "framework": "https://www.neste.com/files/pdf/7HhFnc8wCZ4wCbKmroWeAd-Neste_Green_Finance_Framework_2024.pdf",
+  "framework_year": 2024,
+  "spo": null,
+  "news": {
+    "headline": "Top green jet fuel producer linked to suspect waste-oil supply chain",
+    "publisher": "Climate Home News",
+    "date": "2026-03-23",
+    "url": "https://www.climatechangenews.com/2026/03/23/top-green-jet-fuel-producer-linked-to-suspect-waste-oil-supply-chain/",
+    "summary": "Climate Home News and SVT reported that Neste's largest Malaysian used-cooking-oil supplier accepted fresh palm oil during a waste-oil collection drive, raising questions about the waste-based feedstock claims behind its fuels."
+  },
+  "pages": 19,
+  "truncated": false,
+  "judgement": {
+    "backend": "claude",
+    "model": "claude-sonnet-5-5",
+    "answers": {
+      "uop_categories": 0.97,
+      "uop_eligibility_criteria": 0.6,
+      "uop_objectives": 0.95,
+      "uop_refinancing": 0.97,
+      "uop_exclusions": 0.95,
+      "pes_process": 0.97,
+      "pes_committee": 0.97,
+      "pes_es_risk": 0.75,
+      "pes_strategy_link": 0.97,
+      "mop_tracking": 0.97,
+      "mop_unallocated": 0.96,
+      "mop_verification": 0.95,
+      "rep_allocation": 0.93,
+      "rep_impact": 0.96,
+      "rep_methodology": 0.85,
+      "ext_spo": 0.97,
+      "ext_taxonomy": 0.95,
+      "risk_fossil": 0.05,
+      "risk_vague_categories": 0.05,
+      "risk_general_budget": 0.04
+    },
+    "seconds": 11.012181291007437,
+    "input_tokens": 57788,
+    "output_tokens": 1241,
+    "cost_usd": 0.191979
+  },
+  "evidence": {
+    "uop_categories": {
+      "page": 15,
+      "quote": "ICMA Green Project Category: Eco-efficient and circular economy adapted products, production technologies and processes",
+      "verified": true
+    },
+    "uop_eligibility_criteria": {
+      "page": 15,
+      "quote": "All Neste\u2019s renewable production refineries are International Sustainability & Carbon Certification (ISCC) certified or approved by the U.S. Environmental Protection Agency (EPA).",
+      "verified": true
+    },
+    "uop_objectives": {
+      "page": 15,
+      "quote": "Substantial Contribution\nto Environmental\nObjective:\n\nClimate Change Mitigation",
+      "verified": true
+    },
+    "uop_refinancing": {
+      "page": 15,
+      "quote": "Refinancing is defined as allocating proceeds to Eligible Assets and Projects with a look back period between\n12\u201336 months prior to any green debt issuance.",
+      "verified": true
+    },
+    "uop_exclusions": {
+      "page": 15,
+      "quote": "This framework excludes funding activities that relate to\nfossil fuel refining or fossil-based feedstocks",
+      "verified": true
+    },
+    "pes_process": {
+      "page": 16,
+      "quote": "The GFC verifies the eligibility of the potential Assets\nand Projects and makes the final approval",
+      "verified": true
+    },
+    "pes_committee": {
+      "page": 16,
+      "quote": "The GFC is made up of members\nfrom management, treasury, and sustainability.",
+      "verified": true
+    },
+    "pes_es_risk": {
+      "page": 16,
+      "quote": "The principles are also front-end-loading sustainability topics such\nas climate, biodiversity, human and labor rights.",
+      "verified": true
+    },
+    "pes_strategy_link": {
+      "page": 14,
+      "quote": "This Framework has been\ndeveloped as an extension of Neste\u2019s sustainability work",
+      "verified": true
+    },
+    "mop_tracking": {
+      "page": 16,
+      "quote": "Neste will maintain a Green Debt Register in relation to\nGreen Debt Instrument issued by Neste",
+      "verified": true
+    },
+    "mop_unallocated": {
+      "page": 16,
+      "quote": "held in cash or placed in liquid instruments such as interest-bearing securities.",
+      "verified": true
+    },
+    "mop_verification": {
+      "page": 17,
+      "quote": "Neste will engage an independent\nexternal auditor to provide a limited assurance on the\nprocesses and systems for the selection and evaluation",
+      "verified": true
+    },
+    "rep_allocation": {
+      "page": 14,
+      "quote": "Neste\nwill continue to provide an annual Green Finance Report\nuntil the maturity of any issued Green Debt Instruments.",
+      "verified": true
+    },
+    "rep_impact": {
+      "page": 17,
+      "quote": "Annual CO2 emissions avoided through the use of\nrenewable products",
+      "verified": true
+    },
+    "rep_methodology": {
+      "page": 16,
+      "quote": "The\nimpact report will, to the extent feasible, also include\na\nsection methodology, baselines, and relevant impact\nmetrics.",
+      "verified": true
+    },
+    "ext_spo": {
+      "page": 17,
+      "quote": "Neste engaged S&P Global Ratings as an external\nreviewer to provide",
+      "verified": true
+    },
+    "ext_taxonomy": {
+      "page": 14,
+      "quote": "alignment with both the ICMA Green Bond Principles\n(GBP) 2021 (with June 2022 Appendix 1)",
+      "verified": true
+    },
+    "risk_fossil": {
+      "page": 15,
+      "quote": "This framework excludes funding activities that relate to\nfossil fuel refining or fossil-based feedstocks",
+      "verified": true
+    },
+    "risk_vague_categories": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    },
+    "risk_general_budget": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    }
+  },
+  "score": {
+    "icma_alignment": 96,
+    "coverage": {
+      "Use of proceeds": 88,
+      "Project selection": 100,
+      "Management of proceeds": 100,
+      "Reporting": 100,
+      "External review": 100
+    },
+    "greenwashing_risk": "low",
+    "flags": [],
+    "gaps": [],
+    "unclear": [
+      "uop_eligibility_criteria"
+    ],
+    "rows": [
+      {
+        "id": "uop_categories",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list the specific categories of projects the proceeds can fund?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Without named categories, investors can't tell what they are financing."
+      },
+      {
+        "id": "uop_eligibility_criteria",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` give technical eligibility criteria or thresholds for its project categories?",
+        "p_yes": 0.6,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 3,
+        "why": "Thresholds are what separate a deep green project from a light one."
+      },
+      {
+        "id": "uop_objectives",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` link each project category to an environmental objective such as climate mitigation or adaptation?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Objectives make impact reporting comparable."
+      },
+      {
+        "id": "uop_refinancing",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how much of the proceeds may refinance existing projects, or set a look-back period?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Heavy refinancing means little new green activity."
+      },
+      {
+        "id": "uop_exclusions",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list activities that are excluded from financing?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "An exclusion list closes the obvious loopholes."
+      },
+      {
+        "id": "pes_process",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` describe the process used to decide which projects are eligible?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "The selection process is what investors are trusting."
+      },
+      {
+        "id": "pes_committee",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` name a committee, team or body responsible for selecting projects?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Someone has to be accountable for the green label."
+      },
+      {
+        "id": "pes_es_risk",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` explain how environmental and social risks of the funded projects are identified and managed?",
+        "p_yes": 0.75,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A green project can still do local harm."
+      },
+      {
+        "id": "pes_strategy_link",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` place the bond within the issuer's wider climate or environmental strategy or targets?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A bond that sits outside any strategy is a warning sign."
+      },
+      {
+        "id": "mop_tracking",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how the net proceeds are tracked, for example in a sub-account, sub-portfolio or register?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Tracking is what stops green money funding general spending."
+      },
+      {
+        "id": "mop_unallocated",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how proceeds not yet allocated will be held or invested?",
+        "p_yes": 0.96,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Idle proceeds should not sit in brown assets."
+      },
+      {
+        "id": "mop_verification",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` commit to an auditor or third party checking the allocation of proceeds?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Self-reported allocation is hard to rely on."
+      },
+      {
+        "id": "rep_allocation",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to regular reporting on how proceeds were allocated until fully allocated?",
+        "p_yes": 0.93,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Allocation reports are the minimum investors should expect."
+      },
+      {
+        "id": "rep_impact",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to reporting environmental impact using named indicators?",
+        "p_yes": 0.96,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Impact metrics are how the green claim gets tested."
+      },
+      {
+        "id": "rep_methodology",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` say it will disclose the methodology and assumptions behind its impact figures?",
+        "p_yes": 0.85,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Impact numbers without method can't be compared."
+      },
+      {
+        "id": "ext_spo",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` say it has been, or will be, reviewed by an external reviewer before issuance?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A second-party opinion is the market norm."
+      },
+      {
+        "id": "ext_taxonomy",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` reference a green taxonomy or standard, such as the EU Taxonomy or the Climate Bonds Standard?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Taxonomy alignment makes the green claim checkable."
+      },
+      {
+        "id": "risk_fossil",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Do any eligible categories in `framework` include fossil fuel assets, such as gas power, gas infrastructure or more efficient fossil plants?",
+        "p_yes": 0.05,
+        "answer": "no",
+        "status": "clear",
+        "weight": 4,
+        "why": "Fossil assets in a green bond are the most common greenwashing complaint."
+      },
+      {
+        "id": "risk_vague_categories",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` include a broad catch-all category, such as 'other projects with environmental benefits'?",
+        "p_yes": 0.05,
+        "answer": "no",
+        "status": "clear",
+        "weight": 2,
+        "why": "Catch-all categories let proceeds drift."
+      },
+      {
+        "id": "risk_general_budget",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` allow proceeds to fund general budget items, tax expenditures or subsidies rather than identifiable projects?",
+        "p_yes": 0.04,
+        "answer": "no",
+        "status": "clear",
+        "weight": 2,
+        "why": "Tax expenditures are hard to trace and hard to measure."
+      }
+    ]
+  }
+}

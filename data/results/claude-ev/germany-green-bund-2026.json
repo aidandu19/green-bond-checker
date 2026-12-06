@@ -1,0 +1,389 @@
+{
+  "id": "germany-green-bund-2026",
+  "issuer": "Federal Republic of Germany (Finanzagentur)",
+  "type": "Sovereign",
+  "sector": "Sovereign",
+  "country": "Germany",
+  "lens": "Global benchmarks",
+  "framework": "https://www.deutsche-finanzagentur.de/fileadmin/user_upload/Institutionelle-investoren/green/GreenBondFramework_Germany_2026.pdf",
+  "framework_year": 2026,
+  "spo": "https://www.deutsche-finanzagentur.de/fileadmin/user_upload/Institutionelle-investoren/green/SPO_Framework_2026.pdf",
+  "pages": 28,
+  "truncated": false,
+  "judgement": {
+    "backend": "claude",
+    "model": "claude-sonnet-5-5",
+    "answers": {
+      "uop_categories": 0.99,
+      "uop_eligibility_criteria": 0.15,
+      "uop_objectives": 0.97,
+      "uop_refinancing": 0.97,
+      "uop_exclusions": 0.99,
+      "pes_process": 0.98,
+      "pes_committee": 0.98,
+      "pes_es_risk": 0.93,
+      "pes_strategy_link": 0.99,
+      "mop_tracking": 0.2,
+      "mop_unallocated": 0.05,
+      "mop_verification": 0.93,
+      "rep_allocation": 0.97,
+      "rep_impact": 0.93,
+      "rep_methodology": 0.95,
+      "ext_spo": 0.98,
+      "ext_taxonomy": 0.99,
+      "risk_fossil": 0.06,
+      "risk_vague_categories": 0.4,
+      "risk_general_budget": 0.95
+    },
+    "seconds": 10.42605295800604,
+    "input_tokens": 318979,
+    "output_tokens": 1417,
+    "cost_usd": 0.978192
+  },
+  "evidence": {
+    "uop_categories": {
+      "page": 14,
+      "quote": "eligible green expenditures can be mapped to five overarching expenditure categories (\u201cgreen sectors\u201d; see Figure 4).",
+      "verified": true
+    },
+    "uop_eligibility_criteria": {
+      "page": 17,
+      "quote": "The examples given for eligible green expenditures are not exhaustive.",
+      "verified": true
+    },
+    "uop_objectives": {
+      "page": 15,
+      "quote": "Environmental objectives and examples of economic activities according to the Taxonomy Regulation",
+      "verified": true
+    },
+    "uop_refinancing": {
+      "page": 19,
+      "quote": "Green German Federal Securities issued in a calendar year (issuance year n)23 are allocated to eligible green expenditures of the immediately preceding calendar year (fiscal year n-1).",
+      "verified": true
+    },
+    "uop_exclusions": {
+      "page": 14,
+      "quote": "expenditures that are materially related to nuclear energy and expenditures for activities directly related to the exploration, extraction, promotion, manufacturing, distribution, refining, transport and storage of fossil fuels are excluded.",
+      "verified": true
+    },
+    "pes_process": {
+      "page": 18,
+      "quote": "The federal government selects eligible green expenditures for Green German Federal Securities from the budget items in the federal budget and special funds.",
+      "verified": true
+    },
+    "pes_committee": {
+      "page": 10,
+      "quote": "The ministries represented in the IMWG make fundamental decisions regarding Green German Federal Securities. They validate the Framework and are responsible for the selection of eligible green expenditures.",
+      "verified": true
+    },
+    "pes_es_risk": {
+      "page": 22,
+      "quote": "Adverse impacts on environmental and social objectives are prevented or minimised by applicable European and national legislation, standards for climate, environmental and nature protection and social safeguards.",
+      "verified": true
+    },
+    "pes_strategy_link": {
+      "page": 6,
+      "quote": "At the national level, the German Sustainability Strategy provides the political framework for this transition.",
+      "verified": true
+    },
+    "mop_tracking": {
+      "page": 19,
+      "quote": "proceeds from issuances are deployed within Germany\u2019s unified debt management, with a virtual allocation of the nominal value to eligible green expenditures.",
+      "verified": true
+    },
+    "mop_unallocated": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    },
+    "mop_verification": {
+      "page": 24,
+      "quote": "Germany appoints an external entity to conduct an annual review on the alignment of eligible green expenditures with the Green Bond Framework and their clear environmental benefits.",
+      "verified": true
+    },
+    "rep_allocation": {
+      "page": 19,
+      "quote": "Reporting will be provided annually, until full allocation, and always covers all Green German Federal Securities issued in a calendar year and the allocated eligible green expenditures.",
+      "verified": true
+    },
+    "rep_impact": {
+      "page": 20,
+      "quote": "The Impact Report will include relevant impact indicators (for example, avoided CO2 emissions) and/or performance indicators (for example, total number of projects)",
+      "verified": true
+    },
+    "rep_methodology": {
+      "page": 20,
+      "quote": "will describe the methodology used to calculate or evaluate the impact indicators, including assumptions and limitations.",
+      "verified": false
+    },
+    "ext_spo": {
+      "page": 24,
+      "quote": "The Federal Republic of Germany appointed Sustainable Fitch to provide a Second Party Opinion (SPO) on this Framework.",
+      "verified": true
+    },
+    "ext_taxonomy": {
+      "page": 12,
+      "quote": "The updated Framework takes into account, where possible, the criteria of the EU Taxonomy for environmentally sustainable economic activities.",
+      "verified": true
+    },
+    "risk_fossil": {
+      "page": 14,
+      "quote": "expenditures for activities directly related to the exploration, extraction, promotion, manufacturing, distribution, refining, transport and storage of fossil fuels are excluded.",
+      "verified": true
+    },
+    "risk_vague_categories": {
+      "page": 17,
+      "quote": "Other expenditures in the federal budget that contribute to the central areas of action of Germany\u2019s climate, environmental and nature protection policy",
+      "verified": true
+    },
+    "risk_general_budget": {
+      "page": 13,
+      "quote": "loans, subsidies or other monetary benefits to households, companies, institutions or regional or local authorities, and",
+      "verified": true
+    }
+  },
+  "score": {
+    "icma_alignment": 81,
+    "coverage": {
+      "Use of proceeds": 75,
+      "Project selection": 100,
+      "Management of proceeds": 33,
+      "Reporting": 100,
+      "External review": 100
+    },
+    "greenwashing_risk": "medium",
+    "flags": [
+      "risk_general_budget"
+    ],
+    "gaps": [
+      "uop_eligibility_criteria",
+      "mop_tracking",
+      "mop_unallocated"
+    ],
+    "unclear": [
+      "risk_vague_categories"
+    ],
+    "rows": [
+      {
+        "id": "uop_categories",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list the specific categories of projects the proceeds can fund?",
+        "p_yes": 0.99,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Without named categories, investors can't tell what they are financing."
+      },
+      {
+        "id": "uop_eligibility_criteria",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` give technical eligibility criteria or thresholds for its project categories?",
+        "p_yes": 0.15,
+        "answer": "no",
+        "status": "missing",
+        "weight": 3,
+        "why": "Thresholds are what separate a deep green project from a light one."
+      },
+      {
+        "id": "uop_objectives",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` link each project category to an environmental objective such as climate mitigation or adaptation?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Objectives make impact reporting comparable."
+      },
+      {
+        "id": "uop_refinancing",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how much of the proceeds may refinance existing projects, or set a look-back period?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Heavy refinancing means little new green activity."
+      },
+      {
+        "id": "uop_exclusions",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list activities that are excluded from financing?",
+        "p_yes": 0.99,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "An exclusion list closes the obvious loopholes."
+      },
+      {
+        "id": "pes_process",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` describe the process used to decide which projects are eligible?",
+        "p_yes": 0.98,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "The selection process is what investors are trusting."
+      },
+      {
+        "id": "pes_committee",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` name a committee, team or body responsible for selecting projects?",
+        "p_yes": 0.98,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Someone has to be accountable for the green label."
+      },
+      {
+        "id": "pes_es_risk",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` explain how environmental and social risks of the funded projects are identified and managed?",
+        "p_yes": 0.93,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A green project can still do local harm."
+      },
+      {
+        "id": "pes_strategy_link",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` place the bond within the issuer's wider climate or environmental strategy or targets?",
+        "p_yes": 0.99,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A bond that sits outside any strategy is a warning sign."
+      },
+      {
+        "id": "mop_tracking",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how the net proceeds are tracked, for example in a sub-account, sub-portfolio or register?",
+        "p_yes": 0.2,
+        "answer": "no",
+        "status": "missing",
+        "weight": 3,
+        "why": "Tracking is what stops green money funding general spending."
+      },
+      {
+        "id": "mop_unallocated",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how proceeds not yet allocated will be held or invested?",
+        "p_yes": 0.05,
+        "answer": "no",
+        "status": "missing",
+        "weight": 1,
+        "why": "Idle proceeds should not sit in brown assets."
+      },
+      {
+        "id": "mop_verification",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` commit to an auditor or third party checking the allocation of proceeds?",
+        "p_yes": 0.93,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Self-reported allocation is hard to rely on."
+      },
+      {
+        "id": "rep_allocation",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to regular reporting on how proceeds were allocated until fully allocated?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Allocation reports are the minimum investors should expect."
+      },
+      {
+        "id": "rep_impact",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to reporting environmental impact using named indicators?",
+        "p_yes": 0.93,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Impact metrics are how the green claim gets tested."
+      },
+      {
+        "id": "rep_methodology",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` say it will disclose the methodology and assumptions behind its impact figures?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Impact numbers without method can't be compared."
+      },
+      {
+        "id": "ext_spo",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` say it has been, or will be, reviewed by an external reviewer before issuance?",
+        "p_yes": 0.98,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A second-party opinion is the market norm."
+      },
+      {
+        "id": "ext_taxonomy",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` reference a green taxonomy or standard, such as the EU Taxonomy or the Climate Bonds Standard?",
+        "p_yes": 0.99,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Taxonomy alignment makes the green claim checkable."
+      },
+      {
+        "id": "risk_fossil",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Do any eligible categories in `framework` include fossil fuel assets, such as gas power, gas infrastructure or more efficient fossil plants?",
+        "p_yes": 0.06,
+        "answer": "no",
+        "status": "clear",
+        "weight": 4,
+        "why": "Fossil assets in a green bond are the most common greenwashing complaint."
+      },
+      {
+        "id": "risk_vague_categories",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` include a broad catch-all category, such as 'other projects with environmental benefits'?",
+        "p_yes": 0.4,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 2,
+        "why": "Catch-all categories let proceeds drift."
+      },
+      {
+        "id": "risk_general_budget",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` allow proceeds to fund general budget items, tax expenditures or subsidies rather than identifiable projects?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "flag",
+        "weight": 2,
+        "why": "Tax expenditures are hard to trace and hard to measure."
+      }
+    ]
+  }
+}

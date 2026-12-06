@@ -1,0 +1,20 @@
+{
+  "id": "enbridge-2021",
+  "issuer": "Enbridge Inc.",
+  "type": "Corporate",
+  "sector": "Oil and gas pipelines",
+  "country": "Canada",
+  "lens": "In the news",
+  "framework": "https://www.enbridge.com/~/media/Enb/Documents/Reports/Sustainability%20Report%202020/SLB-Framework_2021_FINAL.pdf",
+  "framework_year": 2021,
+  "spo": "https://www.iss-corporate.com/file/documents/spo/spo-20210617-enbridge.pdf",
+  "news": {
+    "headline": "Royal Bank of Canada accused of \"greenwashing\" over pipeline company loan",
+    "publisher": "Global Trade Review",
+    "date": "2021-09-29",
+    "url": "https://www.gtreview.com/news/sustainability/royal-bank-of-canada-accused-of-greenwashing-over-pipeline-company-loan/",
+    "summary": "Global Trade Review reported that campaign group Stand.Earth accused RBC and other Canadian banks of greenwashing for backing Enbridge's US$1.2bn sustainability-linked bond, arguing its targets were weak."
+  },
+  "pages": 21,
+  "out_of_scope": "sustainability-linked"
+}

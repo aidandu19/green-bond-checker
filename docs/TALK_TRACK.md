@@ -1,11 +1,13 @@
 # Talk track (about two minutes)
 
-**The problem.** Every green bond comes with a framework that says what the money will fund and how it will be reported. Investors are supposed to read them; most rely on the second-party opinion, which the issuer pays for.
+**The problem.** Every green bond comes with a framework that says what the money will fund. Investors are meant to read them. Most rely on the second-party opinion instead, which the issuer pays for.
 
-**What I built.** A checker that reads the framework against the ICMA Green Bond Principles, the standard nearly every issuer claims, plus the classic greenwashing risks like gas in the eligible categories. Twenty yes/no questions, each with a probability, turned into a scorecard by plain rules.
+**What I built.** A checker that reads a framework against the ICMA Green Bond Principles and three patterns investors question, such as gas in the eligible categories. Twenty yes/no questions. Every answer cites a page and a sentence, and code checks that sentence is really in the PDF. I ran it over 85 frameworks: New York and US issuers, South African and African issuers, sovereign and development-bank benchmarks, and issuers that have been in the news.
 
-**The design choice I'd defend.** I separate "is it complete" from "is it risky". A framework can tick every ICMA box and still finance gas, and a single score would hide that.
+**Proof it works.** On the UK green gilts it reached the same main point as the paid reviewer, on its own: no measurable threshold for what counts as eligible spending.
 
-**What surprised me.** Where it disagreed with the paid reviewer. On Alphabet, the opinion says the company handles environmental and social risks well, but the framework itself never says how. The reviewer was grading the company; the checker grades the commitment. On the UK it agreed with the reviewer that there's no measurable threshold for energy efficiency spending, and it flagged that green gilt money can fund tax reliefs, which is hard to trace.
+**The design choice I'd defend.** It never says "greenwashing". It says "this framework allows X, here is the page", and the reader decides. Same with what it refuses: sustainability-linked frameworks and image-only PDFs are listed, not scored, because a low score for a document it couldn't read would be a false finding.
 
-**Next.** More African issuers, page-level evidence for every answer, and an alert when an issuer's annual report drifts from its framework.
+**What surprised me.** Two things. First, the issuers with the worst press mostly have clean frameworks. Six of them don't use green bonds at all; they use sustainability-linked bonds, where the money can go anywhere. The controversy sits outside the document. Second, the two frameworks that do allow fossil assets aren't the usual suspects: South Africa's IDC allows renewables built to power fossil fuel activities, and the EIB allows co-firing plants that run on gas alongside renewables.
+
+**What I'd do next.** Read allocation reports against the framework, to test what was actually financed. And split one question that turned out to be three, which I found by checking a Swedish quote that read like the opposite of its flag.

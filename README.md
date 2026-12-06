@@ -1,18 +1,29 @@
 # Green Bond Claim Checker
 
-**Reads a green bond framework the way a second-party-opinion reviewer does: twenty yes/no checks against the ICMA Green Bond Principles and the usual greenwashing risks, turned into a scorecard in plain code.**
+**Reads green bond frameworks the way a second-party-opinion reviewer does, at scale: 100 frameworks, 2,247 pages, twenty yes/no checks each against the ICMA Green Bond Principles. Every answer cites the page and sentence behind it, and code confirms the sentence is really in the PDF.**
 
-Why it matters: green bond issuance runs to hundreds of billions a year, and every deal comes with a framework that investors are meant to read and few have time to. Second-party opinions are paid for by the issuer. A fast, transparent first read lets an investor see in a minute which frameworks are thin on reporting, vague on use of proceeds, or quietly fund gas.
+![Tour of the explorer](docs/img/tour.gif)
 
-![Scorecards for Alphabet, Kenya and the UK](docs/img/scorecards.png)
+Green bond frameworks say what the money can fund. Investors are meant to read them; most rely on a second-party opinion the issuer paid for. This tool gives a fast, transparent first read and shows which frameworks deserve a second look, and why, with the quote to prove it.
 
-## First results (Claude backend, Dec 2026)
+## Findings (Dec 2026, Claude backend)
 
-- **All three frameworks score 84 to 89 on ICMA alignment**, which matches the market's view that they are mainstream, well-structured frameworks. The useful output is the gaps.
-- **Agrees with the paid reviewer on the UK.** The checker flags that the UK framework sets no measurable eligibility thresholds. The UK's second-party opinion makes the same point about energy efficiency ("there is not a specific savings threshold"). It also flags that proceeds can fund tax reliefs and subsidies, which sets the UK's greenwashing risk to medium.
-- **Disagrees with the paid reviewer on Alphabet.** The checker finds no description of how environmental and social risks of funded projects are managed in the framework. Sustainalytics calls Alphabet "well positioned" on those risks, but that judgment rests on company-wide policies rather than the framework text. Both can be right, and that's exactly the distinction an investor should see.
-- **Kenya's** gaps are the absence of measurable thresholds and of an exclusion list.
-- **Stable.** A repeat run gave the same gaps and flags, with alignment scores moving by at most 2 points.
+- **Same call as the paid reviewer on UK green gilts.** Working on its own, the checker found the UK framework sets no measurable eligibility thresholds. S&P's second-party opinion on the same document makes the same point.
+- **Three frameworks allow fossil assets, and they are not the usual suspects.** South Africa's IDC allows renewable projects built to power fossil fuel activities. The EIB allows co-firing plants that run on natural gas alongside renewables, if an emissions threshold is met. ČEZ allows gas-fired generation, in line with the EU taxonomy's transitional rules. Six more are unclear on fossil eligibility and worth reading: Repsol, Snam, Barclays, Engie, Saudi Arabia and Japan's transition bonds.
+- **The most-criticised issuers mostly have clean frameworks.** Median ICMA alignment in the news lens is 91. Six of them (Eni, Enel, Enbridge, JBS, H&M, Air France-KLM) use sustainability-linked frameworks instead, where the money can go anywhere. The controversy sits outside the document, which is why the next step is reading allocation reports.
+- **Sovereigns flag on design, not misuse.** 17 of 20 sovereign frameworks let proceeds fund budget lines, subsidies or tax reliefs. No corporate framework does. That money is harder to trace, which is all the flag says.
+- **New York and US frameworks are the thinnest.** Median alignment 82, against 91 in every other lens. Most leave impact methodology and the mapping of categories to environmental objectives missing or unclear, and over half have no exclusion list.
+
+| | |
+|---|---|
+| ![Read these first](docs/img/watchlist.png) | ![IDC scorecard with cited quote](docs/img/scorecard.png) |
+| ![In the news lens](docs/img/in-the-news.png) | ![South Africa and Africa lens](docs/img/south-africa.png) |
+
+Every flag says what the framework text allows, with the page. None of it is a finding that a bond is greenwashing: frameworks set rules, and what was financed is in the allocation reports.
+
+## The explorer
+
+`site/index.html` is one static file. Four lenses (New York and US, in the news, South Africa and Africa, global benchmarks), a risk map, filters, a "read these first" list, and a scorecard for each issuer with ICMA component bars, every flag and gap with its quote and a link to the exact PDF page, the second-party opinion where one exists, and for news-lens issuers the article that put them there. The method page lists every check and every framework that was found but not scored, with the reason.
 
 ## What it checks
 
@@ -23,27 +34,29 @@ Why it matters: green bond issuance runs to hundreds of billions a year, and eve
 | Management of proceeds | Tracking account, unallocated proceeds, external verification |
 | Reporting | Allocation reports, impact metrics, impact methodology |
 | External review | Second-party opinion, taxonomy alignment |
-| Greenwashing risk | Fossil assets in eligible categories, catch-all categories, tax expenditures |
+| Risk flags | Fossil assets eligible, catch-all categories, budget lines, subsidies or tax reliefs |
 
-Every question is in [`checker/checks.py`](checker/checks.py), next to its weight and a one-line reason an investor would care.
+Every question is in [`checker/checks.py`](checker/checks.py) with its weight and a one-line reason. Scores and risk levels come from fixed rules in [`checker/score.py`](checker/score.py), never from the model.
 
-## Corpus
+## How it holds up
 
-Kenya's sovereign green bond framework, the UK's 2025 Green Financing Framework (green gilts) with its second-party opinion, and Alphabet's 2020 Sustainability Bond Framework with Sustainalytics' opinion. The opinions are the first yardstick: where the checker and a paid reviewer disagree is where the interesting findings are.
+- **Quotes check out.** 98% of 1,711 cited quotes were found in the source PDF by code. The rest are shown with a warning.
+- **It refuses what it can't read fairly.** Sustainability-linked frameworks, graphics-only PDFs and documents whose key sections are images are listed, not scored.
+- **Known weakness.** One risk question bundles budget lines, subsidies and tax reliefs; Sweden is flagged with a quote that excludes tax reliefs but allows budget spending. Splitting it is next. Scores within a few points should be read as equal: borderline answers move between runs.
 
 ## Built on
 
-The pipeline follows [ChatReport](https://github.com/EdisonNi-hku/chatreport) (Ni, Bingler, Leippold et al., 2023, Apache-2.0), which checks corporate climate reports against TCFD. This project points the same idea at bond frameworks and the ICMA principles, and swaps free-text answers for typed yes/no judgments with probabilities. [Integration with the ChatReport code is the next step.]
+The pipeline follows [ChatReport](https://github.com/EdisonNi-hku/chatreport) (Ni, Bingler, Leippold et al., 2023, Apache-2.0), which checks corporate climate reports against TCFD. This project points the same idea at bond frameworks and the ICMA principles, swaps free-text answers for typed yes/no judgments with probabilities, and adds code-verified evidence.
 
 ## Run it
 
 ```bash
 brew install poppler
-python3 scripts/fetch.py
-export TYPESAFE_API_KEY=...        # or ANTHROPIC_API_KEY
-python3 -m checker.run --backend jev
+pip install certifi
+python3 -m checker.batch --workers 4     # fetch, read and score every framework in data/sources
+python3 -m checker.explorer              # writes site/index.html
 ```
 
 Read next: [docs/DESIGN.md](docs/DESIGN.md), [docs/ITERATION_LOG.md](docs/ITERATION_LOG.md), [docs/TALK_TRACK.md](docs/TALK_TRACK.md).
 
-Frameworks and opinions are public documents from their issuers and reviewers and are not redistributed here; `scripts/fetch.py` downloads them from source. Not investment advice.
+Frameworks, opinions and articles are public documents from their publishers and are linked, not redistributed. Research demo by Aidan Du Preez, not investment advice.

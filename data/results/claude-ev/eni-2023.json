@@ -1,0 +1,20 @@
+{
+  "id": "eni-2023",
+  "issuer": "Eni S.p.A.",
+  "type": "Corporate",
+  "sector": "Oil and gas",
+  "country": "Italy",
+  "lens": "In the news",
+  "framework": "https://eni.com/content/dam/enicom/documents/ita/investor/finanza-sostenibile/Sustainability-Linked-Financing-Framework-April-2023.pdf",
+  "framework_year": 2023,
+  "spo": "https://eni.com/content/dam/enicom/documents/ita/investor/finanza-sostenibile/Second-Party-Opinion-on-Eni-s-Sustainability-Linked-Financing-Framework-April-2023.pdf",
+  "news": {
+    "headline": "How Italy's Largest Fossil Fuel Company Uses 'Green' Bonds as a Loophole to Keep Financing Hydrocarbons",
+    "publisher": "DeSmog",
+    "date": "2024-09-16",
+    "url": "https://www.desmog.com/2024/09/16/enhow-italys-largest-fossil-fuel-company-uses-green-bonds-as-a-loophole-to-keep-financing-hydrocarbons/",
+    "summary": "DeSmog reported that researchers at the Anthropocene Fixed Income Institute argued Eni's sustainability-linked bonds would do little for the climate because their targets leave out Scope 3 emissions and lean on carbon offsets."
+  },
+  "pages": 23,
+  "out_of_scope": "sustainability-linked"
+}

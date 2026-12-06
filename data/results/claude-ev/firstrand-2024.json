@@ -1,0 +1,385 @@
+{
+  "id": "firstrand-2024",
+  "issuer": "FirstRand",
+  "type": "Financial",
+  "sector": "Banking",
+  "country": "South Africa",
+  "lens": "South Africa and Africa",
+  "framework": "https://www.firstrand.co.za/media/investors/policies-and-practice/pdf/firstrand-sustainable-finance-framework-2024.pdf",
+  "framework_year": 2024,
+  "spo": "https://www.firstrand.co.za/media/investors/policies-and-practice/pdf/SPO-firstrand-sustainable-finance-framework.pdf",
+  "pages": 33,
+  "truncated": false,
+  "judgement": {
+    "backend": "claude",
+    "model": "claude-sonnet-5-5",
+    "answers": {
+      "uop_categories": 0.99,
+      "uop_eligibility_criteria": 0.98,
+      "uop_objectives": 0.93,
+      "uop_refinancing": 0.35,
+      "uop_exclusions": 0.95,
+      "pes_process": 0.93,
+      "pes_committee": 0.8,
+      "pes_es_risk": 0.98,
+      "pes_strategy_link": 0.8,
+      "mop_tracking": 0.95,
+      "mop_unallocated": 0.96,
+      "mop_verification": 0.95,
+      "rep_allocation": 0.9,
+      "rep_impact": 0.97,
+      "rep_methodology": 0.12,
+      "ext_spo": 0.96,
+      "ext_taxonomy": 0.93,
+      "risk_fossil": 0.04,
+      "risk_vague_categories": 0.1,
+      "risk_general_budget": 0.03
+    },
+    "seconds": 11.083089084015228,
+    "input_tokens": 324291,
+    "output_tokens": 1368,
+    "cost_usd": 0.993393
+  },
+  "evidence": {
+    "uop_categories": {
+      "page": 8,
+      "quote": "Renewable energy\nEnergy efficiency\nElectricity distribution networks\nClimate change adaptation\nGreen buildings\nClean and sustainable transportation\nCircular economy",
+      "verified": true
+    },
+    "uop_eligibility_criteria": {
+      "page": 16,
+      "quote": "Changes to industrial and/or manufacturing processes and/or activities that demonstrate a minimum of 20% improvement in overall energy efficiency against a baseline.",
+      "verified": true
+    },
+    "uop_objectives": {
+      "page": 14,
+      "quote": "Climate\nchange\nmitigation\n\nClimate\nchange\nadaptation\n\nSustainable\nuse of water\nand marine\nresources\n\nPollution\nprevention",
+      "verified": true
+    },
+    "uop_refinancing": {
+      "page": 26,
+      "quote": "Where the proceeds are used for refinancing,\nthe applicable lookback period will be outlined in the appropriate finance documentation.",
+      "verified": true
+    },
+    "uop_exclusions": {
+      "page": 16,
+      "quote": "Coal-, oil- or gas-related\ntechnologies will be excluded.",
+      "verified": true
+    },
+    "pes_process": {
+      "page": 26,
+      "quote": "The relevant sustainable finance team and the underlying applicable origination business team\nare jointly responsible for the initial screening of eligible assets in relation to the eligibility criteria",
+      "verified": true
+    },
+    "pes_committee": {
+      "page": 26,
+      "quote": "FirstRand\u2019s shared prosperity financial resource management committee is responsible for\napproving this framework and any amendments thereto.",
+      "verified": true
+    },
+    "pes_es_risk": {
+      "page": 5,
+      "quote": "The group\u2019s environmental and social risk assessment (ESRA) transactional due diligence process\nis integrated\ninto its credit risk governance process.",
+      "verified": true
+    },
+    "pes_strategy_link": {
+      "page": 4,
+      "quote": "This framework supports the group\u2019s financial resource allocation to achieve its\nshared prosperity ambitions by defining capital allocation opportunities to unlock\npositive impact for the societies in which the group operates.",
+      "verified": true
+    },
+    "mop_tracking": {
+      "page": 26,
+      "quote": "will be marked against an eligible asset/initiative register.",
+      "verified": true
+    },
+    "mop_unallocated": {
+      "page": 26,
+      "quote": "the unallocated proceeds will be held and/or invested in the relevant treasury\u2019s\nliquidity portfolio, in cash or in other short-term and liquid instruments",
+      "verified": true
+    },
+    "mop_verification": {
+      "page": 30,
+      "quote": "will request, on an annual basis, until full allocation,\na limited assurance report on the allocation of eligible assets to\napplicable instruments executed under this framework.",
+      "verified": true
+    },
+    "rep_allocation": {
+      "page": 27,
+      "quote": "will prepare and\npublish (as applicable) an allocation and impact report with respect to\nthe instruments executed under this framework until proceeds have\nbeen fully allocated",
+      "verified": true
+    },
+    "rep_impact": {
+      "page": 28,
+      "quote": "Estimated annual GHG emission reduction (tonsCO2e/year)",
+      "verified": true
+    },
+    "rep_methodology": {
+      "page": 27,
+      "quote": "Impact will be calculated and disclosed on actual, expected or estimated basis.",
+      "verified": true
+    },
+    "ext_spo": {
+      "page": 30,
+      "quote": "This framework has been reviewed by S&P, an independent party\nwith experience and a track record in issuing second-party\nopinions (SPOs).",
+      "verified": true
+    },
+    "ext_taxonomy": {
+      "page": 3,
+      "quote": "Green Bond Principles (with June 2022 Appendix I) (ICMA, 2021a);",
+      "verified": true
+    },
+    "risk_fossil": {
+      "page": 16,
+      "quote": "Coal-, oil- or gas-related\ntechnologies will be excluded.",
+      "verified": true
+    },
+    "risk_vague_categories": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    },
+    "risk_general_budget": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    }
+  },
+  "score": {
+    "icma_alignment": 95,
+    "coverage": {
+      "Use of proceeds": 92,
+      "Project selection": 100,
+      "Management of proceeds": 100,
+      "Reporting": 86,
+      "External review": 100
+    },
+    "greenwashing_risk": "low",
+    "flags": [],
+    "gaps": [
+      "rep_methodology"
+    ],
+    "unclear": [
+      "uop_refinancing"
+    ],
+    "rows": [
+      {
+        "id": "uop_categories",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list the specific categories of projects the proceeds can fund?",
+        "p_yes": 0.99,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Without named categories, investors can't tell what they are financing."
+      },
+      {
+        "id": "uop_eligibility_criteria",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` give technical eligibility criteria or thresholds for its project categories?",
+        "p_yes": 0.98,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Thresholds are what separate a deep green project from a light one."
+      },
+      {
+        "id": "uop_objectives",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` link each project category to an environmental objective such as climate mitigation or adaptation?",
+        "p_yes": 0.93,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Objectives make impact reporting comparable."
+      },
+      {
+        "id": "uop_refinancing",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how much of the proceeds may refinance existing projects, or set a look-back period?",
+        "p_yes": 0.35,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 2,
+        "why": "Heavy refinancing means little new green activity."
+      },
+      {
+        "id": "uop_exclusions",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list activities that are excluded from financing?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "An exclusion list closes the obvious loopholes."
+      },
+      {
+        "id": "pes_process",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` describe the process used to decide which projects are eligible?",
+        "p_yes": 0.93,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "The selection process is what investors are trusting."
+      },
+      {
+        "id": "pes_committee",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` name a committee, team or body responsible for selecting projects?",
+        "p_yes": 0.8,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Someone has to be accountable for the green label."
+      },
+      {
+        "id": "pes_es_risk",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` explain how environmental and social risks of the funded projects are identified and managed?",
+        "p_yes": 0.98,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A green project can still do local harm."
+      },
+      {
+        "id": "pes_strategy_link",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` place the bond within the issuer's wider climate or environmental strategy or targets?",
+        "p_yes": 0.8,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A bond that sits outside any strategy is a warning sign."
+      },
+      {
+        "id": "mop_tracking",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how the net proceeds are tracked, for example in a sub-account, sub-portfolio or register?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Tracking is what stops green money funding general spending."
+      },
+      {
+        "id": "mop_unallocated",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how proceeds not yet allocated will be held or invested?",
+        "p_yes": 0.96,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Idle proceeds should not sit in brown assets."
+      },
+      {
+        "id": "mop_verification",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` commit to an auditor or third party checking the allocation of proceeds?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Self-reported allocation is hard to rely on."
+      },
+      {
+        "id": "rep_allocation",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to regular reporting on how proceeds were allocated until fully allocated?",
+        "p_yes": 0.9,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Allocation reports are the minimum investors should expect."
+      },
+      {
+        "id": "rep_impact",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to reporting environmental impact using named indicators?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Impact metrics are how the green claim gets tested."
+      },
+      {
+        "id": "rep_methodology",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` say it will disclose the methodology and assumptions behind its impact figures?",
+        "p_yes": 0.12,
+        "answer": "no",
+        "status": "missing",
+        "weight": 1,
+        "why": "Impact numbers without method can't be compared."
+      },
+      {
+        "id": "ext_spo",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` say it has been, or will be, reviewed by an external reviewer before issuance?",
+        "p_yes": 0.96,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A second-party opinion is the market norm."
+      },
+      {
+        "id": "ext_taxonomy",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` reference a green taxonomy or standard, such as the EU Taxonomy or the Climate Bonds Standard?",
+        "p_yes": 0.93,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Taxonomy alignment makes the green claim checkable."
+      },
+      {
+        "id": "risk_fossil",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Do any eligible categories in `framework` include fossil fuel assets, such as gas power, gas infrastructure or more efficient fossil plants?",
+        "p_yes": 0.04,
+        "answer": "no",
+        "status": "clear",
+        "weight": 4,
+        "why": "Fossil assets in a green bond are the most common greenwashing complaint."
+      },
+      {
+        "id": "risk_vague_categories",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` include a broad catch-all category, such as 'other projects with environmental benefits'?",
+        "p_yes": 0.1,
+        "answer": "no",
+        "status": "clear",
+        "weight": 2,
+        "why": "Catch-all categories let proceeds drift."
+      },
+      {
+        "id": "risk_general_budget",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` allow proceeds to fund general budget items, tax expenditures or subsidies rather than identifiable projects?",
+        "p_yes": 0.03,
+        "answer": "no",
+        "status": "clear",
+        "weight": 2,
+        "why": "Tax expenditures are hard to trace and hard to measure."
+      }
+    ]
+  }
+}

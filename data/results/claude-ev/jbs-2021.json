@@ -1,0 +1,20 @@
+{
+  "id": "jbs-2021",
+  "issuer": "JBS",
+  "type": "Corporate",
+  "sector": "Meat processing",
+  "country": "Brazil",
+  "lens": "In the news",
+  "framework": "https://api.mziq.com/mzfilemanager/v2/d/043a77e1-0127-4502-bc5b-21427b991b22/132dcca0-1229-2079-d213-f7e1536c7f7e?origin=1",
+  "framework_year": 2021,
+  "spo": "https://www.iss-corporate.com/file/documents/spo/spo-20210608-jbs.pdf",
+  "news": {
+    "headline": "JBS Sets Dubious Record with \u201cSustainable\u201d Bond",
+    "publisher": "Mighty Earth",
+    "date": "2021-12-01",
+    "url": "https://mightyearth.org/article/media-release-jbs-sets-dubious-record-with-sustainable-bond/",
+    "summary": "Mighty Earth argued that JBS was misusing the sustainability label because of its links to deforestation and that the bond did not require proceeds to fund sustainability projects."
+  },
+  "pages": 16,
+  "out_of_scope": "sustainability-linked"
+}

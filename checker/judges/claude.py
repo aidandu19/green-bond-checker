@@ -25,6 +25,24 @@ Questions (id: question | what yes means | what no means):
 
 Reply with one JSON object mapping each id to a probability, and nothing else."""
 
+EVIDENCE_PROMPT = """You are reviewing a green bond framework. Answer each yes/no question about the framework
+below using only what the document says.
+
+<state>
+{state}
+</state>
+
+Questions (id: question | what yes means | what no means):
+{questions}
+
+For each id give:
+- "p": the probability (0 to 1) that the answer is yes;
+- "page": the page number (from the [page N] markers) of the passage that best decides the answer, or null if
+  the answer is no because the document never addresses it;
+- "quote": an exact quote of at most 30 words copied character for character from that page, or null.
+
+Reply with one JSON object {{id: {{"p": ..., "page": ..., "quote": ...}}}} and nothing else."""
+
 
 class ClaudeJudge:
     name = "claude"
@@ -49,7 +67,7 @@ class ClaudeJudge:
         return text, u.get("input_tokens", 0), u.get("output_tokens", 0)
 
     def _cli(self, prompt: str):
-        out = subprocess.run(["claude", "-p", "--model", self.model, "--output-format", "json"],
+        out = subprocess.run(["claude", "-p", "--model", self.model, "--output-format", "json", "--tools", ""],
                              input=prompt, capture_output=True, text=True, timeout=600)
         resp = json.loads(out.stdout)
         if resp.get("is_error"):
@@ -58,15 +76,20 @@ class ClaudeJudge:
         tin = u.get("input_tokens", 0) + u.get("cache_creation_input_tokens", 0) + u.get("cache_read_input_tokens", 0)
         return resp["result"], tin, u.get("output_tokens", 0)
 
-    def judge(self, state: dict, checks=CHECKS) -> Judgement:
+    def judge(self, state: dict, checks=CHECKS, evidence: bool = False) -> Judgement:
         p = self.prompt(state, checks)
+        if evidence:
+            qs = "\n".join(f"- {c.id}: {c.question} | yes: {c.true} | no: {c.false}" for c in checks)
+            p = EVIDENCE_PROMPT.format(state=json.dumps(state, indent=1), questions=qs)
         t0 = time.perf_counter()
         text, tin, tout = self._api(p) if self.key else self._cli(p)
         dt = time.perf_counter() - t0
         m = re.search(r"\{.*\}", text, re.S)
         if not m:
             raise RuntimeError(f"Claude returned no JSON: {text[:200]}")
-        answers = {k: max(0.0, min(1.0, float(v))) for k, v in json.loads(m.group(0)).items()}
+        parsed = json.loads(m.group(0))
+        ev = {k: v for k, v in parsed.items() if isinstance(v, dict)}
+        answers = {k: max(0.0, min(1.0, float(v["p"] if isinstance(v, dict) else v))) for k, v in parsed.items()}
         missing = {c.id for c in checks} - answers.keys()
         if missing:
             raise RuntimeError(f"Claude skipped checks: {sorted(missing)}")
@@ -74,4 +97,4 @@ class ClaudeJudge:
         # Through the CLI the run is billed to a subscription, so cost is an estimate at API list prices.
         return Judgement(backend="claude", model=self.model, answers=answers, seconds=dt,
                          input_tokens=tin, output_tokens=tout, cost_usd=(tin * pin + tout * pout) / 1e6,
-                         raw={"text": text})
+                         raw={"text": text, "evidence": ev})

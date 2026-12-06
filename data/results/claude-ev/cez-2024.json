@@ -1,0 +1,392 @@
+{
+  "id": "cez-2024",
+  "issuer": "CEZ Group",
+  "type": "Corporate",
+  "sector": "Utilities",
+  "country": "Czech Republic",
+  "lens": "In the news",
+  "framework": "https://cez.cz/webpublic/file/edee/2024/05/cez_framework_25.04_final.pdf",
+  "framework_year": 2024,
+  "spo": "https://www.iss-corporate.com/file/documents/spo/spo-20240510-CEZ.pdf",
+  "news": {
+    "headline": "Green Deal or greenwashing? Activists highlight problematic sponsors of major summit",
+    "publisher": "Greenpeace Czech Republic",
+    "date": "2023-09-26",
+    "url": "https://www.greenpeace.org/czech/tiskova-zprava/19443/green-deal-or-greenwashing-activists-highlight-problematic-sponsors-of-major-summit/",
+    "summary": "Greenpeace argued that CEZ's plan to keep the Bilina coal mine running to 2035 or later contradicted its environmentally friendly self-image, calling this greenwashing."
+  },
+  "pages": 31,
+  "truncated": false,
+  "judgement": {
+    "backend": "claude",
+    "model": "claude-sonnet-5-5",
+    "answers": {
+      "uop_categories": 0.99,
+      "uop_eligibility_criteria": 0.97,
+      "uop_objectives": 0.8,
+      "uop_refinancing": 0.93,
+      "uop_exclusions": 0.85,
+      "pes_process": 0.95,
+      "pes_committee": 0.97,
+      "pes_es_risk": 0.9,
+      "pes_strategy_link": 0.98,
+      "mop_tracking": 0.8,
+      "mop_unallocated": 0.97,
+      "mop_verification": 0.97,
+      "rep_allocation": 0.97,
+      "rep_impact": 0.97,
+      "rep_methodology": 0.3,
+      "ext_spo": 0.97,
+      "ext_taxonomy": 0.99,
+      "risk_fossil": 0.98,
+      "risk_vague_categories": 0.05,
+      "risk_general_budget": 0.04
+    },
+    "seconds": 11.90229358401848,
+    "input_tokens": 82263,
+    "output_tokens": 1335,
+    "cost_usd": 0.266814
+  },
+  "evidence": {
+    "uop_categories": {
+      "page": 20,
+      "quote": "Eligible green projects may include operational (opex)37, capital expenditures (capex), as well as assets so long as they align with the green eligibility criteria as defined in the table below.",
+      "verified": true
+    },
+    "uop_eligibility_criteria": {
+      "page": 22,
+      "quote": "Direct GHG emissions of the activity are lower than 270g CO2e/kWh of the output energy",
+      "verified": true
+    },
+    "uop_objectives": {
+      "page": 18,
+      "quote": "To finance and/or refinance activities that enable climate change mitigation, \u010cEZ has developed this Green Financing Framework section",
+      "verified": true
+    },
+    "uop_refinancing": {
+      "page": 20,
+      "quote": "A look-back period of 36-month is specified for operational expenditures.",
+      "verified": true
+    },
+    "uop_exclusions": {
+      "page": 25,
+      "quote": "\u010cEZ will apply exclusion criteria that prevents any coal related activities from being financed/ re-financed by green instruments",
+      "verified": true
+    },
+    "pes_process": {
+      "page": 25,
+      "quote": "responsible for ensuring that the pool of green expenditures/ projects comply with the eligibility criteria as specified in this Framework.",
+      "verified": true
+    },
+    "pes_committee": {
+      "page": 25,
+      "quote": "\u010cEZ will establish a \u2018Green Financing Working Group \u2018(GFWG), comprised of representatives from Treasury, Controlling and ESG Department",
+      "verified": true
+    },
+    "pes_es_risk": {
+      "page": 25,
+      "quote": "Defined DNSH Criteria are assessed at activity level.",
+      "verified": true
+    },
+    "pes_strategy_link": {
+      "page": 18,
+      "quote": "\u010cEZ Group\u2019s has established VISION 2030 \u2013 Clean Energy of Tomorrow, which is premised on the transformation of its generation portfolio to a lower emission one",
+      "verified": true
+    },
+    "mop_tracking": {
+      "page": 27,
+      "quote": "The GFWG will establish an \u2018Eligible Green Portfolio\u2019, selected in accordance with the criteria as specified in the use of proceeds section of this Framework.",
+      "verified": true
+    },
+    "mop_unallocated": {
+      "page": 27,
+      "quote": "Pending full allocation, any proceeds that remain unallocated will be used for short-term financing needs or temporarily invested in accordance with \u010cEZ\u2019s liquidity policy in cash or cash equivalents.",
+      "verified": true
+    },
+    "mop_verification": {
+      "page": 28,
+      "quote": "\u010cEZ will obtain independent assurance from an external third party confirming the allocation of proceeds from green finance instruments to eligible projects/ expenditures.",
+      "verified": true
+    },
+    "rep_allocation": {
+      "page": 27,
+      "quote": "\u010cEZ will publish a \u2018Green Bond Report\u2019 within one-year post issuance and update annually until full allocation or maturity.",
+      "verified": true
+    },
+    "rep_impact": {
+      "page": 28,
+      "quote": "Installed renewable energy capacity (MW)",
+      "verified": true
+    },
+    "rep_methodology": {
+      "page": 27,
+      "quote": "\u010cEZ will also endeavor to report on qualitative and quantitative impact metrics in accordance with ICMA\u2019s \u2018Harmonized Framework for Impact reporting74\u2019 (June 2023) on a best-efforts basis.",
+      "verified": true
+    },
+    "ext_spo": {
+      "page": 28,
+      "quote": "prior to issuance, \u010cEZ has appointed an external verifier to conduct an external review of its Green Financing Framework.",
+      "verified": true
+    },
+    "ext_taxonomy": {
+      "page": 18,
+      "quote": "The EU Taxonomy: The EU Taxonomy is a classification system developed by the European Commission (EC)",
+      "verified": true
+    },
+    "risk_fossil": {
+      "page": 21,
+      "quote": "Construction or operation of electricity generation facilities that produce electricity using fossil gaseous fuels",
+      "verified": true
+    },
+    "risk_vague_categories": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    },
+    "risk_general_budget": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    }
+  },
+  "score": {
+    "icma_alignment": 97,
+    "coverage": {
+      "Use of proceeds": 100,
+      "Project selection": 100,
+      "Management of proceeds": 100,
+      "Reporting": 86,
+      "External review": 100
+    },
+    "greenwashing_risk": "high",
+    "flags": [
+      "risk_fossil"
+    ],
+    "gaps": [
+      "rep_methodology"
+    ],
+    "unclear": [],
+    "rows": [
+      {
+        "id": "uop_categories",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list the specific categories of projects the proceeds can fund?",
+        "p_yes": 0.99,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Without named categories, investors can't tell what they are financing."
+      },
+      {
+        "id": "uop_eligibility_criteria",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` give technical eligibility criteria or thresholds for its project categories?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Thresholds are what separate a deep green project from a light one."
+      },
+      {
+        "id": "uop_objectives",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` link each project category to an environmental objective such as climate mitigation or adaptation?",
+        "p_yes": 0.8,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Objectives make impact reporting comparable."
+      },
+      {
+        "id": "uop_refinancing",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how much of the proceeds may refinance existing projects, or set a look-back period?",
+        "p_yes": 0.93,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Heavy refinancing means little new green activity."
+      },
+      {
+        "id": "uop_exclusions",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list activities that are excluded from financing?",
+        "p_yes": 0.85,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "An exclusion list closes the obvious loopholes."
+      },
+      {
+        "id": "pes_process",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` describe the process used to decide which projects are eligible?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "The selection process is what investors are trusting."
+      },
+      {
+        "id": "pes_committee",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` name a committee, team or body responsible for selecting projects?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Someone has to be accountable for the green label."
+      },
+      {
+        "id": "pes_es_risk",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` explain how environmental and social risks of the funded projects are identified and managed?",
+        "p_yes": 0.9,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A green project can still do local harm."
+      },
+      {
+        "id": "pes_strategy_link",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` place the bond within the issuer's wider climate or environmental strategy or targets?",
+        "p_yes": 0.98,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A bond that sits outside any strategy is a warning sign."
+      },
+      {
+        "id": "mop_tracking",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how the net proceeds are tracked, for example in a sub-account, sub-portfolio or register?",
+        "p_yes": 0.8,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Tracking is what stops green money funding general spending."
+      },
+      {
+        "id": "mop_unallocated",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how proceeds not yet allocated will be held or invested?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Idle proceeds should not sit in brown assets."
+      },
+      {
+        "id": "mop_verification",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` commit to an auditor or third party checking the allocation of proceeds?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Self-reported allocation is hard to rely on."
+      },
+      {
+        "id": "rep_allocation",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to regular reporting on how proceeds were allocated until fully allocated?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Allocation reports are the minimum investors should expect."
+      },
+      {
+        "id": "rep_impact",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to reporting environmental impact using named indicators?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Impact metrics are how the green claim gets tested."
+      },
+      {
+        "id": "rep_methodology",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` say it will disclose the methodology and assumptions behind its impact figures?",
+        "p_yes": 0.3,
+        "answer": "no",
+        "status": "missing",
+        "weight": 1,
+        "why": "Impact numbers without method can't be compared."
+      },
+      {
+        "id": "ext_spo",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` say it has been, or will be, reviewed by an external reviewer before issuance?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A second-party opinion is the market norm."
+      },
+      {
+        "id": "ext_taxonomy",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` reference a green taxonomy or standard, such as the EU Taxonomy or the Climate Bonds Standard?",
+        "p_yes": 0.99,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Taxonomy alignment makes the green claim checkable."
+      },
+      {
+        "id": "risk_fossil",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Do any eligible categories in `framework` include fossil fuel assets, such as gas power, gas infrastructure or more efficient fossil plants?",
+        "p_yes": 0.98,
+        "answer": "yes",
+        "status": "flag",
+        "weight": 4,
+        "why": "Fossil assets in a green bond are the most common greenwashing complaint."
+      },
+      {
+        "id": "risk_vague_categories",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` include a broad catch-all category, such as 'other projects with environmental benefits'?",
+        "p_yes": 0.05,
+        "answer": "no",
+        "status": "clear",
+        "weight": 2,
+        "why": "Catch-all categories let proceeds drift."
+      },
+      {
+        "id": "risk_general_budget",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` allow proceeds to fund general budget items, tax expenditures or subsidies rather than identifiable projects?",
+        "p_yes": 0.04,
+        "answer": "no",
+        "status": "clear",
+        "weight": 2,
+        "why": "Tax expenditures are hard to trace and hard to measure."
+      }
+    ]
+  }
+}

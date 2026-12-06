@@ -1,0 +1,394 @@
+{
+  "id": "adani-green-energy-2021",
+  "issuer": "Adani Green Energy",
+  "type": "Corporate",
+  "sector": "Renewable power",
+  "country": "India",
+  "lens": "In the news",
+  "framework": "https://www.adanigreenenergy.com/-/media/Project/GreenEnergy/Investor-Downloads/Green-Assurance-Report-AGEL/AGEL-Green-Financing-Framework.pdf",
+  "framework_year": 2021,
+  "spo": "https://www.adanigreenenergy.com/-/media/Project/GreenEnergy/Corporate-Governance/Others/SPO-Green-Financing-Framework.pdf",
+  "news": {
+    "headline": "Activists Ask Bondholders to Stop Funding Adani\u2019s Coal Empire",
+    "publisher": "Bloomberg",
+    "date": "2023-01-30",
+    "url": "https://www.bloomberg.com/news/articles/2023-01-30/activists-ask-bondholders-to-stop-funding-adani-s-coal-empire",
+    "summary": "Bloomberg reported that campaigners urged bond investors to shun the Adani Group, arguing that short-seller allegations undermined confidence that green bond proceeds would be adequately ringfenced."
+  },
+  "pages": 12,
+  "truncated": false,
+  "judgement": {
+    "backend": "claude",
+    "model": "claude-sonnet-5-5",
+    "answers": {
+      "uop_categories": 0.97,
+      "uop_eligibility_criteria": 0.6,
+      "uop_objectives": 0.8,
+      "uop_refinancing": 0.97,
+      "uop_exclusions": 0.85,
+      "pes_process": 0.93,
+      "pes_committee": 0.4,
+      "pes_es_risk": 0.6,
+      "pes_strategy_link": 0.95,
+      "mop_tracking": 0.75,
+      "mop_unallocated": 0.96,
+      "mop_verification": 0.95,
+      "rep_allocation": 0.95,
+      "rep_impact": 0.96,
+      "rep_methodology": 0.04,
+      "ext_spo": 0.97,
+      "ext_taxonomy": 0.9,
+      "risk_fossil": 0.04,
+      "risk_vague_categories": 0.04,
+      "risk_general_budget": 0.15
+    },
+    "seconds": 9.484201582963578,
+    "input_tokens": 307133,
+    "output_tokens": 1298,
+    "cost_usd": 0.940869
+  },
+  "evidence": {
+    "uop_categories": {
+      "page": 7,
+      "quote": "Solar projects or assets",
+      "verified": true
+    },
+    "uop_eligibility_criteria": {
+      "page": 7,
+      "quote": "Solar electricity generation facilities (expected to be onshore solar photovoltaic assets) where 100% of electricity generated from the facility is derived from solar energy resources",
+      "verified": true
+    },
+    "uop_objectives": {
+      "page": 7,
+      "quote": "under the following environmental objectives pollution prevention and control and climate change mitigation",
+      "verified": true
+    },
+    "uop_refinancing": {
+      "page": 8,
+      "quote": "there will be a maximum of 24 months look-back period between the date of issuance and the date the underlying project / asset commenced operation",
+      "verified": true
+    },
+    "uop_exclusions": {
+      "page": 8,
+      "quote": "Exclusion criteria for the use of proceeds include non-renewable power generation projects.",
+      "verified": true
+    },
+    "pes_process": {
+      "page": 8,
+      "quote": "will be evaluated and selected based on (i) AGEL Group\u2019s ESG framework, (ii) qualification of the project as a Eligible Green Project, and (iii) feasibility analysis",
+      "verified": true
+    },
+    "pes_committee": {
+      "page": 8,
+      "quote": "The Board of Directors evaluates the Eligible Green Projects",
+      "verified": true
+    },
+    "pes_es_risk": {
+      "page": 8,
+      "quote": "AGEL ensures that the project is fully in compliance with the relevant environmental and social regulations and standards.",
+      "verified": true
+    },
+    "pes_strategy_link": {
+      "page": 7,
+      "quote": "This Green Financing Framework (the \u201cFramework\u201d) is fully consistent with the Group\u2019s sustainability strategy and has been established to support its development plan in renewable energy.",
+      "verified": true
+    },
+    "mop_tracking": {
+      "page": 8,
+      "quote": "ring-fenced Escrow Accounts is expected to be created in accordance to the requirements under the relevant agreements, the proceeds of the Green Financing Instruments will be deposited in the Escrow Accounts.",
+      "verified": true
+    },
+    "mop_unallocated": {
+      "page": 9,
+      "quote": "temporary investment instruments that are cash, demand or time deposit accounts with select scheduled commercial banks in India, certificates of deposit and debt mutual funds",
+      "verified": true
+    },
+    "mop_verification": {
+      "page": 10,
+      "quote": "AGEL Group will also seek post issuance assurance from independent third party to assure the use of proceeds allocation.",
+      "verified": true
+    },
+    "rep_allocation": {
+      "page": 9,
+      "quote": "So long as AGEL Group has Green Financing Instruments outstanding, AGEL will annually report on its website:",
+      "verified": true
+    },
+    "rep_impact": {
+      "page": 9,
+      "quote": "renewable energy generated (in MWh) and carbon dioxide emission avoidance (in t CO2)",
+      "verified": true
+    },
+    "rep_methodology": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    },
+    "ext_spo": {
+      "page": 9,
+      "quote": "This Framework has been reviewed by Vigeo Eiris who provided a Second Party Opinion (the \u201cSPO\u201d)",
+      "verified": true
+    },
+    "ext_taxonomy": {
+      "page": 7,
+      "quote": "The Green Bond Principles published by the International Capital Markets Association (\u201cICMA\u201d) in 2021; and",
+      "verified": true
+    },
+    "risk_fossil": {
+      "page": 8,
+      "quote": "would not utilize the proceeds under this Framework for non-renewable energy assets",
+      "verified": true
+    },
+    "risk_vague_categories": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    },
+    "risk_general_budget": {
+      "page": 8,
+      "quote": "The funds, once released from the Escrow Accounts, will be used in accordance with ECB Guidelines to finance capital expenditure requirements, project related liabilities, or other purposes",
+      "verified": true
+    }
+  },
+  "score": {
+    "icma_alignment": 88,
+    "coverage": {
+      "Use of proceeds": 88,
+      "Project selection": 78,
+      "Management of proceeds": 100,
+      "Reporting": 86,
+      "External review": 100
+    },
+    "greenwashing_risk": "low",
+    "flags": [],
+    "gaps": [
+      "rep_methodology"
+    ],
+    "unclear": [
+      "uop_eligibility_criteria",
+      "pes_committee",
+      "pes_es_risk"
+    ],
+    "rows": [
+      {
+        "id": "uop_categories",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list the specific categories of projects the proceeds can fund?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Without named categories, investors can't tell what they are financing."
+      },
+      {
+        "id": "uop_eligibility_criteria",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` give technical eligibility criteria or thresholds for its project categories?",
+        "p_yes": 0.6,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 3,
+        "why": "Thresholds are what separate a deep green project from a light one."
+      },
+      {
+        "id": "uop_objectives",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` link each project category to an environmental objective such as climate mitigation or adaptation?",
+        "p_yes": 0.8,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Objectives make impact reporting comparable."
+      },
+      {
+        "id": "uop_refinancing",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how much of the proceeds may refinance existing projects, or set a look-back period?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Heavy refinancing means little new green activity."
+      },
+      {
+        "id": "uop_exclusions",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list activities that are excluded from financing?",
+        "p_yes": 0.85,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "An exclusion list closes the obvious loopholes."
+      },
+      {
+        "id": "pes_process",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` describe the process used to decide which projects are eligible?",
+        "p_yes": 0.93,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "The selection process is what investors are trusting."
+      },
+      {
+        "id": "pes_committee",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` name a committee, team or body responsible for selecting projects?",
+        "p_yes": 0.4,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 2,
+        "why": "Someone has to be accountable for the green label."
+      },
+      {
+        "id": "pes_es_risk",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` explain how environmental and social risks of the funded projects are identified and managed?",
+        "p_yes": 0.6,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 2,
+        "why": "A green project can still do local harm."
+      },
+      {
+        "id": "pes_strategy_link",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` place the bond within the issuer's wider climate or environmental strategy or targets?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A bond that sits outside any strategy is a warning sign."
+      },
+      {
+        "id": "mop_tracking",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how the net proceeds are tracked, for example in a sub-account, sub-portfolio or register?",
+        "p_yes": 0.75,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Tracking is what stops green money funding general spending."
+      },
+      {
+        "id": "mop_unallocated",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how proceeds not yet allocated will be held or invested?",
+        "p_yes": 0.96,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Idle proceeds should not sit in brown assets."
+      },
+      {
+        "id": "mop_verification",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` commit to an auditor or third party checking the allocation of proceeds?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Self-reported allocation is hard to rely on."
+      },
+      {
+        "id": "rep_allocation",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to regular reporting on how proceeds were allocated until fully allocated?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Allocation reports are the minimum investors should expect."
+      },
+      {
+        "id": "rep_impact",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to reporting environmental impact using named indicators?",
+        "p_yes": 0.96,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Impact metrics are how the green claim gets tested."
+      },
+      {
+        "id": "rep_methodology",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` say it will disclose the methodology and assumptions behind its impact figures?",
+        "p_yes": 0.04,
+        "answer": "no",
+        "status": "missing",
+        "weight": 1,
+        "why": "Impact numbers without method can't be compared."
+      },
+      {
+        "id": "ext_spo",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` say it has been, or will be, reviewed by an external reviewer before issuance?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A second-party opinion is the market norm."
+      },
+      {
+        "id": "ext_taxonomy",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` reference a green taxonomy or standard, such as the EU Taxonomy or the Climate Bonds Standard?",
+        "p_yes": 0.9,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Taxonomy alignment makes the green claim checkable."
+      },
+      {
+        "id": "risk_fossil",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Do any eligible categories in `framework` include fossil fuel assets, such as gas power, gas infrastructure or more efficient fossil plants?",
+        "p_yes": 0.04,
+        "answer": "no",
+        "status": "clear",
+        "weight": 4,
+        "why": "Fossil assets in a green bond are the most common greenwashing complaint."
+      },
+      {
+        "id": "risk_vague_categories",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` include a broad catch-all category, such as 'other projects with environmental benefits'?",
+        "p_yes": 0.04,
+        "answer": "no",
+        "status": "clear",
+        "weight": 2,
+        "why": "Catch-all categories let proceeds drift."
+      },
+      {
+        "id": "risk_general_budget",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` allow proceeds to fund general budget items, tax expenditures or subsidies rather than identifiable projects?",
+        "p_yes": 0.15,
+        "answer": "no",
+        "status": "clear",
+        "weight": 2,
+        "why": "Tax expenditures are hard to trace and hard to measure."
+      }
+    ]
+  }
+}

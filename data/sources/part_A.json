@@ -1,0 +1,92 @@
+[
+  {
+    "id": "eni-2023",
+    "issuer": "Eni S.p.A.",
+    "type": "Corporate",
+    "sector": "Oil and gas",
+    "country": "Italy",
+    "lens": "In the news",
+    "framework": "https://eni.com/content/dam/enicom/documents/ita/investor/finanza-sostenibile/Sustainability-Linked-Financing-Framework-April-2023.pdf",
+    "framework_year": 2023,
+    "spo": "https://eni.com/content/dam/enicom/documents/ita/investor/finanza-sostenibile/Second-Party-Opinion-on-Eni-s-Sustainability-Linked-Financing-Framework-April-2023.pdf",
+    "news": {
+      "headline": "How Italy's Largest Fossil Fuel Company Uses 'Green' Bonds as a Loophole to Keep Financing Hydrocarbons",
+      "publisher": "DeSmog",
+      "date": "2024-09-16",
+      "url": "https://www.desmog.com/2024/09/16/enhow-italys-largest-fossil-fuel-company-uses-green-bonds-as-a-loophole-to-keep-financing-hydrocarbons/",
+      "summary": "DeSmog reported that researchers at the Anthropocene Fixed Income Institute argued Eni's sustainability-linked bonds would do little for the climate because their targets leave out Scope 3 emissions and lean on carbon offsets."
+    }
+  },
+  {
+    "id": "repsol-2017",
+    "issuer": "Repsol S.A.",
+    "type": "Corporate",
+    "sector": "Oil and gas",
+    "country": "Spain",
+    "lens": "In the news",
+    "framework": "https://www.repsol.com/content/dam/repsol-corporate/es/accionistas-e-inversores/pdf/repsol-green-bond-framework.pdf",
+    "framework_year": 2017,
+    "spo": "https://www.repsol.com/content/dam/repsol-corporate/es/accionistas-e-inversores/pdf/repsol-greenbond-second-party-opinion.pdf",
+    "news": {
+      "headline": "An oil & gas bond we knew would come eventually: Repsol: Good on GBPs, not so sure on green credentials",
+      "publisher": "Climate Bonds Initiative",
+      "date": "2017-05-23",
+      "url": "https://www.climatebonds.net/news-events/blog/oil-gas-bond-knew-would-come-eventually-repsol-good-gbps-sure-green-credentials",
+      "summary": "The Climate Bonds Initiative said Repsol's refinery-efficiency green bond aligned with the Green Bond Principles but questioned its green credentials, arguing the projected emissions savings were small and the upgrades could extend refinery lifetimes."
+    }
+  },
+  {
+    "id": "enbridge-2021",
+    "issuer": "Enbridge Inc.",
+    "type": "Corporate",
+    "sector": "Oil and gas pipelines",
+    "country": "Canada",
+    "lens": "In the news",
+    "framework": "https://www.enbridge.com/~/media/Enb/Documents/Reports/Sustainability%20Report%202020/SLB-Framework_2021_FINAL.pdf",
+    "framework_year": 2021,
+    "spo": "https://www.iss-corporate.com/file/documents/spo/spo-20210617-enbridge.pdf",
+    "news": {
+      "headline": "Royal Bank of Canada accused of \"greenwashing\" over pipeline company loan",
+      "publisher": "Global Trade Review",
+      "date": "2021-09-29",
+      "url": "https://www.gtreview.com/news/sustainability/royal-bank-of-canada-accused-of-greenwashing-over-pipeline-company-loan/",
+      "summary": "Global Trade Review reported that campaign group Stand.Earth accused RBC and other Canadian banks of greenwashing for backing Enbridge's US$1.2bn sustainability-linked bond, arguing its targets were weak."
+    }
+  },
+  {
+    "id": "snam-2024",
+    "issuer": "Snam S.p.A.",
+    "type": "Corporate",
+    "sector": "Gas transmission and storage",
+    "country": "Italy",
+    "lens": "In the news",
+    "framework": "https://www.snam.it/content/dam/snam/pages-attachments/it/investor-relations/documents/sustainable-finance/2024/Sustainable_Finance_Framework_2024.pdf",
+    "framework_year": 2024,
+    "spo": "https://www.iss-corporate.com/file/documents/spo/spo-20240209_SNAM.pdf",
+    "news": {
+      "headline": "Collector of labelled debt: Snam's net-zero transition plan has much to prove",
+      "publisher": "Institute for Energy Economics and Financial Analysis (IEEFA)",
+      "date": "2025-01-27",
+      "url": "https://ieefa.org/resources/collector-labelled-debt-snams-net-zero-transition-plan-has-much-prove",
+      "summary": "IEEFA argued that much of Snam's project pipeline does not meet EU taxonomy criteria, so proceeds of its labelled debt may fund assets with a higher risk of carbon lock-in."
+    }
+  },
+  {
+    "id": "orlen-2021",
+    "issuer": "ORLEN S.A. (formerly PKN Orlen)",
+    "type": "Corporate",
+    "sector": "Oil refining and petrochemicals",
+    "country": "Poland",
+    "lens": "In the news",
+    "framework": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/sustainable-development/green-finance/documents/PKN%20ORLEN%20Green%20Finance%20Framework%20052021%20FINAL1.pdf.coredownload.pdf",
+    "framework_year": 2021,
+    "spo": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/sustainable-development/green-finance/documents/Second%20Party%20Opinion.pdf.coredownload.pdf",
+    "news": {
+      "headline": "Tracking the 'Green Eagle': Unpacking CEE's biggest oil company's promises to 'go green'",
+      "publisher": "VSquare",
+      "date": "2024-10-24",
+      "url": "https://vsquare.org/orlen-oil-green-transformation-poland-gas-usa/",
+      "summary": "VSquare reported that Orlen's 2030 green pledges, which helped draw strong investor demand for its EUR 500 million green bond, omit emissions from the fuels it sells and rely on unproven technologies such as carbon capture."
+    }
+  }
+]

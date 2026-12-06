@@ -1,0 +1,167 @@
+[
+  {
+    "id": "digital-realty-2022",
+    "issuer": "Digital Realty Trust",
+    "type": "Corporate",
+    "sector": "Data centre REIT",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://go2.digitalrealty.com/rs/087-YZJ-646/images/Digital_Realty_Green_Bond_Framework%20_June_2018.pdf",
+    "framework_year": 2022,
+    "spo": null
+  },
+  {
+    "id": "bxp-2023",
+    "issuer": "BXP (Boston Properties)",
+    "type": "Corporate",
+    "sector": "Office REIT",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://www.bxp.com/wp-content/uploads/2023/12/BXP-Green-Bond-Framework.pdf",
+    "framework_year": 2023,
+    "spo": "https://bxp.com/wp-content/uploads/2024/09/DNV_SPO_BXP_09.09.2024.pdf"
+  },
+  {
+    "id": "hasi-2024",
+    "issuer": "HASI (Hannon Armstrong)",
+    "type": "Financial",
+    "sector": "Climate investment firm",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://d1io3yog0oux5.cloudfront.net/_86e577db3f6ef7791394bd580ab6faf9/hannonarmstrong/db/2497/23736/file/HASI-Green-Bond-Framework_June-2024_fnl.pdf",
+    "framework_year": 2024,
+    "spo": null
+  },
+  {
+    "id": "visa-2020",
+    "issuer": "Visa Inc.",
+    "type": "Corporate",
+    "sector": "Payments technology",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://usa.visa.com/content/dam/VCOM/download/corporate-responsibility/green-bond-framework.pdf",
+    "framework_year": 2020,
+    "spo": "https://usa.visa.com/content/dam/VCOM/global/about-visa/documents/visa-inc-green-bond-framework-second-party-opinion.pdf"
+  },
+  {
+    "id": "freddie-mac-2024",
+    "issuer": "Freddie Mac (Multifamily)",
+    "type": "Agency",
+    "sector": "Housing finance",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://mf.freddiemac.com/docs/KG_Bond_Framework.pdf",
+    "framework_year": 2024,
+    "spo": "https://mf.freddiemac.com/docs/2nd_opinion_from_S%26P.pdf"
+  },
+  {
+    "id": "kilroy-2021",
+    "issuer": "Kilroy Realty",
+    "type": "Corporate",
+    "sector": "Office and life science REIT",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://kilroyrealty.com/wp-content/uploads/2021/06/kilroy-realty-corporation-green-bond-framework.pdf",
+    "framework_year": 2021,
+    "spo": null
+  },
+  {
+    "id": "avalonbay-2021",
+    "issuer": "AvalonBay Communities",
+    "type": "Corporate",
+    "sector": "Residential REIT",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://ims.avalonbay.com/media/Files/CorporateResponsibility/AvalonBay-Green-Bond-Framework-Aug-202-1.pdf",
+    "framework_year": 2021,
+    "spo": null
+  },
+  {
+    "id": "realty-income-2021",
+    "issuer": "Realty Income",
+    "type": "Corporate",
+    "sector": "Net lease REIT",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://www.realtyincome.com/sites/realty-income/files/realty-income/sustainability/green-financing-framework/Realty-Income-Green-Financing-Framework.pdf",
+    "framework_year": 2021,
+    "spo": "https://www.realtyincome.com/sites/realty-income/files/realty-income/sustainability/green-financing-framework/SPO-DNV-Green-Finance-Framework-Assessment.pdf"
+  },
+  {
+    "id": "healthpeak-2021",
+    "issuer": "Healthpeak Properties",
+    "type": "Corporate",
+    "sector": "Healthcare REIT",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://www.healthpeak.com/app/uploads/2021/06/Healthpeak-Green-Financing-Framework-6.25.2021.pdf",
+    "framework_year": 2021,
+    "spo": "https://www.healthpeak.com/app/uploads/2021/06/Healthpeak-Green-Financing-Framework-Second-Party-Opinion_June-2021.pdf"
+  },
+  {
+    "id": "host-hotels-2024",
+    "issuer": "Host Hotels & Resorts",
+    "type": "Corporate",
+    "sector": "Lodging REIT",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://www.hosthotels.com/-/media/HostHotels/Files/ESG-Performance/Host_Hotels_Resorts_Inc_2024_Green_Bond_Framework.pdf",
+    "framework_year": 2024,
+    "spo": "https://www.hosthotels.com/-/media/HostHotels/Files/ESG-Performance/Host_Hotels_Resorts_Inc_2024_Moodys_Second_Party_Opinion.pdf"
+  },
+  {
+    "id": "bank-windhoek-2020",
+    "issuer": "Bank Windhoek",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "Namibia",
+    "lens": "South Africa and Africa",
+    "framework": "https://www.bankwindhoek.com.na/Documents/SustainabilityFinancing/BWSustainableBondFramework.pdf",
+    "framework_year": 2020,
+    "spo": null
+  },
+  {
+    "id": "afc-2020",
+    "issuer": "Africa Finance Corporation",
+    "type": "Supranational",
+    "sector": "Infrastructure development finance",
+    "country": "Nigeria",
+    "lens": "South Africa and Africa",
+    "framework": "https://s3.eu-central-1.amazonaws.com/afc-assets/afc/AFC-Green-Bond-Framework-September-2020.pdf",
+    "framework_year": 2020,
+    "spo": "https://www.iss-corporate.com/file/documents/spo/spo-afc-20200914.pdf"
+  },
+  {
+    "id": "mcb-group-2024",
+    "issuer": "MCB Group",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "Mauritius",
+    "lens": "South Africa and Africa",
+    "framework": "https://mcbgroup.com/docs/default-source/sustainability/mcb-sustainable-finance-framework.pdf",
+    "framework_year": 2024,
+    "spo": "https://mcbgroup.com/docs/default-source/sustainability/mcb-group-sustainable-finance-framework.pdf"
+  },
+  {
+    "id": "ecobank-2021",
+    "issuer": "Ecobank Transnational Incorporated",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "Togo",
+    "lens": "South Africa and Africa",
+    "framework": "https://banktrack.org/download/sustainable_finance_framework_5",
+    "framework_year": 2021,
+    "spo": "https://banktrack.org/download/sustainable_finance_framework_eligibility_assessment"
+  },
+  {
+    "id": "boad-2021",
+    "issuer": "West African Development Bank (BOAD)",
+    "type": "Supranational",
+    "sector": "Regional development finance",
+    "country": "Togo",
+    "lens": "South Africa and Africa",
+    "framework": "https://admin.boad.org/wp-content/uploads/2025/01/BOAD-Sustainability-bond-Framework.pdf",
+    "framework_year": 2021,
+    "spo": "https://admin.boad.org/wp-content/uploads/2025/01/V.E_SPO_BOAD_EN.pdf"
+  }
+]

@@ -1,0 +1,386 @@
+{
+  "id": "mercedes-benz-green-finance-2023",
+  "issuer": "Mercedes-Benz Group",
+  "type": "Corporate",
+  "sector": "Automotive",
+  "country": "Germany",
+  "lens": "Global benchmarks",
+  "framework": "https://group.mercedes-benz.com/dokumente/investoren/refinanzierung/rating/mercedes-benz-ir-greenfinanceframework.pdf",
+  "framework_year": 2023,
+  "spo": "https://group.mercedes-benz.com/dokumente/investoren/refinanzierung/rating/mercedes-benz-ir-green-finance-2nd-opinion-cicero.pdf",
+  "pages": 25,
+  "truncated": false,
+  "judgement": {
+    "backend": "claude",
+    "model": "claude-sonnet-5-5",
+    "answers": {
+      "uop_categories": 0.97,
+      "uop_eligibility_criteria": 0.3,
+      "uop_objectives": 0.6,
+      "uop_refinancing": 0.97,
+      "uop_exclusions": 0.95,
+      "pes_process": 0.95,
+      "pes_committee": 0.97,
+      "pes_es_risk": 0.8,
+      "pes_strategy_link": 0.97,
+      "mop_tracking": 0.96,
+      "mop_unallocated": 0.85,
+      "mop_verification": 0.96,
+      "rep_allocation": 0.96,
+      "rep_impact": 0.8,
+      "rep_methodology": 0.15,
+      "ext_spo": 0.95,
+      "ext_taxonomy": 0.97,
+      "risk_fossil": 0.02,
+      "risk_vague_categories": 0.03,
+      "risk_general_budget": 0.02
+    },
+    "seconds": 10.87265541596571,
+    "input_tokens": 319077,
+    "output_tokens": 1654,
+    "cost_usd": 0.982041
+  },
+  "evidence": {
+    "uop_categories": {
+      "page": 19,
+      "quote": "The proceeds raised from the Green Finance Instruments will be allocated to the Green Bond Principles category \u201cClean Transportation\u201d.",
+      "verified": true
+    },
+    "uop_eligibility_criteria": {
+      "page": 19,
+      "quote": "Development, production and customer financing/leasing of Battery Electric Vehicles (BEV).",
+      "verified": true
+    },
+    "uop_objectives": {
+      "page": 18,
+      "quote": "The Framework has been developed to align with the substantial contribution to\nclimate change mitigation part of the technical screening criteria of the EU Taxonomy4.",
+      "verified": true
+    },
+    "uop_refinancing": {
+      "page": 19,
+      "quote": "Mercedes-Benz Group intends to allocate the proceeds of a given Green Finance\nInstrument to Eligible Assets that originated no more than three calendar years prior\nto the year of issuance",
+      "verified": true
+    },
+    "uop_exclusions": {
+      "page": 20,
+      "quote": "proceeds from Mercedes-Benz Green Finance Instruments will not be allocated, in whole or in part to finance assets related to combustion-engine vehicles or hybrid vehicles.",
+      "verified": true
+    },
+    "pes_process": {
+      "page": 20,
+      "quote": "The Project Evaluation and Selection Process ensures that the proceeds of the\nMercedes-Benz Group Green Finance Instruments are allocated to assets that meet\nthe criteria set out in the Use of Proceeds section.",
+      "verified": true
+    },
+    "pes_committee": {
+      "page": 20,
+      "quote": "the\nGroup has established a Green Finance Committee which is mandated by the Group\nSustainability Board and meets when required or as a minimum on an annual basis.",
+      "verified": true
+    },
+    "pes_es_risk": {
+      "page": 20,
+      "quote": "The evaluation and selection process of potential\nassets will include considerations around DNSH and minimum social safeguards,",
+      "verified": true
+    },
+    "pes_strategy_link": {
+      "page": 2,
+      "quote": "Mercedes-Benz has updated its Green Finance Framework as it pursues\n\u201cAmbition 2039\u201d, the goal of achieving net carbon-neutrality along the entire value\nchain in the new vehicle fleet in 2039.",
+      "verified": true
+    },
+    "mop_tracking": {
+      "page": 21,
+      "quote": "To manage the proceeds of Mercedes-Benz Group\u2019s\nGreen Financing Instruments, the Group has established a Green Financing Register.",
+      "verified": true
+    },
+    "mop_unallocated": {
+      "page": 21,
+      "quote": "proceeds will be held in line with Mercedes-Benz Group\u2019s\ngeneral liquidity guidelines until the allocation to Eligible Assets.",
+      "verified": true
+    },
+    "mop_verification": {
+      "page": 23,
+      "quote": "Mercedes-Benz Group\u2019s annual Green Finance Investor Reporting will also be subject\nto external verification by an independent auditor verifying the internal tracking\nmethod and to assess the allocation of funds.",
+      "verified": true
+    },
+    "rep_allocation": {
+      "page": 22,
+      "quote": "the Group will provide a Green Finance Investor Report on an annual basis until\nfull allocation of the proceeds, and thereafter in case of any material change to\nthe allocation.",
+      "verified": true
+    },
+    "rep_impact": {
+      "page": 22,
+      "quote": "Carbon dioxide emissions (in metric tons CO\u2082) saved over the life-cycle of the Battery Electric Vehicles\n(BEV) vs. a comparable combustion-engine vehicle.",
+      "verified": true
+    },
+    "rep_methodology": {
+      "page": 22,
+      "quote": "The Group intends to report on quantitative impact indicators where feasible and\nwhen relevant data information is available e.g., as results from Life Cycle Assessments\n(LCA).",
+      "verified": true
+    },
+    "ext_spo": {
+      "page": 23,
+      "quote": "The Group will obtain a Second Party Opinion from Cicero (S&P) who is an\nappropriate and experienced External Reviewer",
+      "verified": true
+    },
+    "ext_taxonomy": {
+      "page": 18,
+      "quote": "The Framework has been developed to align with the substantial contribution to\nclimate change mitigation part of the technical screening criteria of the EU Taxonomy4.",
+      "verified": true
+    },
+    "risk_fossil": {
+      "page": 20,
+      "quote": "proceeds from Mercedes-Benz Green Finance Instruments will not be allocated, in whole or in part to finance assets related to combustion-engine vehicles or hybrid vehicles.",
+      "verified": true
+    },
+    "risk_vague_categories": {
+      "page": 19,
+      "quote": "The proceeds raised from the Green Finance Instruments will be allocated to the\nGreen Bond Principles category \u201cClean Transportation\u201d.",
+      "verified": true
+    },
+    "risk_general_budget": {
+      "page": 19,
+      "quote": "for which the proceeds will be exclusively allocated to finance,\nin whole or in part, Eligible Assets.",
+      "verified": true
+    }
+  },
+  "score": {
+    "icma_alignment": 86,
+    "coverage": {
+      "Use of proceeds": 67,
+      "Project selection": 100,
+      "Management of proceeds": 100,
+      "Reporting": 86,
+      "External review": 100
+    },
+    "greenwashing_risk": "low",
+    "flags": [],
+    "gaps": [
+      "uop_eligibility_criteria",
+      "rep_methodology"
+    ],
+    "unclear": [
+      "uop_objectives"
+    ],
+    "rows": [
+      {
+        "id": "uop_categories",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list the specific categories of projects the proceeds can fund?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Without named categories, investors can't tell what they are financing."
+      },
+      {
+        "id": "uop_eligibility_criteria",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` give technical eligibility criteria or thresholds for its project categories?",
+        "p_yes": 0.3,
+        "answer": "no",
+        "status": "missing",
+        "weight": 3,
+        "why": "Thresholds are what separate a deep green project from a light one."
+      },
+      {
+        "id": "uop_objectives",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` link each project category to an environmental objective such as climate mitigation or adaptation?",
+        "p_yes": 0.6,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 2,
+        "why": "Objectives make impact reporting comparable."
+      },
+      {
+        "id": "uop_refinancing",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how much of the proceeds may refinance existing projects, or set a look-back period?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Heavy refinancing means little new green activity."
+      },
+      {
+        "id": "uop_exclusions",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list activities that are excluded from financing?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "An exclusion list closes the obvious loopholes."
+      },
+      {
+        "id": "pes_process",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` describe the process used to decide which projects are eligible?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "The selection process is what investors are trusting."
+      },
+      {
+        "id": "pes_committee",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` name a committee, team or body responsible for selecting projects?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Someone has to be accountable for the green label."
+      },
+      {
+        "id": "pes_es_risk",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` explain how environmental and social risks of the funded projects are identified and managed?",
+        "p_yes": 0.8,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A green project can still do local harm."
+      },
+      {
+        "id": "pes_strategy_link",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` place the bond within the issuer's wider climate or environmental strategy or targets?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A bond that sits outside any strategy is a warning sign."
+      },
+      {
+        "id": "mop_tracking",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how the net proceeds are tracked, for example in a sub-account, sub-portfolio or register?",
+        "p_yes": 0.96,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Tracking is what stops green money funding general spending."
+      },
+      {
+        "id": "mop_unallocated",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how proceeds not yet allocated will be held or invested?",
+        "p_yes": 0.85,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Idle proceeds should not sit in brown assets."
+      },
+      {
+        "id": "mop_verification",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` commit to an auditor or third party checking the allocation of proceeds?",
+        "p_yes": 0.96,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Self-reported allocation is hard to rely on."
+      },
+      {
+        "id": "rep_allocation",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to regular reporting on how proceeds were allocated until fully allocated?",
+        "p_yes": 0.96,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Allocation reports are the minimum investors should expect."
+      },
+      {
+        "id": "rep_impact",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to reporting environmental impact using named indicators?",
+        "p_yes": 0.8,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Impact metrics are how the green claim gets tested."
+      },
+      {
+        "id": "rep_methodology",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` say it will disclose the methodology and assumptions behind its impact figures?",
+        "p_yes": 0.15,
+        "answer": "no",
+        "status": "missing",
+        "weight": 1,
+        "why": "Impact numbers without method can't be compared."
+      },
+      {
+        "id": "ext_spo",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` say it has been, or will be, reviewed by an external reviewer before issuance?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A second-party opinion is the market norm."
+      },
+      {
+        "id": "ext_taxonomy",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` reference a green taxonomy or standard, such as the EU Taxonomy or the Climate Bonds Standard?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Taxonomy alignment makes the green claim checkable."
+      },
+      {
+        "id": "risk_fossil",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Do any eligible categories in `framework` include fossil fuel assets, such as gas power, gas infrastructure or more efficient fossil plants?",
+        "p_yes": 0.02,
+        "answer": "no",
+        "status": "clear",
+        "weight": 4,
+        "why": "Fossil assets in a green bond are the most common greenwashing complaint."
+      },
+      {
+        "id": "risk_vague_categories",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` include a broad catch-all category, such as 'other projects with environmental benefits'?",
+        "p_yes": 0.03,
+        "answer": "no",
+        "status": "clear",
+        "weight": 2,
+        "why": "Catch-all categories let proceeds drift."
+      },
+      {
+        "id": "risk_general_budget",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` allow proceeds to fund general budget items, tax expenditures or subsidies rather than identifiable projects?",
+        "p_yes": 0.02,
+        "answer": "no",
+        "status": "clear",
+        "weight": 2,
+        "why": "Tax expenditures are hard to trace and hard to measure."
+      }
+    ]
+  }
+}

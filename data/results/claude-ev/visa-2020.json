@@ -1,0 +1,389 @@
+{
+  "id": "visa-2020",
+  "issuer": "Visa Inc.",
+  "type": "Corporate",
+  "sector": "Payments technology",
+  "country": "US",
+  "lens": "New York and US",
+  "framework": "https://usa.visa.com/content/dam/VCOM/download/corporate-responsibility/green-bond-framework.pdf",
+  "framework_year": 2020,
+  "spo": "https://usa.visa.com/content/dam/VCOM/global/about-visa/documents/visa-inc-green-bond-framework-second-party-opinion.pdf",
+  "pages": 12,
+  "truncated": false,
+  "judgement": {
+    "backend": "claude",
+    "model": "claude-sonnet-5-5",
+    "answers": {
+      "uop_categories": 0.99,
+      "uop_eligibility_criteria": 0.97,
+      "uop_objectives": 0.1,
+      "uop_refinancing": 0.95,
+      "uop_exclusions": 0.05,
+      "pes_process": 0.8,
+      "pes_committee": 0.93,
+      "pes_es_risk": 0.04,
+      "pes_strategy_link": 0.95,
+      "mop_tracking": 0.6,
+      "mop_unallocated": 0.97,
+      "mop_verification": 0.9,
+      "rep_allocation": 0.96,
+      "rep_impact": 0.8,
+      "rep_methodology": 0.03,
+      "ext_spo": 0.9,
+      "ext_taxonomy": 0.6,
+      "risk_fossil": 0.03,
+      "risk_vague_categories": 0.15,
+      "risk_general_budget": 0.05
+    },
+    "seconds": 8.745397125021555,
+    "input_tokens": 302884,
+    "output_tokens": 1100,
+    "cost_usd": 0.925152
+  },
+  "evidence": {
+    "uop_categories": {
+      "page": 5,
+      "quote": "GBP Eligible\nProject Category\nGreen Buildings",
+      "verified": true
+    },
+    "uop_eligibility_criteria": {
+      "page": 5,
+      "quote": "LEED: Silver, Gold or\nPlatinum",
+      "verified": true
+    },
+    "uop_objectives": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    },
+    "uop_refinancing": {
+      "page": 4,
+      "quote": "with disbursements covering project expenditures during the three\nyears preceding the issue date",
+      "verified": true
+    },
+    "uop_exclusions": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    },
+    "pes_process": {
+      "page": 8,
+      "quote": "will identify and evaluate projects for eligibility based\non the criteria described in Section 4.1",
+      "verified": true
+    },
+    "pes_committee": {
+      "page": 8,
+      "quote": "The Visa Sustainability Team, with input from internal partners such as Corporate Real\nEstate, Technology, Sourcing and others",
+      "verified": true
+    },
+    "pes_es_risk": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    },
+    "pes_strategy_link": {
+      "page": 4,
+      "quote": "we aim to finance the transition to low-carbon\noperations and economy through expenditures that align with our sustainability platform.",
+      "verified": true
+    },
+    "mop_tracking": {
+      "page": 8,
+      "quote": "Visa has established an internal tracking system to monitor and account for the proceeds.",
+      "verified": true
+    },
+    "mop_unallocated": {
+      "page": 8,
+      "quote": "proceeds will be invested in\ncash or liquid securities in accordance with Visa\u2019s investment policy.",
+      "verified": true
+    },
+    "mop_verification": {
+      "page": 9,
+      "quote": "a report from an independent registered public accounting firm in respect of its\nexamination of management\u2019s assertions",
+      "verified": true
+    },
+    "rep_allocation": {
+      "page": 8,
+      "quote": "Annually, until all the proceeds have been allocated, and on a timely basis in case of material\ndevelopments, Visa will publish a Green Bond Report",
+      "verified": true
+    },
+    "rep_impact": {
+      "page": 9,
+      "quote": "expected impact metrics may include CO2e emissions\n8\n[page 9]\navoided, green buildings certified and associated increases in certified sq. footage, energy\nsavings, and water savings",
+      "verified": false
+    },
+    "rep_methodology": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    },
+    "ext_spo": {
+      "page": 9,
+      "quote": "Visa has retained an independent consultant with recognized environmental and social expertise\nto provide a Second Party Opinion (SPO)",
+      "verified": true
+    },
+    "ext_taxonomy": {
+      "page": 4,
+      "quote": "The Green Bond Principles, 2018 (\u201cGBP\u201d), as administered by the International Capital Market\nAssociation (\u201cICMA\u201d)",
+      "verified": true
+    },
+    "risk_fossil": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    },
+    "risk_vague_categories": {
+      "page": 7,
+      "quote": "Expenditures related to inspiring and\nempowering sustainable consumption by\nconsumers and other partners in the\ncommerce ecosystem.",
+      "verified": true
+    },
+    "risk_general_budget": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    }
+  },
+  "score": {
+    "icma_alignment": 76,
+    "coverage": {
+      "Use of proceeds": 67,
+      "Project selection": 78,
+      "Management of proceeds": 75,
+      "Reporting": 86,
+      "External review": 83
+    },
+    "greenwashing_risk": "low",
+    "flags": [],
+    "gaps": [
+      "uop_objectives",
+      "uop_exclusions",
+      "pes_es_risk",
+      "rep_methodology"
+    ],
+    "unclear": [
+      "mop_tracking",
+      "ext_taxonomy"
+    ],
+    "rows": [
+      {
+        "id": "uop_categories",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list the specific categories of projects the proceeds can fund?",
+        "p_yes": 0.99,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Without named categories, investors can't tell what they are financing."
+      },
+      {
+        "id": "uop_eligibility_criteria",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` give technical eligibility criteria or thresholds for its project categories?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Thresholds are what separate a deep green project from a light one."
+      },
+      {
+        "id": "uop_objectives",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` link each project category to an environmental objective such as climate mitigation or adaptation?",
+        "p_yes": 0.1,
+        "answer": "no",
+        "status": "missing",
+        "weight": 2,
+        "why": "Objectives make impact reporting comparable."
+      },
+      {
+        "id": "uop_refinancing",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how much of the proceeds may refinance existing projects, or set a look-back period?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Heavy refinancing means little new green activity."
+      },
+      {
+        "id": "uop_exclusions",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list activities that are excluded from financing?",
+        "p_yes": 0.05,
+        "answer": "no",
+        "status": "missing",
+        "weight": 2,
+        "why": "An exclusion list closes the obvious loopholes."
+      },
+      {
+        "id": "pes_process",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` describe the process used to decide which projects are eligible?",
+        "p_yes": 0.8,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "The selection process is what investors are trusting."
+      },
+      {
+        "id": "pes_committee",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` name a committee, team or body responsible for selecting projects?",
+        "p_yes": 0.93,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Someone has to be accountable for the green label."
+      },
+      {
+        "id": "pes_es_risk",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` explain how environmental and social risks of the funded projects are identified and managed?",
+        "p_yes": 0.04,
+        "answer": "no",
+        "status": "missing",
+        "weight": 2,
+        "why": "A green project can still do local harm."
+      },
+      {
+        "id": "pes_strategy_link",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` place the bond within the issuer's wider climate or environmental strategy or targets?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A bond that sits outside any strategy is a warning sign."
+      },
+      {
+        "id": "mop_tracking",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how the net proceeds are tracked, for example in a sub-account, sub-portfolio or register?",
+        "p_yes": 0.6,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 3,
+        "why": "Tracking is what stops green money funding general spending."
+      },
+      {
+        "id": "mop_unallocated",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how proceeds not yet allocated will be held or invested?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Idle proceeds should not sit in brown assets."
+      },
+      {
+        "id": "mop_verification",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` commit to an auditor or third party checking the allocation of proceeds?",
+        "p_yes": 0.9,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Self-reported allocation is hard to rely on."
+      },
+      {
+        "id": "rep_allocation",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to regular reporting on how proceeds were allocated until fully allocated?",
+        "p_yes": 0.96,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Allocation reports are the minimum investors should expect."
+      },
+      {
+        "id": "rep_impact",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to reporting environmental impact using named indicators?",
+        "p_yes": 0.8,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Impact metrics are how the green claim gets tested."
+      },
+      {
+        "id": "rep_methodology",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` say it will disclose the methodology and assumptions behind its impact figures?",
+        "p_yes": 0.03,
+        "answer": "no",
+        "status": "missing",
+        "weight": 1,
+        "why": "Impact numbers without method can't be compared."
+      },
+      {
+        "id": "ext_spo",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` say it has been, or will be, reviewed by an external reviewer before issuance?",
+        "p_yes": 0.9,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A second-party opinion is the market norm."
+      },
+      {
+        "id": "ext_taxonomy",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` reference a green taxonomy or standard, such as the EU Taxonomy or the Climate Bonds Standard?",
+        "p_yes": 0.6,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 1,
+        "why": "Taxonomy alignment makes the green claim checkable."
+      },
+      {
+        "id": "risk_fossil",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Do any eligible categories in `framework` include fossil fuel assets, such as gas power, gas infrastructure or more efficient fossil plants?",
+        "p_yes": 0.03,
+        "answer": "no",
+        "status": "clear",
+        "weight": 4,
+        "why": "Fossil assets in a green bond are the most common greenwashing complaint."
+      },
+      {
+        "id": "risk_vague_categories",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` include a broad catch-all category, such as 'other projects with environmental benefits'?",
+        "p_yes": 0.15,
+        "answer": "no",
+        "status": "clear",
+        "weight": 2,
+        "why": "Catch-all categories let proceeds drift."
+      },
+      {
+        "id": "risk_general_budget",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` allow proceeds to fund general budget items, tax expenditures or subsidies rather than identifiable projects?",
+        "p_yes": 0.05,
+        "answer": "no",
+        "status": "clear",
+        "weight": 2,
+        "why": "Tax expenditures are hard to trace and hard to measure."
+      }
+    ]
+  }
+}

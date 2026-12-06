@@ -1,0 +1,20 @@
+{
+  "id": "enel-2024",
+  "issuer": "Enel",
+  "type": "Corporate",
+  "sector": "Utilities",
+  "country": "Italy",
+  "lens": "In the news",
+  "framework": "https://www.enel.com/content/dam/enel-com/documenti/investitori/investire-in-enel/programmi-principali/en/sustainability-linked-financing-framework_january2024.pdf",
+  "framework_year": 2024,
+  "spo": "https://www.enel.com/content/dam/enel-com/documenti/investitori/investire-in-enel/programmi-principali/en/second-party-opinion-on-sustainability-linked-financing-framework_january2024.pdf",
+  "news": {
+    "headline": "Enel KPI miss seen as watershed moment for sustainability-linked bond market",
+    "publisher": "IPE",
+    "date": "2024-04-30",
+    "url": "https://www.ipe.com/news/enel-kpi-miss-a-watershed-moment-for-sustainability-linked-bond-market/10072975.article",
+    "summary": "IPE reported that Enel missed its 2023 emissions-intensity target, triggering coupon step-ups on its sustainability-linked bonds, and cited investor and analyst skepticism about the ambition of targets and the incentives the structure creates."
+  },
+  "pages": 28,
+  "out_of_scope": "sustainability-linked"
+}

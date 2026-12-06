@@ -1,0 +1,389 @@
+{
+  "id": "japan-climate-transition-bonds-2025",
+  "issuer": "Government of Japan",
+  "type": "Sovereign",
+  "sector": "Sovereign (transition)",
+  "country": "Japan",
+  "lens": "Global benchmarks",
+  "framework": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/ikousai/pdf/transitionsbond_framework_english.pdf",
+  "framework_year": 2025,
+  "spo": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/ikousai/pdf/dnv_climate_transition_bond_framework_spo_eng.pdf",
+  "pages": 46,
+  "truncated": false,
+  "judgement": {
+    "backend": "claude",
+    "model": "claude-sonnet-5-5",
+    "answers": {
+      "uop_categories": 0.99,
+      "uop_eligibility_criteria": 0.97,
+      "uop_objectives": 0.4,
+      "uop_refinancing": 0.6,
+      "uop_exclusions": 0.98,
+      "pes_process": 0.97,
+      "pes_committee": 0.95,
+      "pes_es_risk": 0.93,
+      "pes_strategy_link": 0.99,
+      "mop_tracking": 0.93,
+      "mop_unallocated": 0.95,
+      "mop_verification": 0.95,
+      "rep_allocation": 0.96,
+      "rep_impact": 0.93,
+      "rep_methodology": 0.05,
+      "ext_spo": 0.97,
+      "ext_taxonomy": 0.95,
+      "risk_fossil": 0.6,
+      "risk_vague_categories": 0.15,
+      "risk_general_budget": 0.93
+    },
+    "seconds": 9.58575899997959,
+    "input_tokens": 336086,
+    "output_tokens": 1230,
+    "cost_usd": 1.026708
+  },
+  "evidence": {
+    "uop_categories": {
+      "page": 26,
+      "quote": "The use of proceeds is broadly classified into six green categories and each category is further classified based on the eligibility criteria.",
+      "verified": true
+    },
+    "uop_eligibility_criteria": {
+      "page": 29,
+      "quote": "Energy efficiency rate + increase rate of non-fossil fuel proportion: 30% or higher,",
+      "verified": true
+    },
+    "uop_objectives": {
+      "page": 26,
+      "quote": "as well as one of the 1-3 requirements related to emission reduction.",
+      "verified": true
+    },
+    "uop_refinancing": {
+      "page": 40,
+      "quote": "projects that have started operations or executed in subsequent FYs and the previous FY.",
+      "verified": true
+    },
+    "uop_exclusions": {
+      "page": 39,
+      "quote": "Projects involved in mining, refining and transportation of coal",
+      "verified": true
+    },
+    "pes_process": {
+      "page": 39,
+      "quote": "The compliance status regarding the adherence to eligible projects stipulated in \u201c3.1 Use of Proceeds\u201d for the allocated projects is confirmed within each relevant ministry or agency",
+      "verified": true
+    },
+    "pes_committee": {
+      "page": 39,
+      "quote": "Government-Related Ministries and Agencies Liaison Conference on GX Economy Transition Bond Issuance\u201d (Liaison Conference), which consists of director-general level officials",
+      "verified": true
+    },
+    "pes_es_risk": {
+      "page": 39,
+      "quote": "the presence of negative impacts caused by the allocated projects and their mitigation measures are verified.",
+      "verified": true
+    },
+    "pes_strategy_link": {
+      "page": 12,
+      "quote": "In October 2020, the Government of Japan declared its commitment to achieve net zero by 2050 in line with the Paris Agreement",
+      "verified": true
+    },
+    "mop_tracking": {
+      "page": 40,
+      "quote": "The allocated projects are managed within the Special Account for Energy Measures, separate from other accounts.",
+      "verified": true
+    },
+    "mop_unallocated": {
+      "page": 40,
+      "quote": "Until full allocation of the net proceeds, the unallocated proceeds will be managed in cash.",
+      "verified": true
+    },
+    "mop_verification": {
+      "page": 43,
+      "quote": "The Government of Japan will engage independent external reviewers to provide annual external verifications on the allocation of the net proceeds",
+      "verified": true
+    },
+    "rep_allocation": {
+      "page": 40,
+      "quote": "the Government of Japan will report the allocation of net proceeds annually on its website",
+      "verified": true
+    },
+    "rep_impact": {
+      "page": 41,
+      "quote": "Environmental improvement effects such as reduction in CO2 emissions (expected reduction effects for research and development)",
+      "verified": true
+    },
+    "rep_methodology": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    },
+    "ext_spo": {
+      "page": 43,
+      "quote": "The Government of Japan has engaged DNV Business Assurance Japan K.K. and Japan Credit Rating Agency, Ltd. as independent external reviewers to provide Second Party Opinion",
+      "verified": true
+    },
+    "ext_taxonomy": {
+      "page": 10,
+      "quote": "Green Bond Principles 2021 (ICMA)",
+      "verified": true
+    },
+    "risk_fossil": {
+      "page": 27,
+      "quote": "Promoting zero-emission thermal power",
+      "verified": true
+    },
+    "risk_vague_categories": {
+      "page": 28,
+      "quote": "as well as research and development, capital investment and initial demand creation, etc., of the eligible projects that meet the basic criteria",
+      "verified": true
+    },
+    "risk_general_budget": {
+      "page": 24,
+      "quote": "the Government of Japan will allocate the proceeds for subsidies, equity investments, debt guarantees21, and tax",
+      "verified": true
+    }
+  },
+  "score": {
+    "icma_alignment": 92,
+    "coverage": {
+      "Use of proceeds": 83,
+      "Project selection": 100,
+      "Management of proceeds": 100,
+      "Reporting": 86,
+      "External review": 100
+    },
+    "greenwashing_risk": "medium",
+    "flags": [
+      "risk_general_budget"
+    ],
+    "gaps": [
+      "rep_methodology"
+    ],
+    "unclear": [
+      "uop_objectives",
+      "uop_refinancing",
+      "risk_fossil"
+    ],
+    "rows": [
+      {
+        "id": "uop_categories",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list the specific categories of projects the proceeds can fund?",
+        "p_yes": 0.99,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Without named categories, investors can't tell what they are financing."
+      },
+      {
+        "id": "uop_eligibility_criteria",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` give technical eligibility criteria or thresholds for its project categories?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Thresholds are what separate a deep green project from a light one."
+      },
+      {
+        "id": "uop_objectives",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` link each project category to an environmental objective such as climate mitigation or adaptation?",
+        "p_yes": 0.4,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 2,
+        "why": "Objectives make impact reporting comparable."
+      },
+      {
+        "id": "uop_refinancing",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how much of the proceeds may refinance existing projects, or set a look-back period?",
+        "p_yes": 0.6,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 2,
+        "why": "Heavy refinancing means little new green activity."
+      },
+      {
+        "id": "uop_exclusions",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list activities that are excluded from financing?",
+        "p_yes": 0.98,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "An exclusion list closes the obvious loopholes."
+      },
+      {
+        "id": "pes_process",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` describe the process used to decide which projects are eligible?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "The selection process is what investors are trusting."
+      },
+      {
+        "id": "pes_committee",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` name a committee, team or body responsible for selecting projects?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Someone has to be accountable for the green label."
+      },
+      {
+        "id": "pes_es_risk",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` explain how environmental and social risks of the funded projects are identified and managed?",
+        "p_yes": 0.93,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A green project can still do local harm."
+      },
+      {
+        "id": "pes_strategy_link",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` place the bond within the issuer's wider climate or environmental strategy or targets?",
+        "p_yes": 0.99,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A bond that sits outside any strategy is a warning sign."
+      },
+      {
+        "id": "mop_tracking",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how the net proceeds are tracked, for example in a sub-account, sub-portfolio or register?",
+        "p_yes": 0.93,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Tracking is what stops green money funding general spending."
+      },
+      {
+        "id": "mop_unallocated",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how proceeds not yet allocated will be held or invested?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Idle proceeds should not sit in brown assets."
+      },
+      {
+        "id": "mop_verification",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` commit to an auditor or third party checking the allocation of proceeds?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Self-reported allocation is hard to rely on."
+      },
+      {
+        "id": "rep_allocation",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to regular reporting on how proceeds were allocated until fully allocated?",
+        "p_yes": 0.96,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Allocation reports are the minimum investors should expect."
+      },
+      {
+        "id": "rep_impact",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to reporting environmental impact using named indicators?",
+        "p_yes": 0.93,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Impact metrics are how the green claim gets tested."
+      },
+      {
+        "id": "rep_methodology",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` say it will disclose the methodology and assumptions behind its impact figures?",
+        "p_yes": 0.05,
+        "answer": "no",
+        "status": "missing",
+        "weight": 1,
+        "why": "Impact numbers without method can't be compared."
+      },
+      {
+        "id": "ext_spo",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` say it has been, or will be, reviewed by an external reviewer before issuance?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A second-party opinion is the market norm."
+      },
+      {
+        "id": "ext_taxonomy",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` reference a green taxonomy or standard, such as the EU Taxonomy or the Climate Bonds Standard?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 1,
+        "why": "Taxonomy alignment makes the green claim checkable."
+      },
+      {
+        "id": "risk_fossil",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Do any eligible categories in `framework` include fossil fuel assets, such as gas power, gas infrastructure or more efficient fossil plants?",
+        "p_yes": 0.6,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 4,
+        "why": "Fossil assets in a green bond are the most common greenwashing complaint."
+      },
+      {
+        "id": "risk_vague_categories",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` include a broad catch-all category, such as 'other projects with environmental benefits'?",
+        "p_yes": 0.15,
+        "answer": "no",
+        "status": "clear",
+        "weight": 2,
+        "why": "Catch-all categories let proceeds drift."
+      },
+      {
+        "id": "risk_general_budget",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` allow proceeds to fund general budget items, tax expenditures or subsidies rather than identifiable projects?",
+        "p_yes": 0.93,
+        "answer": "yes",
+        "status": "flag",
+        "weight": 2,
+        "why": "Tax expenditures are hard to trace and hard to measure."
+      }
+    ]
+  }
+}

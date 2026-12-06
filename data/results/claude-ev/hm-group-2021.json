@@ -1,0 +1,20 @@
+{
+  "id": "hm-group-2021",
+  "issuer": "H&M Group",
+  "type": "Corporate",
+  "sector": "Apparel retail",
+  "country": "Sweden",
+  "lens": "In the news",
+  "framework": "https://hmgroup.com/wp-content/uploads/2021/02/HM_Sustainability-Linked-Bond-Framework.pdf",
+  "framework_year": 2021,
+  "spo": "https://mstar-sustops-cdn-mainwebsite-s3.s3.amazonaws.com/docs/default-source/spos/hm-sustainability-linked-bond-second-party-opinion.pdf",
+  "news": {
+    "headline": "Ethical debt is the new bespoke fashion",
+    "publisher": "Planet Tracker",
+    "date": "2021-03-08",
+    "url": "https://planet-tracker.org/ethical-debt-is-the-new-bespoke-fashion/",
+    "summary": "Planet Tracker questioned whether the KPIs in H&M's sustainability-linked bond could be more ambitious, noting its plan for cutting supplier emissions was only briefly outlined."
+  },
+  "pages": 17,
+  "out_of_scope": "sustainability-linked"
+}

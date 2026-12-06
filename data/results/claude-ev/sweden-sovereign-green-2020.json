@@ -1,0 +1,392 @@
+{
+  "id": "sweden-sovereign-green-2020",
+  "issuer": "Kingdom of Sweden (Riksg\u00e4lden)",
+  "type": "Sovereign",
+  "sector": "Sovereign",
+  "country": "Sweden",
+  "lens": "Global benchmarks",
+  "framework": "https://www.riksgalden.se/globalassets/dokument_eng/debt/borrowing/swedens-sovereign-green-bond-framework.pdf",
+  "framework_year": 2020,
+  "spo": "https://www.riksgalden.se/globalassets/dokument_eng/debt/green-bonds/utlatande-av-cicero-senter-for-klimaforskning--pa-engelska.pdf",
+  "pages": 11,
+  "truncated": false,
+  "judgement": {
+    "backend": "claude",
+    "model": "claude-sonnet-5-5",
+    "answers": {
+      "uop_categories": 0.92,
+      "uop_eligibility_criteria": 0.12,
+      "uop_objectives": 0.8,
+      "uop_refinancing": 0.85,
+      "uop_exclusions": 0.95,
+      "pes_process": 0.96,
+      "pes_committee": 0.35,
+      "pes_es_risk": 0.45,
+      "pes_strategy_link": 0.97,
+      "mop_tracking": 0.95,
+      "mop_unallocated": 0.2,
+      "mop_verification": 0.75,
+      "rep_allocation": 0.7,
+      "rep_impact": 0.6,
+      "rep_methodology": 0.08,
+      "ext_spo": 0.97,
+      "ext_taxonomy": 0.22,
+      "risk_fossil": 0.25,
+      "risk_vague_categories": 0.12,
+      "risk_general_budget": 0.75
+    },
+    "seconds": 24.33378599997377,
+    "input_tokens": 307998,
+    "output_tokens": 3883,
+    "cost_usd": 0.982239
+  },
+  "evidence": {
+    "uop_categories": {
+      "page": 6,
+      "quote": "Examples of eligible expenditures include expenditures aimed at mitigating climate change, strengthening biodiversity,",
+      "verified": true
+    },
+    "uop_eligibility_criteria": {
+      "page": 8,
+      "quote": "The expenditure significantly contributes to at least one of the environmental quality objectives.",
+      "verified": true
+    },
+    "uop_objectives": {
+      "page": 7,
+      "quote": "Figure 3. Eligible categories: the Swedish environmental quality objectives with mapping to the",
+      "verified": true
+    },
+    "uop_refinancing": {
+      "page": 6,
+      "quote": "realised expenditure from the previous year and expenditure for the current year in the central government budget adopted by the Riksdag.",
+      "verified": true
+    },
+    "uop_exclusions": {
+      "page": 6,
+      "quote": "Expenditures related to nuclear energy, fossil energy, new investments in large-scale hydro power21 or exclusively",
+      "verified": true
+    },
+    "pes_process": {
+      "page": 8,
+      "quote": "The evaluation and selection process comprise three steps:",
+      "verified": true
+    },
+    "pes_committee": {
+      "page": 8,
+      "quote": "3. The portfolio with eligible green expenditures is established through a government decision.",
+      "verified": true
+    },
+    "pes_es_risk": {
+      "page": 8,
+      "quote": "b. The expenditure does not significantly counteract another environmental quality objective.",
+      "verified": true
+    },
+    "pes_strategy_link": {
+      "page": 5,
+      "quote": "first pillar of the climate policy framework stipulates that Sweden is to have net zero greenhouse gas",
+      "verified": true
+    },
+    "mop_tracking": {
+      "page": 9,
+      "quote": "The National Debt Office uses a register/virtual account for",
+      "verified": true
+    },
+    "mop_unallocated": {
+      "page": 9,
+      "quote": "administered within the regular liquidity and debt management.",
+      "verified": true
+    },
+    "mop_verification": {
+      "page": 9,
+      "quote": "and thus is subject to the audit procedures",
+      "verified": true
+    },
+    "rep_allocation": {
+      "page": 9,
+      "quote": "The report will specify the distribution of the proceeds from the Swedish sovereign green bonds between",
+      "verified": true
+    },
+    "rep_impact": {
+      "page": 9,
+      "quote": "reduce greenhouse gas emissions will be measured in terms of greenhouse gas emissions that have been",
+      "verified": true
+    },
+    "rep_methodology": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    },
+    "ext_spo": {
+      "page": 9,
+      "quote": "sovereign green bonds and has issued a second party opinion.",
+      "verified": true
+    },
+    "ext_taxonomy": {
+      "page": 6,
+      "quote": "This framework for Swedish sovereign green bonds has been developed in accordance with the guidelines",
+      "verified": true
+    },
+    "risk_fossil": {
+      "page": 7,
+      "quote": "even though they can partly operate on fossil fuels",
+      "verified": true
+    },
+    "risk_vague_categories": {
+      "page": null,
+      "quote": null,
+      "verified": null
+    },
+    "risk_general_budget": {
+      "page": 7,
+      "quote": "Eligible green expenditures are limited to central government budget expenditures and do not include",
+      "verified": true
+    }
+  },
+  "score": {
+    "icma_alignment": 74,
+    "coverage": {
+      "Use of proceeds": 75,
+      "Project selection": 78,
+      "Management of proceeds": 83,
+      "Reporting": 64,
+      "External review": 67
+    },
+    "greenwashing_risk": "medium",
+    "flags": [
+      "risk_general_budget"
+    ],
+    "gaps": [
+      "uop_eligibility_criteria",
+      "mop_unallocated",
+      "rep_methodology",
+      "ext_taxonomy"
+    ],
+    "unclear": [
+      "pes_committee",
+      "pes_es_risk",
+      "rep_impact"
+    ],
+    "rows": [
+      {
+        "id": "uop_categories",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list the specific categories of projects the proceeds can fund?",
+        "p_yes": 0.92,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Without named categories, investors can't tell what they are financing."
+      },
+      {
+        "id": "uop_eligibility_criteria",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` give technical eligibility criteria or thresholds for its project categories?",
+        "p_yes": 0.12,
+        "answer": "no",
+        "status": "missing",
+        "weight": 3,
+        "why": "Thresholds are what separate a deep green project from a light one."
+      },
+      {
+        "id": "uop_objectives",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` link each project category to an environmental objective such as climate mitigation or adaptation?",
+        "p_yes": 0.8,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Objectives make impact reporting comparable."
+      },
+      {
+        "id": "uop_refinancing",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how much of the proceeds may refinance existing projects, or set a look-back period?",
+        "p_yes": 0.85,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Heavy refinancing means little new green activity."
+      },
+      {
+        "id": "uop_exclusions",
+        "component": "Use of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` list activities that are excluded from financing?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "An exclusion list closes the obvious loopholes."
+      },
+      {
+        "id": "pes_process",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` describe the process used to decide which projects are eligible?",
+        "p_yes": 0.96,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "The selection process is what investors are trusting."
+      },
+      {
+        "id": "pes_committee",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` name a committee, team or body responsible for selecting projects?",
+        "p_yes": 0.35,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 2,
+        "why": "Someone has to be accountable for the green label."
+      },
+      {
+        "id": "pes_es_risk",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` explain how environmental and social risks of the funded projects are identified and managed?",
+        "p_yes": 0.45,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 2,
+        "why": "A green project can still do local harm."
+      },
+      {
+        "id": "pes_strategy_link",
+        "component": "Project selection",
+        "kind": "expect",
+        "question": "Does `framework` place the bond within the issuer's wider climate or environmental strategy or targets?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A bond that sits outside any strategy is a warning sign."
+      },
+      {
+        "id": "mop_tracking",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how the net proceeds are tracked, for example in a sub-account, sub-portfolio or register?",
+        "p_yes": 0.95,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Tracking is what stops green money funding general spending."
+      },
+      {
+        "id": "mop_unallocated",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` say how proceeds not yet allocated will be held or invested?",
+        "p_yes": 0.2,
+        "answer": "no",
+        "status": "missing",
+        "weight": 1,
+        "why": "Idle proceeds should not sit in brown assets."
+      },
+      {
+        "id": "mop_verification",
+        "component": "Management of proceeds",
+        "kind": "expect",
+        "question": "Does `framework` commit to an auditor or third party checking the allocation of proceeds?",
+        "p_yes": 0.75,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "Self-reported allocation is hard to rely on."
+      },
+      {
+        "id": "rep_allocation",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to regular reporting on how proceeds were allocated until fully allocated?",
+        "p_yes": 0.7,
+        "answer": "yes",
+        "status": "present",
+        "weight": 3,
+        "why": "Allocation reports are the minimum investors should expect."
+      },
+      {
+        "id": "rep_impact",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` commit to reporting environmental impact using named indicators?",
+        "p_yes": 0.6,
+        "answer": "unclear",
+        "status": "unclear",
+        "weight": 3,
+        "why": "Impact metrics are how the green claim gets tested."
+      },
+      {
+        "id": "rep_methodology",
+        "component": "Reporting",
+        "kind": "expect",
+        "question": "Does `framework` say it will disclose the methodology and assumptions behind its impact figures?",
+        "p_yes": 0.08,
+        "answer": "no",
+        "status": "missing",
+        "weight": 1,
+        "why": "Impact numbers without method can't be compared."
+      },
+      {
+        "id": "ext_spo",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` say it has been, or will be, reviewed by an external reviewer before issuance?",
+        "p_yes": 0.97,
+        "answer": "yes",
+        "status": "present",
+        "weight": 2,
+        "why": "A second-party opinion is the market norm."
+      },
+      {
+        "id": "ext_taxonomy",
+        "component": "External review",
+        "kind": "expect",
+        "question": "Does `framework` reference a green taxonomy or standard, such as the EU Taxonomy or the Climate Bonds Standard?",
+        "p_yes": 0.22,
+        "answer": "no",
+        "status": "missing",
+        "weight": 1,
+        "why": "Taxonomy alignment makes the green claim checkable."
+      },
+      {
+        "id": "risk_fossil",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Do any eligible categories in `framework` include fossil fuel assets, such as gas power, gas infrastructure or more efficient fossil plants?",
+        "p_yes": 0.25,
+        "answer": "no",
+        "status": "clear",
+        "weight": 4,
+        "why": "Fossil assets in a green bond are the most common greenwashing complaint."
+      },
+      {
+        "id": "risk_vague_categories",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` include a broad catch-all category, such as 'other projects with environmental benefits'?",
+        "p_yes": 0.12,
+        "answer": "no",
+        "status": "clear",
+        "weight": 2,
+        "why": "Catch-all categories let proceeds drift."
+      },
+      {
+        "id": "risk_general_budget",
+        "component": "Greenwashing risk",
+        "kind": "risk",
+        "question": "Does `framework` allow proceeds to fund general budget items, tax expenditures or subsidies rather than identifiable projects?",
+        "p_yes": 0.75,
+        "answer": "yes",
+        "status": "flag",
+        "weight": 2,
+        "why": "Tax expenditures are hard to trace and hard to measure."
+      }
+    ]
+  }
+}

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green Bond Claim Checker</title>
+<style>
+:root{
+  --bg:#0a100e;--panel:#101916;--panel2:#14201c;--line:#1f2e29;--line2:#2a3d36;
+  --ink:#e9f1ec;--ink2:#b9c7bf;--muted:#7f9188;
+  --g:#3ecf8e;--g2:#1f7a55;--a:#f2b33d;--r:#ff6b57;--gap:#7d93a3;--u:#c9a54a;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--g);text-decoration:none}a:hover{text-decoration:underline}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:1320px;margin:0 auto;padding:0 28px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  background:radial-gradient(900px 380px at 12% -10%,rgba(62,207,142,.16),transparent 60%),radial-gradient(700px 300px at 95% 0%,rgba(242,179,61,.08),transparent 60%)}
+.hero .wrap{padding-top:34px;padding-bottom:26px}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--g);font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 0 4px rgba(62,207,142,.15)}
+h1{font-size:38px;line-height:1.1;letter-spacing:-.025em;margin:12px 0 10px;max-width:880px;font-weight:700}
+.lede{color:var(--ink2);max-width:820px;font-size:15.5px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
+.kpi{background:rgba(16,25,22,.75);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;backdrop-filter:blur(6px)}
+.kpi b{display:block;font-size:30px;letter-spacing:-.02em;line-height:1.1}
+.kpi span{color:var(--muted);font-size:12.5px}
+.spot{margin-top:16px;display:flex;gap:14px;align-items:flex-start;background:linear-gradient(90deg,rgba(62,207,142,.10),rgba(62,207,142,.02));border:1px solid rgba(62,207,142,.25);border-radius:var(--radius);padding:14px 18px;color:var(--ink2);font-size:13.5px}
+.spot b{color:var(--ink)}
+.spot .tag{flex:none;background:var(--g);color:#05140d;font-weight:700;font-size:11px;padding:3px 8px;border-radius:6px;letter-spacing:.04em;margin-top:2px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(10,16,14,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;align-items:center;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+.tab{border:1px solid transparent;background:none;color:var(--ink2);padding:7px 13px;border-radius:999px;font:inherit;font-weight:500;cursor:pointer;display:flex;gap:7px;align-items:center}
+.tab:hover{background:var(--panel2)}
+.tab.on{background:var(--ink);color:#0a100e}
+.tab .c{font-size:11px;opacity:.65}
+.spacer{flex:1}
+.ctrl{display:flex;gap:8px;align-items:center;margin-left:auto}
+.search{background:var(--panel);border:1px solid var(--line2);color:var(--ink);border-radius:999px;padding:7px 14px;font:inherit;width:210px;outline:none}
+.search:focus{border-color:var(--g)}
+.chip{border:1px solid var(--line2);background:var(--panel);color:var(--ink2);padding:6px 11px;border-radius:999px;font:inherit;font-size:12.5px;cursor:pointer;display:flex;gap:6px;align-items:center}
+.chip.on{border-color:currentColor}
+.chip.high.on{color:var(--r)}.chip.medium.on{color:var(--a)}.chip.low.on{color:var(--g)}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+select{background:var(--panel);border:1px solid var(--line2);color:var(--ink2);border-radius:999px;padding:6px 10px;font:inherit;font-size:12.5px}
+
+/* overview */
+.lensintro{color:var(--ink2);margin:22px 0 4px;max-width:860px}
+.lensintro b{color:var(--ink)}
+.over{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;margin:16px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 14px}
+.card h3{margin:0 0 2px;font-size:14px;font-weight:600}
+.card .h{color:var(--muted);font-size:12.5px;margin-bottom:8px}
+svg text{fill:var(--muted);font-size:11px;font-family:inherit}
+.pt{cursor:pointer;transition:r .15s}
+.pt:hover{stroke:#fff;stroke-width:2}
+.fbar{display:grid;grid-template-columns:1fr 46px;gap:10px;align-items:center;margin:9px 0;cursor:pointer}
+.fbar .l{font-size:12.5px;color:var(--ink2);display:flex;justify-content:space-between}
+.fbar .t{height:8px;background:var(--panel2);border-radius:5px;overflow:hidden;margin-top:4px}
+.fbar .t i{display:block;height:100%;border-radius:5px}
+.fbar:hover .l{color:var(--ink)}
+.fbar.on .l{color:var(--ink);font-weight:600}
+
+/* table */
+.tbl{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-bottom:40px}
+.thead,.tr{display:grid;grid-template-columns:minmax(260px,2.2fr) 1fr 120px 150px 98px minmax(200px,1.6fr);gap:14px;align-items:center;padding:12px 18px}
+.thead{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.09em;border-bottom:1px solid var(--line);background:var(--panel2)}
+.thead span{cursor:pointer}.thead span:hover{color:var(--ink)}
+.tr{border-bottom:1px solid var(--line);cursor:pointer;transition:background .12s}
+.tr:last-child{border-bottom:none}
+.tr:hover{background:var(--panel2)}
+.tr.sel{background:#18271f}
+.nm b{display:block;font-weight:600;font-size:14px;line-height:1.3}
+.nm small{color:var(--muted);font-size:12px}
+.nm .news{display:inline-block;margin-left:6px;font-size:10px;font-weight:700;color:#0a100e;background:var(--a);border-radius:4px;padding:1px 5px;vertical-align:2px;letter-spacing:.05em}
+.lensc{color:var(--ink2);font-size:12.5px}
+.al{display:flex;align-items:center;gap:8px}
+.al b{width:28px;text-align:right}
+.al .t{flex:1;height:6px;background:var(--panel2);border-radius:4px;overflow:hidden}.al .t i{display:block;height:100%}
+.comp{display:flex;gap:4px}
+.comp i{width:20px;height:20px;border-radius:5px;display:block;position:relative}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;text-transform:capitalize}
+.pill.high{background:rgba(255,107,87,.14);color:var(--r)}.pill.medium{background:rgba(242,179,61,.13);color:var(--a)}.pill.low{background:rgba(62,207,142,.12);color:var(--g)}
+.flagchips{display:flex;flex-wrap:wrap;gap:5px}
+.fc{font-size:11.5px;padding:2px 8px;border-radius:6px;background:rgba(255,107,87,.1);color:#ffb3a8;border:1px solid rgba(255,107,87,.22)}
+.fc.u{background:rgba(201,165,74,.08);color:#e3cf95;border-color:rgba(201,165,74,.2)}
+.watchh{display:flex;justify-content:space-between;align-items:baseline;margin:8px 0 10px}.watchh h3{margin:0;font-size:16px}.watchh span{color:var(--muted);font-size:12.5px}
+.wgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}
+.wc{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px;cursor:pointer;transition:border-color .15s,transform .15s;position:relative;overflow:hidden}
+.wc:hover{border-color:var(--line2);transform:translateY(-2px)}
+.wc:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--a)}.wc.high:before{background:var(--r)}
+.wc .t1{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}.wc b{font-size:14.5px;line-height:1.3}
+.wc .sub{color:var(--muted);font-size:12px;margin-top:2px}
+.wc .fl{margin-top:10px;font-size:12.5px;color:#ffb3a8;font-weight:600}
+.wc .qq{margin-top:5px;color:var(--ink2);font-size:12.5px;font-style:italic;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.wc .pg{margin-top:8px;font-size:11.5px;color:var(--muted)}
+.oos{border:1px dashed var(--line2);border-radius:var(--radius);padding:16px 18px;margin-bottom:18px;background:rgba(125,147,163,.05)}
+.oos h3{margin:0 0 4px;font-size:15px}.oos .h{color:var(--ink2);font-size:13px;max-width:900px}
+.oosg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.oosc{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-size:12.5px}
+.oosc b{font-size:13.5px}.oosc .src{color:var(--a);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-top:6px}
+.oosc a.hl{color:var(--ink2);display:block;margin-top:2px}
+.empty{padding:40px;text-align:center;color:var(--muted)}
+
+/* drawer */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(620px,100vw);background:var(--panel);border-left:1px solid var(--line2);z-index:50;transform:translateX(100%);transition:transform .25s cubic-bezier(.2,.8,.2,1);overflow:auto}
+.drawer.on{transform:none}
+.dh{padding:24px 26px 18px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--panel2),var(--panel))}
+.x{position:absolute;right:18px;top:18px;background:var(--panel2);border:1px solid var(--line2);color:var(--ink2);border-radius:8px;width:32px;height:32px;cursor:pointer;font-size:16px}
+.dh h2{margin:6px 0 6px;font-size:24px;letter-spacing:-.02em;padding-right:40px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.meta span{font-size:12px;color:var(--ink2);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+.links{display:flex;gap:8px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);background:var(--bg);color:var(--ink);border-radius:8px;padding:7px 12px;font-size:12.5px;font-weight:500}
+.btn:hover{border-color:var(--g);text-decoration:none}
+.score2{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;padding:20px 26px;border-bottom:1px solid var(--line)}
+.ring{position:relative;width:96px;height:96px}
+.ring b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:26px;letter-spacing:-.02em}
+.ring b small{font-size:10px;color:var(--muted);font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.cbar{display:grid;grid-template-columns:150px 1fr 36px;gap:10px;align-items:center;font-size:12.5px;color:var(--ink2);margin:5px 0}
+.cbar .t{height:7px;background:var(--panel2);border-radius:4px;overflow:hidden}.cbar .t i{display:block;height:100%}
+.sec{padding:18px 26px;border-bottom:1px solid var(--line)}
+.sec h4{margin:0 0 10px;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);display:flex;gap:8px;align-items:center}
+.item{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0;background:var(--bg)}
+.item .top{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.item .top b{font-size:13.5px}
+.item .why{color:var(--ink2);font-size:12.5px;margin-top:3px}
+.q{margin-top:9px;border-left:2px solid var(--line2);padding:2px 0 2px 11px;color:var(--ink);font-size:13px;font-style:italic}
+.qmeta{display:flex;gap:10px;align-items:center;margin-top:6px;font-size:11.5px;color:var(--muted)}
+.ok{color:var(--g)}.warn{color:var(--a)}
+.prob{font-size:11.5px;color:var(--muted)}
+.newscard{border:1px solid rgba(242,179,61,.3);background:rgba(242,179,61,.06);border-radius:10px;padding:13px 15px}
+.newscard .src{font-size:11.5px;color:var(--a);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.newscard a{color:var(--ink);font-weight:600;font-size:14px;display:block;margin:4px 0}
+.newscard p{margin:0;color:var(--ink2);font-size:12.5px}
+details summary{cursor:pointer;color:var(--ink2);font-size:12.5px}
+.mini{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.mini span{font-size:11.5px;color:var(--ink2);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+
+/* method */
+.method{display:none;padding:26px 0 50px}
+.method.on{display:block}
+.method h2{font-size:24px;letter-spacing:-.02em;margin:0 0 6px}
+.method p{color:var(--ink2);max-width:860px}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.mt{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}
+.mt td,.mt th{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.mt th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.k{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;border:1px solid var(--line2);color:var(--ink2)}
+footer{color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding:18px 0 30px}
+@media (max-width:980px){.wgrid,.over,.mgrid{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}.thead{display:none}.tr{grid-template-columns:1fr;gap:6px}h1{font-size:28px}}
+</style></head><body>
+
+<section class="hero"><div class="wrap">
+  <div class="eyebrow"><i></i>Green Bond Claim Checker</div>
+  <h1>Which green bond frameworks deserve a second look?</h1>
+  <div class="lede" id="lede"></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="spot"><span class="tag">BENCHMARK</span><div><b>Same call as the paid reviewer on UK green gilts.</b> The checker found that the UK framework sets no measurable eligibility thresholds and lets proceeds fund tax reliefs and subsidies. S&amp;P's second-party opinion on the same document makes the threshold point too. <a href="#issuer=uk-2025">Open the UK scorecard</a></div></div>
+</div></section>
+
+<nav><div class="wrap" id="nav"></div></nav>
+
+<main class="wrap">
+  <section id="explore">
+    <div class="lensintro" id="lensintro"></div>
+    <div class="over">
+      <div class="card"><h3>Risk map</h3><div class="h">Each dot is one framework. Right means closer to the ICMA Green Bond Principles; up means more risk flags. Click a dot.</div><div id="scatter"></div></div>
+      <div class="card"><h3>What gets flagged most</h3><div class="h">Share of frameworks in view where each issue appears. Click to filter.</div><div id="freq"></div></div>
+    </div>
+    <div id="oos"></div>
+    <div id="watch"></div>
+    <div class="tbl"><div class="thead"><span data-s="name">Issuer</span><span data-s="lens">Lens</span><span data-s="icma">ICMA alignment</span><span>Components</span><span data-s="risk">Risk</span><span>Flags</span></div><div id="rows"></div></div>
+  </section>
+
+  <section class="method" id="method">
+    <h2>How the checker works</h2>
+    <p>Each framework is read against the four core components of ICMA's Green Bond Principles, its two key recommendations, and three patterns investors often question. A language model answers twenty yes/no questions about the text and cites the page and sentence behind each answer. Plain code then checks every quote against the PDF and turns the answers into scores. The model never assigns a score or a risk level itself.</p>
+    <div class="mgrid">
+      <div class="card"><h3>ICMA alignment</h3><div class="h">Weighted share of the seventeen expected elements found. Present counts in full, unclear counts half, missing counts nothing.</div></div>
+      <div class="card"><h3>Risk level</h3><div class="h"><b style="color:var(--r)">High</b>: fossil fuel assets are eligible, or two or more flags. <b style="color:var(--a)">Medium</b>: one flag, or a risk question the text leaves unclear. <b style="color:var(--g)">Low</b>: none.</div></div>
+      <div class="card"><h3>Evidence</h3><div class="h">Every answer carries a page and a short quote. Code confirms the quote is on that page of the PDF; quotes it cannot find are marked, never hidden.</div></div>
+    </div>
+    <p><b>What a flag means.</b> A flag says the framework text allows something investors usually ask about, such as tax reliefs counting as green spending. It is not a finding that any bond is greenwashing. Frameworks set rules; what was financed shows up in allocation reports, which this tool does not read yet.</p>
+    <table class="mt" id="mt"></table>
+    <h2 style="margin-top:34px;font-size:18px">Found but not scored</h2>
+    <p>Listed so nothing is dropped silently. A score for a document the checker could not read properly would be a false finding.</p>
+    <div class="mini" id="skipped"></div>
+  </section>
+
+  <footer>Sources: issuer frameworks, second-party opinions and news articles as published, linked on each scorecard. Paraphrased ICMA criteria. Research demo by Aidan Du Preez, not investment advice.</footer>
+</main>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer"></aside>
+
+<script>
+const DATA=__DATA__, OOS=__OOS__, SKIPPED=__SKIPPED__, CHECKS=__CHECKS__, COMPS=__COMPONENTS__, LENSES=__LENSES__;
+const CK=Object.fromEntries(CHECKS.map(c=>[c.id,c]));
+const RISKS=CHECKS.filter(c=>c.kind==='risk').map(c=>c.id);
+const LENS_NOTE={
+ 'All':'<b>Every framework checked.</b> Sovereigns, banks, utilities and companies across four lenses, scored on the same twenty questions.',
+ 'New York and US':'<b>New York and US.</b> The issuers a New York investor sees most: big-tech and bank frameworks, utilities, and public agencies such as the MTA and the New York State housing and power authorities.',
+ 'In the news':'<b>In the news.</b> Frameworks whose bonds have drawn press or NGO scrutiny. Each scorecard links the article, so you can compare the coverage with what the framework text actually allows.',
+ 'South Africa and Africa':'<b>South Africa and Africa.</b> JSE-listed banks, state utilities, municipalities and sovereigns. African green bond markets are young, so framework quality varies most here.',
+ 'Global benchmarks':'<b>Global benchmarks.</b> Sovereign, development-bank and utility frameworks that set the market norm. Sovereigns often finance budget lines and subsidies rather than single projects, which the checker flags because that money is harder to trace, not because it is misused.'
+};
+const col=v=>v>=80?'var(--g)':v>=55?'var(--a)':'var(--r)';
+const stCol={present:'var(--g)',clear:'var(--g)',missing:'var(--gap)',unclear:'var(--u)',flag:'var(--r)'};
+const rank={high:0,medium:1,low:2};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const st={lens:'All',risk:new Set(),q:'',sort:'risk',flag:null};
+
+function covOf(r,c){return r.coverage[c]??0}
+function riskPts(r){return r.flags.length*2+r.unclear.filter(x=>RISKS.includes(x)).length}
+function view(){
+  let v=DATA.filter(r=>st.lens==='All'||r.lens===st.lens);
+  if(st.risk.size)v=v.filter(r=>st.risk.has(r.risk));
+  if(st.flag)v=v.filter(r=>r.flags.includes(st.flag)||r.gaps.includes(st.flag));
+  if(st.q){const q=st.q.toLowerCase();v=v.filter(r=>(r.issuer+' '+r.country+' '+r.sector+' '+r.type).toLowerCase().includes(q))}
+  const s={risk:(a,b)=>rank[a.risk]-rank[b.risk]||riskPts(b)-riskPts(a)||a.icma-b.icma,
+    icma:(a,b)=>b.icma-a.icma,name:(a,b)=>a.issuer.localeCompare(b.issuer),lens:(a,b)=>a.lens.localeCompare(b.lens)||rank[a.risk]-rank[b.risk]}[st.sort];
+  return v.sort(s);
+}
+
+function hero(){
+  const n=DATA.length,hi=DATA.filter(r=>r.risk==='high').length,med=DATA.filter(r=>r.risk==='medium').length;
+  const al=[...DATA.map(r=>r.icma)].sort((a,b)=>a-b),medn=al[Math.floor(n/2)];
+  let q=0,qv=0;DATA.forEach(r=>r.rows.forEach(x=>{if(x.quote){q++;if(x.verified)qv++}}));
+  const pages=DATA.reduce((s,r)=>s+(r.pages||0),0);
+  document.getElementById('lede').innerHTML=`${n} public green, sustainability and transition bond frameworks, read page by page against the ICMA Green Bond Principles. Each answer is tied to a quote from the issuer's own document, so every flag can be checked in a click.`;
+  document.getElementById('kpis').innerHTML=[
+    [n,`frameworks · ${pages.toLocaleString()} pages read`],
+    [`<span style="color:var(--r)">${hi}</span> <span style="color:var(--muted);font-size:20px">/</span> <span style="color:var(--a)">${med}</span>`,'high / medium risk flags'],
+    [medn,'median ICMA alignment, out of 100'],
+    [`${q?Math.round(100*qv/q):0}%`,`of ${q.toLocaleString()} cited quotes found in the source PDF`]
+  ].map(([b,s])=>`<div class="kpi"><b class="num">${b}</b><span>${s}</span></div>`).join('');
+}
+
+function nav(){
+  const cnt=l=>l==='All'?DATA.length:DATA.filter(r=>r.lens===l).length;
+  const tabs=['All',...LENSES].filter(l=>cnt(l)).map(l=>`<button class="tab${st.lens===l&&!isMethod()?' on':''}" data-l="${l}">${l==='All'?'All frameworks':l}<span class="c num">${cnt(l)}</span></button>`).join('');
+  document.getElementById('nav').innerHTML=tabs+`<button class="tab${isMethod()?' on':''}" data-m="1">Method</button><span class="spacer"></span>
+  <div class="ctrl"><input class="search" id="q" placeholder="Search issuer, country, sector" value="${esc(st.q)}">
+  ${['high','medium','low'].map(k=>`<button class="chip ${k}${st.risk.has(k)?' on':''}" data-r="${k}"><i class="dot" style="background:${k==='high'?'var(--r)':k==='medium'?'var(--a)':'var(--g)'}"></i>${k}</button>`).join('')}
+  <select id="sort"><option value="risk">Sort: risk first</option><option value="icma">Sort: best aligned</option><option value="name">Sort: name</option><option value="lens">Sort: lens</option></select></div>`;
+  document.getElementById('sort').value=st.sort;
+}
+const isMethod=()=>location.hash==='#method';
+
+function scatter(v){
+  const W=640,H=270,P={l:40,r:16,t:14,b:34};
+  const lo=Math.min(60,Math.floor((Math.min(...v.map(r=>r.icma),100)-5)/10)*10);const x=a=>P.l+(Math.max(lo,a)-lo)/(100-lo)*(W-P.l-P.r);
+  const maxY=Math.max(4,...v.map(riskPts))+.6;
+  const y=p=>H-P.b-p/maxY*(H-P.t-P.b);
+  const jit=id=>{let h=7;for(const c of id)h=(h*131+c.charCodeAt(0))%10007;return(h/10007-.5)*16};
+  let g='';
+  for(let a=lo;a<=100;a+=10)g+=`<line x1="${x(a)}" x2="${x(a)}" y1="${P.t}" y2="${H-P.b}" stroke="var(--line)"/><text x="${x(a)}" y="${H-P.b+16}" text-anchor="middle">${a}</text>`;
+  for(let p=0;p<=maxY;p+=2)g+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y(p)}" y2="${y(p)}" stroke="var(--line)" stroke-dasharray="2 4"/><text x="${P.l-8}" y="${y(p)+4}" text-anchor="end">${p}</text>`;
+  g+=`<text x="${(W+P.l)/2}" y="${H-2}" text-anchor="middle">ICMA alignment →</text><text x="12" y="${P.t+4}" transform="rotate(-90 12 ${P.t+4})" text-anchor="end">risk points ↑</text>`;
+  const C={high:'var(--r)',medium:'var(--a)',low:'var(--g)'};
+  g+=v.slice().sort((a,b)=>rank[b.risk]-rank[a.risk]).map(r=>`<circle class="pt" data-id="${r.id}" cx="${x(r.icma)+jit(r.id)}" cy="${y(riskPts(r))+jit(r.id+'y')*.6}" r="7" fill="${C[r.risk]}" fill-opacity=".85" stroke="var(--bg)" stroke-width="1.5"><title>${esc(r.issuer)} · ICMA ${r.icma} · ${r.risk}</title></circle>`).join('');
+  const lab=v.filter(r=>r.risk==='high'||riskPts(r)>=3).slice(0,8),placed=[];
+  g+=lab.map(r=>{const cx=x(r.icma)+jit(r.id),cy=y(riskPts(r))+jit(r.id+'y')*.6,right=cx>W*.62,lx=cx+(right?-14:14),w=r.short.length*6.4;let ly=cy-16;
+    const x0=right?lx-w:lx;while(placed.some(b=>Math.abs(b.y-ly)<14&&x0<b.x+b.w&&x0+w>b.x))ly-=14;placed.push({x:x0,y:ly,w});
+    return `<line x1="${cx}" y1="${cy}" x2="${lx}" y2="${ly-4}" stroke="var(--muted)" stroke-width="1" style="pointer-events:none"/><text x="${lx}" y="${ly}" text-anchor="${right?'end':'start'}" style="fill:var(--ink);font-size:11.5px;font-weight:600;pointer-events:none;paint-order:stroke;stroke:var(--panel);stroke-width:3px">${esc(r.short)}</text>`}).join('');
+  document.getElementById('scatter').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`;
+}
+
+function freq(v){
+  const ids=[...RISKS,'uop_eligibility_criteria','uop_exclusions','mop_verification','rep_impact','pes_es_risk'];
+  const rows=ids.map(id=>{const n=v.filter(r=>r.flags.includes(id)||r.gaps.includes(id)).length;return{id,n,pct:v.length?Math.round(100*n/v.length):0,risk:RISKS.includes(id)}}).sort((a,b)=>b.pct-a.pct);
+  document.getElementById('freq').innerHTML=rows.map(r=>`<div class="fbar${st.flag===r.id?' on':''}" data-f="${r.id}"><div><div class="l"><span>${CK[r.id].label}${r.risk?'':' <span style="color:var(--muted)">(missing)</span>'}</span></div><div class="t"><i style="width:${r.pct}%;background:${r.risk?'var(--r)':'var(--gap)'}"></i></div></div><span class="num" style="text-align:right;color:var(--ink2)">${r.pct}%</span></div>`).join('');
+}
+
+function oos(){
+  const o=OOS.filter(r=>st.lens==='All'?false:r.lens===st.lens);
+  if(!o.length){document.getElementById('oos').innerHTML='';return}
+  document.getElementById('oos').innerHTML=`<div class="oos"><h3>${o.length} of the most-criticised issuers here use sustainability-linked frameworks</h3><div class="h">Their bonds pay a higher coupon if a company-wide target is missed, but the money itself can go anywhere. The Green Bond Principles do not apply, so they are listed, not scored.</div><div class="oosg">`+o.map(r=>`<div class="oosc"><b>${esc(r.issuer)}</b> <span style="color:var(--muted)">· ${esc(r.country)}</span><div><a href="${esc(r.framework)}" target="_blank" rel="noopener">Framework PDF ↗</a></div>${r.news?`<div class="src">${esc(r.news.publisher)} · ${esc(r.news.date)}</div><a class="hl" href="${esc(r.news.url)}" target="_blank" rel="noopener">${esc(r.news.headline)} ↗</a>`:''}</div>`).join('')+'</div></div>';
+}
+function watch(v){
+  const w=v.filter(r=>r.risk!=='low').slice(0,6);
+  if(!w.length){document.getElementById('watch').innerHTML='';return}
+  document.getElementById('watch').innerHTML=`<div class="watchh"><h3>Read these first</h3><span>The ${w.length} frameworks in view with the most risk flags, each with the sentence that triggered it</span></div><div class="wgrid">`+w.map(r=>{
+    const f=r.flags[0]||r.unclear.find(x=>RISKS.includes(x));const e=r.rows.find(x=>x.id===f)||{};
+    return `<div class="wc ${r.risk}" data-id="${r.id}"><div class="t1"><div><b>${esc(r.issuer)}</b><div class="sub">${esc([r.type,r.country,r.year].filter(Boolean).join(' · '))}</div></div><span class="pill ${r.risk}">${r.risk}</span></div>
+    <div class="fl">${f?CK[f].label+(r.flags.includes(f)?'':' (unclear)'):''}${r.flags.length>1?` +${r.flags.length-1} more`:''}</div>${e.quote?`<div class="qq">“${esc(e.quote)}”</div><div class="pg">page ${e.page??'?'} ${e.verified?'<span class="ok">✓ found in PDF</span>':''}${r.news?` · in the news: ${esc(r.news.publisher)}`:''}</div>`:''}</div>`}).join('')+'</div>';
+}
+function rows(v){
+  if(!v.length){document.getElementById('rows').innerHTML='<div class="empty">No frameworks match these filters.</div>';return}
+  document.getElementById('rows').innerHTML=v.map(r=>{
+    const comp=COMPS.map(c=>`<i title="${c}: ${covOf(r,c)}%" style="background:${col(covOf(r,c))};opacity:${.35+.65*covOf(r,c)/100}"></i>`).join('');
+    const chips=r.flags.map(f=>`<span class="fc">${CK[f].label}</span>`).join('')+r.unclear.filter(x=>RISKS.includes(x)).map(f=>`<span class="fc u">${CK[f].label}?</span>`).join('');
+    return `<div class="tr" data-id="${r.id}"><div class="nm"><b>${esc(r.issuer)}${r.news?'<span class="news">NEWS</span>':''}</b><small>${esc([r.type,r.country,r.year].filter(Boolean).join(' · '))}</small></div>
+    <div class="lensc">${esc(r.lens)}</div>
+    <div class="al"><b class="num">${r.icma}</b><div class="t"><i style="width:${r.icma}%;background:${col(r.icma)}"></i></div></div>
+    <div class="comp">${comp}</div><div><span class="pill ${r.risk}"><i class="dot" style="background:currentColor"></i>${r.risk}</span></div>
+    <div class="flagchips">${chips||'<span style="color:var(--muted);font-size:12px">No flags</span>'}</div></div>`}).join('');
+}
+
+function ring(v){const R=40,C=2*Math.PI*R;return `<div class="ring"><svg width="96" height="96"><circle cx="48" cy="48" r="${R}" stroke="var(--panel2)" stroke-width="8" fill="none"/><circle cx="48" cy="48" r="${R}" stroke="${col(v)}" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="${C*v/100} ${C}" transform="rotate(-90 48 48)"/></svg><b class="num">${v}<small>ICMA</small></b></div>`}
+
+function item(r,x){
+  const c=CK[x.id];const pdf=r.framework+(x.page?`#page=${x.page}`:'');
+  const q=x.quote?`<div class="q">“${esc(x.quote)}”</div><div class="qmeta"><a href="${esc(pdf)}" target="_blank" rel="noopener">page ${x.page??'?'} ↗</a>${x.verified?'<span class="ok">✓ quote found in the PDF</span>':'<span class="warn">⚠ quote not found in the PDF text, read the page</span>'}</div>`:'';
+  return `<div class="item"><div class="top"><b>${c.label}</b><span class="prob num">p(yes) ${x.p.toFixed(2)}</span></div><div class="why">${esc(c.why)}</div>${q}</div>`;
+}
+
+function open(id){
+  const r=DATA.find(d=>d.id===id);if(!r)return;
+  document.querySelectorAll('.tr').forEach(t=>t.classList.toggle('sel',t.dataset.id===id));
+  const by=s=>r.rows.filter(x=>x.status===s);
+  const flags=by('flag'),miss=by('missing'),unc=by('unclear'),ok=r.rows.filter(x=>x.status==='present'||x.status==='clear');
+  const news=r.news?`<div class="sec"><h4>In the news</h4><div style="color:var(--muted);font-size:12px;margin:-4px 0 8px">Coverage of the issuer, linked for context. It may concern the company's wider business or an earlier bond rather than this framework.</div><div class="newscard"><div class="src">${esc(r.news.publisher)} · ${esc(r.news.date)}</div><a href="${esc(r.news.url)}" target="_blank" rel="noopener">${esc(r.news.headline)} ↗</a><p>${esc(r.news.summary)}</p></div></div>`:'';
+  document.getElementById('drawer').innerHTML=`<div class="dh"><button class="x" id="x">✕</button><span class="pill ${r.risk}"><i class="dot" style="background:currentColor"></i>${r.risk} risk</span><h2>${esc(r.issuer)}</h2>
+  <div class="meta">${[...new Set([r.type,r.sector,r.country,r.year&&('framework '+r.year),r.lens,r.pages&&(r.pages+' pages')].filter(Boolean))].map(m=>`<span>${esc(m)}</span>`).join('')}${r.truncated?'<span style="color:var(--a)">long document, first ~60k tokens read</span>':''}</div>
+  <div class="links"><a class="btn" href="${esc(r.framework)}" target="_blank" rel="noopener">Framework PDF ↗</a>${r.spo?`<a class="btn" href="${esc(r.spo)}" target="_blank" rel="noopener">Second-party opinion ↗</a>`:''}</div></div>
+  <div class="score2">${ring(r.icma)}<div>${COMPS.map(c=>`<div class="cbar"><span>${c}</span><div class="t"><i style="width:${covOf(r,c)}%;background:${col(covOf(r,c))}"></i></div><span class="num">${covOf(r,c)}%</span></div>`).join('')}</div></div>
+  ${news}
+  <div class="sec"><h4><i class="dot" style="background:var(--r)"></i>Risk flags · ${flags.length}</h4>${flags.map(x=>item(r,x)).join('')||'<div style="color:var(--muted)">None of the three risk patterns found.</div>'}</div>
+  ${unc.length?`<div class="sec"><h4><i class="dot" style="background:var(--u)"></i>Unclear, read it yourself · ${unc.length}</h4>${unc.map(x=>item(r,x)).join('')}</div>`:''}
+  <div class="sec"><h4><i class="dot" style="background:var(--gap)"></i>Missing from the framework · ${miss.length}</h4>${miss.map(x=>item(r,x)).join('')||'<div style="color:var(--muted)">Nothing missing.</div>'}</div>
+  <div class="sec"><details><summary>Present and clear · ${ok.length} checks, with quotes</summary>${ok.map(x=>item(r,x)).join('')}</details></div>`;
+  document.getElementById('drawer').classList.add('on');document.getElementById('scrim').classList.add('on');
+  document.getElementById('x').onclick=close;
+  if(location.hash!=='#issuer='+id)history.replaceState(null,'','#issuer='+id);
+}
+function close(){document.getElementById('drawer').classList.remove('on');document.getElementById('scrim').classList.remove('on');document.querySelectorAll('.tr.sel').forEach(t=>t.classList.remove('sel'));history.replaceState(null,'',st.lens==='All'?location.pathname:'#lens='+encodeURIComponent(st.lens))}
+
+function method(){
+  document.getElementById('skipped').innerHTML=SKIPPED.map(x=>`<span title="${esc(x.why)}"><b style="color:var(--ink)">${esc(x.issuer)}</b> · ${esc(x.why)}</span>`).join('');
+  document.getElementById('mt').innerHTML='<tr><th>Component</th><th>Check</th><th>Question asked of the framework</th><th>Why it matters</th></tr>'+CHECKS.map(c=>`<tr><td><span class="k">${c.component}</span></td><td><b>${c.label}</b>${c.kind==='risk'?' <span style="color:var(--r);font-size:11px">RISK</span>':''}</td><td style="color:var(--ink2)">${esc(c.question)}</td><td style="color:var(--ink2)">${esc(c.why)}</td></tr>`).join('');
+}
+
+function render(){
+  const m=isMethod();
+  document.getElementById('explore').style.display=m?'none':'block';
+  document.getElementById('method').classList.toggle('on',m);
+  nav();
+  if(m)return;
+  const v=view();
+  document.getElementById('lensintro').innerHTML=LENS_NOTE[st.lens]+(st.flag?` Showing frameworks with <b>${CK[st.flag].label.toLowerCase()}</b>. <a href="#" id="clr">Clear</a>`:'');
+  scatter(v);freq(v);oos();watch(v);rows(v);
+  const c=document.getElementById('clr');if(c)c.onclick=e=>{e.preventDefault();st.flag=null;render()};
+}
+
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-l],[data-m],[data-r],[data-f],.tr,.pt,.wc,[data-s]');if(!t)return;
+  if(t.dataset.l){st.lens=t.dataset.l;history.replaceState(null,'',st.lens==='All'?location.pathname:'#lens='+encodeURIComponent(st.lens));render()}
+  else if(t.dataset.m){history.replaceState(null,'','#method');render()}
+  else if(t.dataset.r){st.risk.has(t.dataset.r)?st.risk.delete(t.dataset.r):st.risk.add(t.dataset.r);render()}
+  else if(t.dataset.f){st.flag=st.flag===t.dataset.f?null:t.dataset.f;render()}
+  else if(t.dataset.s){st.sort=t.dataset.s;render()}
+  else open(t.dataset.id);
+});
+document.addEventListener('input',e=>{if(e.target.id==='q'){st.q=e.target.value;const p=e.target.selectionStart;render();const q=document.getElementById('q');q.focus();q.setSelectionRange(p,p)}});
+document.addEventListener('change',e=>{if(e.target.id==='sort'){st.sort=e.target.value;render()}});
+document.getElementById('scrim').onclick=close;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+function fromHash(){const h=decodeURIComponent(location.hash);const l=h.match(/^#lens=(.+)/);if(l)st.lens=l[1];render();const i=h.match(/^#issuer=(.+)/);if(i)open(i[1])}
+window.addEventListener('hashchange',fromHash);
+hero();method();fromHash();
+</script></body></html>

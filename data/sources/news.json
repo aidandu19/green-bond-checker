@@ -1,0 +1,344 @@
+[
+  {
+    "id": "eni-2023",
+    "issuer": "Eni S.p.A.",
+    "type": "Corporate",
+    "sector": "Oil and gas",
+    "country": "Italy",
+    "lens": "In the news",
+    "framework": "https://eni.com/content/dam/enicom/documents/ita/investor/finanza-sostenibile/Sustainability-Linked-Financing-Framework-April-2023.pdf",
+    "framework_year": 2023,
+    "spo": "https://eni.com/content/dam/enicom/documents/ita/investor/finanza-sostenibile/Second-Party-Opinion-on-Eni-s-Sustainability-Linked-Financing-Framework-April-2023.pdf",
+    "news": {
+      "headline": "How Italy's Largest Fossil Fuel Company Uses 'Green' Bonds as a Loophole to Keep Financing Hydrocarbons",
+      "publisher": "DeSmog",
+      "date": "2024-09-16",
+      "url": "https://www.desmog.com/2024/09/16/enhow-italys-largest-fossil-fuel-company-uses-green-bonds-as-a-loophole-to-keep-financing-hydrocarbons/",
+      "summary": "DeSmog reported that researchers at the Anthropocene Fixed Income Institute argued Eni's sustainability-linked bonds would do little for the climate because their targets leave out Scope 3 emissions and lean on carbon offsets."
+    }
+  },
+  {
+    "id": "repsol-2017",
+    "issuer": "Repsol S.A.",
+    "type": "Corporate",
+    "sector": "Oil and gas",
+    "country": "Spain",
+    "lens": "In the news",
+    "framework": "https://www.repsol.com/content/dam/repsol-corporate/es/accionistas-e-inversores/pdf/repsol-green-bond-framework.pdf",
+    "framework_year": 2017,
+    "spo": "https://www.repsol.com/content/dam/repsol-corporate/es/accionistas-e-inversores/pdf/repsol-greenbond-second-party-opinion.pdf",
+    "news": {
+      "headline": "An oil & gas bond we knew would come eventually: Repsol: Good on GBPs, not so sure on green credentials",
+      "publisher": "Climate Bonds Initiative",
+      "date": "2017-05-23",
+      "url": "https://www.climatebonds.net/news-events/blog/oil-gas-bond-knew-would-come-eventually-repsol-good-gbps-sure-green-credentials",
+      "summary": "The Climate Bonds Initiative said Repsol's refinery-efficiency green bond aligned with the Green Bond Principles but questioned its green credentials, arguing the projected emissions savings were small and the upgrades could extend refinery lifetimes."
+    }
+  },
+  {
+    "id": "enbridge-2021",
+    "issuer": "Enbridge Inc.",
+    "type": "Corporate",
+    "sector": "Oil and gas pipelines",
+    "country": "Canada",
+    "lens": "In the news",
+    "framework": "https://www.enbridge.com/~/media/Enb/Documents/Reports/Sustainability%20Report%202020/SLB-Framework_2021_FINAL.pdf",
+    "framework_year": 2021,
+    "spo": "https://www.iss-corporate.com/file/documents/spo/spo-20210617-enbridge.pdf",
+    "news": {
+      "headline": "Royal Bank of Canada accused of \"greenwashing\" over pipeline company loan",
+      "publisher": "Global Trade Review",
+      "date": "2021-09-29",
+      "url": "https://www.gtreview.com/news/sustainability/royal-bank-of-canada-accused-of-greenwashing-over-pipeline-company-loan/",
+      "summary": "Global Trade Review reported that campaign group Stand.Earth accused RBC and other Canadian banks of greenwashing for backing Enbridge's US$1.2bn sustainability-linked bond, arguing its targets were weak."
+    }
+  },
+  {
+    "id": "snam-2024",
+    "issuer": "Snam S.p.A.",
+    "type": "Corporate",
+    "sector": "Gas transmission and storage",
+    "country": "Italy",
+    "lens": "In the news",
+    "framework": "https://www.snam.it/content/dam/snam/pages-attachments/it/investor-relations/documents/sustainable-finance/2024/Sustainable_Finance_Framework_2024.pdf",
+    "framework_year": 2024,
+    "spo": "https://www.iss-corporate.com/file/documents/spo/spo-20240209_SNAM.pdf",
+    "news": {
+      "headline": "Collector of labelled debt: Snam's net-zero transition plan has much to prove",
+      "publisher": "Institute for Energy Economics and Financial Analysis (IEEFA)",
+      "date": "2025-01-27",
+      "url": "https://ieefa.org/resources/collector-labelled-debt-snams-net-zero-transition-plan-has-much-prove",
+      "summary": "IEEFA argued that much of Snam's project pipeline does not meet EU taxonomy criteria, so proceeds of its labelled debt may fund assets with a higher risk of carbon lock-in."
+    }
+  },
+  {
+    "id": "orlen-2021",
+    "issuer": "ORLEN S.A. (formerly PKN Orlen)",
+    "type": "Corporate",
+    "sector": "Oil refining and petrochemicals",
+    "country": "Poland",
+    "lens": "In the news",
+    "framework": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/sustainable-development/green-finance/documents/PKN%20ORLEN%20Green%20Finance%20Framework%20052021%20FINAL1.pdf.coredownload.pdf",
+    "framework_year": 2021,
+    "spo": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/sustainable-development/green-finance/documents/Second%20Party%20Opinion.pdf.coredownload.pdf",
+    "news": {
+      "headline": "Tracking the 'Green Eagle': Unpacking CEE's biggest oil company's promises to 'go green'",
+      "publisher": "VSquare",
+      "date": "2024-10-24",
+      "url": "https://vsquare.org/orlen-oil-green-transformation-poland-gas-usa/",
+      "summary": "VSquare reported that Orlen's 2030 green pledges, which helped draw strong investor demand for its EUR 500 million green bond, omit emissions from the fuels it sells and rely on unproven technologies such as carbon capture."
+    }
+  },
+  {
+    "id": "air-france-klm-2022",
+    "issuer": "Air France-KLM",
+    "type": "Corporate",
+    "sector": "Airlines",
+    "country": "France",
+    "lens": "In the news",
+    "framework": "https://www.airfranceklm.com/sites/default/files/2022-12/AFK_ESG_V5_VA.pdf",
+    "framework_year": 2022,
+    "spo": "https://www.AirFranceKLM.com/sites/default/files/2022-12/Assessment%20-%20Air-FranceKLM-Group%20-%2020Dec22.pdf",
+    "news": {
+      "headline": "Airline SLB debate takes off with Air France-KLM",
+      "publisher": "IFR",
+      "date": "2023-01-12",
+      "url": "https://www.ifre.com/esg/2055244/airline-slb-debate-takes-off-with-air-france-klm",
+      "summary": "IFR reported that analysts questioned whether the bond's emissions-intensity target, rather than an absolute emissions target, was ambitious enough for an airline."
+    }
+  },
+  {
+    "id": "jbs-2021",
+    "issuer": "JBS",
+    "type": "Corporate",
+    "sector": "Meat processing",
+    "country": "Brazil",
+    "lens": "In the news",
+    "framework": "https://api.mziq.com/mzfilemanager/v2/d/043a77e1-0127-4502-bc5b-21427b991b22/132dcca0-1229-2079-d213-f7e1536c7f7e?origin=1",
+    "framework_year": 2021,
+    "spo": "https://www.iss-corporate.com/file/documents/spo/spo-20210608-jbs.pdf",
+    "news": {
+      "headline": "JBS Sets Dubious Record with “Sustainable” Bond",
+      "publisher": "Mighty Earth",
+      "date": "2021-12-01",
+      "url": "https://mightyearth.org/article/media-release-jbs-sets-dubious-record-with-sustainable-bond/",
+      "summary": "Mighty Earth argued that JBS was misusing the sustainability label because of its links to deforestation and that the bond did not require proceeds to fund sustainability projects."
+    }
+  },
+  {
+    "id": "marfrig-2019",
+    "issuer": "Marfrig Global Foods",
+    "type": "Corporate",
+    "sector": "Meat processing",
+    "country": "Brazil",
+    "lens": "In the news",
+    "framework": "https://api.mziq.com/mzfilemanager/v2/d/b8180300-b881-4e6c-b970-12ad72a86ec8/bd0c8bc6-f9f0-abc2-1d91-c888455bfcc9?origin=2",
+    "framework_year": 2019,
+    "spo": "https://api.mziq.com/mzfilemanager/v2/d/b8180300-b881-4e6c-b970-12ad72a86ec8/0d1c0824-d104-f8fa-fa4b-c94b239c90ff?origin=2",
+    "news": {
+      "headline": "Marfrig's Transition Bond",
+      "publisher": "FAIRR Initiative",
+      "date": "2019-08-22",
+      "url": "https://www.fairr.org/resources/reports/marfrigs-transition-bond",
+      "summary": "The FAIRR Initiative questioned the bond's additionality and said Marfrig's monitoring of indirect cattle suppliers linked to deforestation remained a key weakness."
+    }
+  },
+  {
+    "id": "adani-green-energy-2021",
+    "issuer": "Adani Green Energy",
+    "type": "Corporate",
+    "sector": "Renewable power",
+    "country": "India",
+    "lens": "In the news",
+    "framework": "https://www.adanigreenenergy.com/-/media/Project/GreenEnergy/Investor-Downloads/Green-Assurance-Report-AGEL/AGEL-Green-Financing-Framework.pdf",
+    "framework_year": 2021,
+    "spo": "https://www.adanigreenenergy.com/-/media/Project/GreenEnergy/Corporate-Governance/Others/SPO-Green-Financing-Framework.pdf",
+    "news": {
+      "headline": "Activists Ask Bondholders to Stop Funding Adani’s Coal Empire",
+      "publisher": "Bloomberg",
+      "date": "2023-01-30",
+      "url": "https://www.bloomberg.com/news/articles/2023-01-30/activists-ask-bondholders-to-stop-funding-adani-s-coal-empire",
+      "summary": "Bloomberg reported that campaigners urged bond investors to shun the Adani Group, arguing that short-seller allegations undermined confidence that green bond proceeds would be adequately ringfenced."
+    }
+  },
+  {
+    "id": "volkswagen-2022",
+    "issuer": "Volkswagen AG",
+    "type": "Corporate",
+    "sector": "Automotive",
+    "country": "Germany",
+    "lens": "In the news",
+    "framework": "https://www.volkswagen-group.com/en/publications/corporate/volkswagen-group-green-finance-framework-2022-2112/download?disposition=attachment",
+    "framework_year": 2022,
+    "spo": "https://mstar-sustops-cdn-mainwebsite-s3.s3.amazonaws.com/docs/default-source/spos/volkswagen-aktiengesellschaft-green-finance-framework-second-party-opinion.pdf",
+    "news": {
+      "headline": "Volkswagen is the latest carmaker to tap the red-hot green-bond market to fund its EV ambitions",
+      "publisher": "Bloomberg (via Fortune)",
+      "date": "2020-09-16",
+      "url": "https://fortune.com/2020/09/16/volkswagen-green-bonds-ev-electric-vehicles/",
+      "summary": "Bloomberg reported that Volkswagen's debut green bond was seen as a test of whether investors had moved past the Dieselgate emissions scandal, with lawsuits still outstanding."
+    }
+  },
+  {
+    "id": "hm-group-2021",
+    "issuer": "H&M Group",
+    "type": "Corporate",
+    "sector": "Apparel retail",
+    "country": "Sweden",
+    "lens": "In the news",
+    "framework": "https://hmgroup.com/wp-content/uploads/2021/02/HM_Sustainability-Linked-Bond-Framework.pdf",
+    "framework_year": 2021,
+    "spo": "https://mstar-sustops-cdn-mainwebsite-s3.s3.amazonaws.com/docs/default-source/spos/hm-sustainability-linked-bond-second-party-opinion.pdf",
+    "news": {
+      "headline": "Ethical debt is the new bespoke fashion",
+      "publisher": "Planet Tracker",
+      "date": "2021-03-08",
+      "url": "https://planet-tracker.org/ethical-debt-is-the-new-bespoke-fashion/",
+      "summary": "Planet Tracker questioned whether the KPIs in H&M's sustainability-linked bond could be more ambitious, noting its plan for cutting supplier emissions was only briefly outlined."
+    }
+  },
+  {
+    "id": "enel-2024",
+    "issuer": "Enel",
+    "type": "Corporate",
+    "sector": "Utilities",
+    "country": "Italy",
+    "lens": "In the news",
+    "framework": "https://www.enel.com/content/dam/enel-com/documenti/investitori/investire-in-enel/programmi-principali/en/sustainability-linked-financing-framework_january2024.pdf",
+    "framework_year": 2024,
+    "spo": "https://www.enel.com/content/dam/enel-com/documenti/investitori/investire-in-enel/programmi-principali/en/second-party-opinion-on-sustainability-linked-financing-framework_january2024.pdf",
+    "news": {
+      "headline": "Enel KPI miss seen as watershed moment for sustainability-linked bond market",
+      "publisher": "IPE",
+      "date": "2024-04-30",
+      "url": "https://www.ipe.com/news/enel-kpi-miss-a-watershed-moment-for-sustainability-linked-bond-market/10072975.article",
+      "summary": "IPE reported that Enel missed its 2023 emissions-intensity target, triggering coupon step-ups on its sustainability-linked bonds, and cited investor and analyst skepticism about the ambition of targets and the incentives the structure creates."
+    }
+  },
+  {
+    "id": "edf-2022",
+    "issuer": "EDF (Electricite de France)",
+    "type": "Corporate",
+    "sector": "Utilities (nuclear)",
+    "country": "France",
+    "lens": "In the news",
+    "framework": "https://www.edf.fr/sites/groupe/files/2022-07/edf-green-bond-framework-2022-07-12.pdf",
+    "framework_year": 2022,
+    "spo": "https://www.edf.fr/sites/groupe/files/2022-07/edf-second-opinion-cicero-2022-07-09.pdf",
+    "news": {
+      "headline": "Once-Unthinkable Nuclear Green Bonds Are Coming to Europe",
+      "publisher": "Bloomberg",
+      "date": "2022-07-20",
+      "url": "https://www.bloomberg.com/news/articles/2022-07-20/once-unthinkable-nuclear-green-bonds-are-coming-to-europe",
+      "summary": "Bloomberg reported that EDF added nuclear to its green financing framework after the EU taxonomy decision, while some ethical bond funds said they would keep excluding nuclear over waste and long-term risk concerns."
+    }
+  },
+  {
+    "id": "barclays-2021",
+    "issuer": "Barclays",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "United Kingdom",
+    "lens": "In the news",
+    "framework": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/debtinvestors/creditratings/20211021-Barclays-Green-Issuance-Framework-July-2021.pdf",
+    "framework_year": 2021,
+    "spo": null,
+    "news": {
+      "headline": "Barclays’ billions of ‘sustainable’ finance for fossil fuel industry is greenwash, says investor",
+      "publisher": "The Bureau of Investigative Journalism",
+      "date": "2024-05-13",
+      "url": "https://thebureauinvestigates.com/stories/2024-05-13/barclays-billions-of-sustainable-finance-for-fossil-fuel-industry-is-greenwash-says-investor",
+      "summary": "The Bureau of Investigative Journalism reported that an investor called Barclays' classification of billions in fossil fuel deals as sustainable finance greenwash, citing weak targets and small penalties, which Barclays disputed."
+    }
+  },
+  {
+    "id": "hsbc-2024",
+    "issuer": "HSBC",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "United Kingdom",
+    "lens": "In the news",
+    "framework": "https://hsbc.com/-/files/hsbc/investors/fixed-income-investors/green-and-sustainability-bonds/pdfs/241008-hsbc-green-financing-framework.pdf?download=1",
+    "framework_year": 2024,
+    "spo": "https://hsbc.com/-/files/hsbc/investors/fixed-income-investors/green-and-sustainability-bonds/pdfs/241008-hsbc-green-financing-framework-second-party-opinion.pdf?download=1",
+    "news": {
+      "headline": "HSBC ads banned for misleading consumers about green credentials",
+      "publisher": "The Irish Times (Financial Times)",
+      "date": "2022-10-19",
+      "url": "https://www.irishtimes.com/business/financial-services/2022/10/19/hsbc-ads-banned-for-misleading-consumers-about-green-credentials",
+      "summary": "The Financial Times reported that the UK Advertising Standards Authority banned two HSBC climate ads for omitting material information about the bank's continued financing of high-emitting industries."
+    }
+  },
+  {
+    "id": "deutsche-bank-2022",
+    "issuer": "Deutsche Bank",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "Germany",
+    "lens": "In the news",
+    "framework": "https://investor-relations.db.com/files/documents/green-financing/Green-Financing-Framework-June-2022-Englisch.pdf",
+    "framework_year": 2022,
+    "spo": null,
+    "news": {
+      "headline": "Deutsche Bank’s asset manager fined €25mn over greenwashing scandal",
+      "publisher": "The Irish Times (Financial Times)",
+      "date": "2025-04-02",
+      "url": "https://www.irishtimes.com/business/2025/04/02/deutsche-banks-asset-manager-fined-25mn-over-greenwashing-scandal/",
+      "summary": "The Financial Times reported that Frankfurt prosecutors fined Deutsche Bank's majority-owned asset manager DWS 25 million euros, saying it had misled investors about its green credentials between 2020 and 2023, without an admission of guilt."
+    }
+  },
+  {
+    "id": "bnp-paribas-2025",
+    "issuer": "BNP Paribas",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "France",
+    "lens": "In the news",
+    "framework": "https://invest.bnpparibas/document/green-bond-framework-may-2025",
+    "framework_year": 2025,
+    "spo": "https://invest.bnpparibas/document/green-bond-iss-second-party-opinion-15-may-2025",
+    "news": {
+      "headline": "BNP Paribas sued in France over fossil-fuel financing",
+      "publisher": "RTÉ (Reuters)",
+      "date": "2023-02-23",
+      "url": "https://www.rte.ie/news/business/2023/0223/1358326-bnp-paribas-sued-in-france-over-fossil-fuel-financing",
+      "summary": "Reuters reported that three climate groups sued BNP Paribas, arguing its general lending to oil and gas majors let it make climate-friendly claims such as Net Zero Banking Alliance membership while backing harmful projects, which the bank contested."
+    }
+  },
+  {
+    "id": "standard-chartered-2023",
+    "issuer": "Standard Chartered",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "United Kingdom",
+    "lens": "In the news",
+    "framework": "https://www.sc.com/en/uploads/sites/66/content/docs/sustainability-bond-framework-2023.pdf",
+    "framework_year": 2023,
+    "spo": "https://www.sc.com/en/uploads/sites/66/content/docs/sustainability-bond-framework-second-opinion-2023.pdf",
+    "news": {
+      "headline": "Standard Chartered’s net-zero pledge called into question for financing Thai gas plant",
+      "publisher": "Eco-Business",
+      "date": "2022-02-16",
+      "url": "https://eco-business.com/news/standard-chartereds-net-zero-pledge-called-into-question-for-financing-thai-gas-plant",
+      "summary": "Eco-Business reported that campaign group Market Forces said Standard Chartered's net-zero pledge was undermined by its financing of a Thai gas plant, arguing that banks backing fossil fuel expansion while claiming net zero were greenwashing."
+    }
+  },
+  {
+    "id": "rwe-2023",
+    "issuer": "RWE",
+    "type": "Corporate",
+    "sector": "Utilities",
+    "country": "Germany",
+    "lens": "In the news",
+    "framework": "https://www.rwe.com/-/media/RWE/documents/05-investor-relations/anleihen-und-rating/23-06-20-RWE-green-financing-framework-2023.pdf",
+    "framework_year": 2023,
+    "spo": "https://www.rwe.com/-/media/RWE/documents/05-investor-relations/anleihen-und-rating/23-06-20-RWE-green-financing-framework-second-party-opinion-2023.pdf",
+    "news": {
+      "headline": "The Greenwashing Files: RWE",
+      "publisher": "ClientEarth",
+      "date": "2021-03-25",
+      "url": "https://www.clientearth.org/projects/the-greenwashing-files/rwe",
+      "summary": "ClientEarth argued that RWE's green messaging sat uneasily with most of its 2020 power generation coming from non-renewable sources, including lignite, and with a coal phase-out timeline it said was too slow."
+    }
+  }
+]

@@ -1,0 +1,200 @@
+[
+ {
+  "id": "dbsa-2026",
+  "issuer": "Development Bank of Southern Africa",
+  "type": "DFI",
+  "sector": "Development finance",
+  "country": "South Africa",
+  "lens": "South Africa and Africa",
+  "framework": "https://www.dbsa.org/sites/default/files/media/documents/2026-11/DBSA_Sustainable%20Finance%20Framework.pdf",
+  "framework_year": 2026,
+  "spo": "https://www.dbsa.org/sites/default/files/media/documents/2026-11/DBSA_Second%20Party%20Opinion.pdf"
+ },
+ {
+  "id": "idc-2026",
+  "issuer": "Industrial Development Corporation of South Africa",
+  "type": "DFI",
+  "sector": "Development finance",
+  "country": "South Africa",
+  "lens": "South Africa and Africa",
+  "framework": "https://www.idc.co.za/wp-content/uploads/2026/02/IDC-SBF-Doc-JAN-26.pdf",
+  "framework_year": 2026,
+  "spo": "https://www.idc.co.za/wp-content/uploads/2026/02/IDC-SPO-Update.pdf"
+ },
+ {
+  "id": "republic-of-south-africa-2026",
+  "issuer": "Republic of South Africa (National Treasury)",
+  "type": "Sovereign",
+  "sector": "Sovereign",
+  "country": "South Africa",
+  "lens": "South Africa and Africa",
+  "framework": "https://investor.treasury.gov.za/Publications/Sustainable%20Finance%20Frameworks/Republic%20of%20South%20Africa%20-%20UoP%20Sustainable%20Finance%20Framework.pdf",
+  "framework_year": 2026,
+  "spo": "https://investor.treasury.gov.za/Publications/Sustainable%20Finance%20Frameworks/Second%20Party%20Opinion%20-%20Republic%20of%20South%20Africa%20UoP%20Sustainable%20Finance%20Framework.pdf"
+ },
+ {
+  "id": "standard-bank-group-2026",
+  "issuer": "Standard Bank Group",
+  "type": "Financial",
+  "sector": "Banking",
+  "country": "South Africa",
+  "lens": "South Africa and Africa",
+  "framework": "https://reporting.standardbank.com/static_file/Investor%20Relations/Documents/Debt-investors/SBG-Sustainable-Bond-Framework(s)-and-Second-Party-Opinions/SBG%20Sustainable%20Finance%20Fundraising%20and%20Product%20Framework%20-%20May%202026.pdf",
+  "framework_year": 2026,
+  "spo": "https://reporting.standardbank.com/static_file/Investor%20Relations/Documents/Debt-investors/SBG-Sustainable-Bond-Framework(s)-and-Second-Party-Opinions/SBG%20UoP%20SPO%20May%202026.pdf"
+ },
+ {
+  "id": "nedbank-2025",
+  "issuer": "Nedbank Group",
+  "type": "Financial",
+  "sector": "Banking",
+  "country": "South Africa",
+  "lens": "South Africa and Africa",
+  "framework": "https://group.nedbank.co.za/content/dam/group/pdf/04_sdg-issuances/nedbank-sustainable-fundraising-framework/nedbank-sustainable-finance-fundraising-framework-2025.pdf",
+  "framework_year": 2025,
+  "spo": null
+ },
+ {
+  "id": "absa-group-2023",
+  "issuer": "Absa Group",
+  "type": "Financial",
+  "sector": "Banking",
+  "country": "South Africa",
+  "lens": "South Africa and Africa",
+  "framework": "https://www.absa.africa/wp-content/uploads/2023/12/Absa-Sustainable-Finance-Issuance-Framework-December-202356.pdf",
+  "framework_year": 2023,
+  "spo": "https://www.absa.africa/wp-content/uploads/2023/12/ABSA-Sustainable-Finance-Issuance-Framework-SPO-December-2023.pdf"
+ },
+ {
+  "id": "firstrand-2024",
+  "issuer": "FirstRand",
+  "type": "Financial",
+  "sector": "Banking",
+  "country": "South Africa",
+  "lens": "South Africa and Africa",
+  "framework": "https://www.firstrand.co.za/media/investors/policies-and-practice/pdf/firstrand-sustainable-finance-framework-2024.pdf",
+  "framework_year": 2024,
+  "spo": "https://www.firstrand.co.za/media/investors/policies-and-practice/pdf/SPO-firstrand-sustainable-finance-framework.pdf"
+ },
+ {
+  "id": "investec-2022",
+  "issuer": "Investec Group",
+  "type": "Financial",
+  "sector": "Banking",
+  "country": "South Africa",
+  "lens": "South Africa and Africa",
+  "framework": "https://www.investec.com/content/dam/south-africa/welcome-to-investec/corporate-responsibility/Group-Sustainable-Finance-Framework-April22.pdf",
+  "framework_year": 2022,
+  "spo": null
+ },
+ {
+  "id": "growthpoint-properties-2024",
+  "issuer": "Growthpoint Properties",
+  "type": "Corporate",
+  "sector": "Real estate",
+  "country": "South Africa",
+  "lens": "South Africa and Africa",
+  "framework": "https://growthpoint.co.za/api/media/file/Growthpoint-Green-Bond-Framework-2024-V2.pdf",
+  "framework_year": 2024,
+  "spo": "https://growthpoint.co.za/api/media/file/Growthpoint-Green-Bond-Framework-SPO-25-Nov-22-1.pdf"
+ },
+ {
+  "id": "city-of-cape-town-2018",
+  "issuer": "City of Cape Town",
+  "type": "Municipal",
+  "sector": "Municipal infrastructure",
+  "country": "South Africa",
+  "lens": "South Africa and Africa",
+  "framework": "https://www.capetown.gov.za/_documents/resource.capetown.gov.za/documentcentre/Documents/Financial%20documents/Green%20Bond%20%E2%80%93%20KPMG%E2%80%99s%20Post-Issuance%20Report.pdf",
+  "framework_year": 2018,
+  "spo": "https://www.capetown.gov.za/_documents/resource.capetown.gov.za/documentcentre/Documents/Financial%20documents/Moody's%20Updated%20GBA%20Report%20-%203%20June%202019.pdf"
+ },
+ {
+  "id": "egypt-sovereign-2022",
+  "issuer": "Arab Republic of Egypt",
+  "type": "Sovereign",
+  "sector": "Sovereign",
+  "country": "Egypt",
+  "lens": "South Africa and Africa",
+  "framework": "https://cdn.climatepolicyradar.org/navigator/EGY/2022/egypt-s-sovereign-sustainable-financing-framework_566e0fda821304aab263180928064d64.pdf",
+  "framework_year": 2022,
+  "spo": null
+ },
+ {
+  "id": "nigeria-sovereign-2025",
+  "issuer": "Federal Republic of Nigeria",
+  "type": "Sovereign",
+  "sector": "Sovereign",
+  "country": "Nigeria",
+  "lens": "South Africa and Africa",
+  "framework": "https://www.dmo.gov.ng/5336-federal-republic-of-nigeria-sustainable-bond-framework/file",
+  "framework_year": 2025,
+  "spo": null
+ },
+ {
+  "id": "ghana-sovereign-2021",
+  "issuer": "Republic of Ghana",
+  "type": "Sovereign",
+  "sector": "Sovereign",
+  "country": "Ghana",
+  "lens": "South Africa and Africa",
+  "framework": "https://mofep.gov.gh/sites/default/files/news/Ghana-Sustainable-Financing-Framework.pdf",
+  "framework_year": 2021,
+  "spo": "https://mofep.gov.gh/sites/default/files/news/Republic-of-Ghana-Sustainable-Financing-Framework-Second-Party-Opinion.pdf"
+ },
+ {
+  "id": "benin-sovereign-2025",
+  "issuer": "Republic of Benin",
+  "type": "Sovereign",
+  "sector": "Sovereign",
+  "country": "Benin",
+  "lens": "South Africa and Africa",
+  "framework": "https://finances.bj/wp-content/uploads/2025/10/Republic-of-Benin_Green-Bond-Framework.pdf",
+  "framework_year": 2025,
+  "spo": null
+ },
+ {
+  "id": "ocp-group-2023",
+  "issuer": "OCP Group",
+  "type": "Corporate",
+  "sector": "Fertilisers and mining",
+  "country": "Morocco",
+  "lens": "South Africa and Africa",
+  "framework": "https://ocpsiteprodsa.blob.core.windows.net/media/2023-04/OCP-Green-Financing-Framework.pdf",
+  "framework_year": 2023,
+  "spo": null
+ },
+ {
+  "id": "access-bank-2024",
+  "issuer": "Access Bank",
+  "type": "Financial",
+  "sector": "Banking",
+  "country": "Nigeria",
+  "lens": "South Africa and Africa",
+  "framework": "https://www.accessbankplc.com/access/media/documents/SUSTAINABILITY-BOND-AND-SUSTAINABLE-FINANCE-FRAMEWORK.pdf",
+  "framework_year": 2024,
+  "spo": null
+ },
+ {
+  "id": "absa-bank-botswana-2023",
+  "issuer": "Absa Bank Botswana",
+  "type": "Financial",
+  "sector": "Banking",
+  "country": "Botswana",
+  "lens": "South Africa and Africa",
+  "framework": "https://apis.bse.co.bw/storage/disclosures/08/2025/4178.pdf",
+  "framework_year": 2023,
+  "spo": null
+ },
+ {
+  "id": "shelter-afrique-2026",
+  "issuer": "Shelter Afrique Development Bank",
+  "type": "DFI",
+  "sector": "Housing finance",
+  "country": "Kenya (pan-African)",
+  "lens": "South Africa and Africa",
+  "framework": "https://www.content.shelterafrique.org/en/wp-content/uploads/2026/07/SUSTAINABLE-FINANCE-FRAMEWORK-Shafdb.pdf",
+  "framework_year": 2026,
+  "spo": null
+ }
+]

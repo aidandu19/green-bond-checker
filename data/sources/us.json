@@ -1,0 +1,178 @@
+[
+  {
+    "id": "nypa-2024",
+    "issuer": "New York Power Authority",
+    "type": "Municipal",
+    "sector": "Public power utility",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://edge.sitecorecloud.io/newyorkpowe1810-nypa32f6-prodnewd354-e629/media/Feature/nypa-sites/Investor-Relations-Documents/Green-Bonds/Green-Bond-Reports/NYPA-Green-Bond-Framework.pdf",
+    "framework_year": 2024,
+    "spo": "https://mstar-sustops-cdn-mainwebsite-s3.s3.amazonaws.com/docs/default-source/spos/new-york-power-authority-green-bond-and-green-commercial-paper-notes-framework-second-party-opinion.pdf?sfvrsn=784978d9_1"
+  },
+  {
+    "id": "jpmorgan-chase-2022",
+    "issuer": "JPMorgan Chase & Co.",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/documents/jpmc-sustainable-bond-framework.pdf",
+    "framework_year": 2022,
+    "spo": null
+  },
+  {
+    "id": "citigroup-2025",
+    "issuer": "Citigroup",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://www.citigroup.com/rcs/citigpa/storage/public/sustainable-issuance-framework-2025.pdf",
+    "framework_year": 2025,
+    "spo": "https://mstar-sustops-cdn-mainwebsite-s3.s3.amazonaws.com/docs/default-source/spos/citi-sustainable-issuance-framework-second-party-opinion-(2025).pdf?sfvrsn=f392b8_1"
+  },
+  {
+    "id": "goldman-sachs-2021",
+    "issuer": "Goldman Sachs Group",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://www.goldmansachs.com/investor-relations/creditor-information/gs-sustainability-issuance-framework.pdf",
+    "framework_year": 2021,
+    "spo": "https://mstar-sustops-cdn-mainwebsite-s3.s3.amazonaws.com/docs/default-source/spos/goldman-sachs-sustainability-issuance-framework-second-party-opinion.pdf"
+  },
+  {
+    "id": "morgan-stanley-2025",
+    "issuer": "Morgan Stanley",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://www.morganstanley.com/content/dam/msdotcom/en/assets/pdfs/Morgan_Stanley_Sustainable_Issuance_Framework.pdf",
+    "framework_year": 2025,
+    "spo": "https://www.morganstanley.com/content/dam/msdotcom/en/assets/pdfs/Morgan_Stanley_Sustainable_Issuance_Framework_Second-Party_Opinion.pdf"
+  },
+  {
+    "id": "verizon-2020",
+    "issuer": "Verizon Communications",
+    "type": "Corporate",
+    "sector": "Telecoms",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://www.verizon.com/about/sites/default/files/Green-Financing-Framework-2020.pdf",
+    "framework_year": 2020,
+    "spo": "https://mstar-sustops-cdn-mainwebsite-s3.s3.amazonaws.com/docs/default-source/spos/verizon-green-financing-framework-second-party-opinion6d0a962e-3e8c-497c-a31e-e9c5dde9144b.pdf?sfvrsn=e0e47299_1"
+  },
+  {
+    "id": "pepsico-2022",
+    "issuer": "PepsiCo",
+    "type": "Corporate",
+    "sector": "Food and beverage",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://media.potatopro.com/pepsico-green-bond-framework-2022.pdf",
+    "framework_year": 2022,
+    "spo": null
+  },
+  {
+    "id": "pfizer-2021",
+    "issuer": "Pfizer",
+    "type": "Corporate",
+    "sector": "Pharmaceuticals",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://cdn.pfizer.com/pfizercom/2021-08/Sustainability-Bond-Framework-AUG2021.pdf",
+    "framework_year": 2021,
+    "spo": "https://cdn.pfizer.com/pfizercom/2021-08/Pfizer-%20SPO-Update-vF-AUG2021.pdf"
+  },
+  {
+    "id": "amazon-2021",
+    "issuer": "Amazon.com",
+    "type": "Corporate",
+    "sector": "Technology and retail",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://assets.aboutamazon.com/3f/db/e04167c2423eba5bcba9d1f7c562/amazon-sustainable-bond-framework.pdf",
+    "framework_year": 2021,
+    "spo": "https://www.iss-corporate.com/file/documents/spo/spo-20210507-amazon.pdf"
+  },
+  {
+    "id": "salesforce-2021",
+    "issuer": "Salesforce",
+    "type": "Corporate",
+    "sector": "Software",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://s205.q4cdn.com/626266368/files/doc_downloads/bond/Salesforce-Sustainable-Bond-Framework.pdf",
+    "framework_year": 2021,
+    "spo": "https://mstar-sustops-cdn-mainwebsite-s3.s3.amazonaws.com/docs/default-source/spos/salesforce-sustainable-bond-framework-second-party-opinion.pdf"
+  },
+  {
+    "id": "ford-2021",
+    "issuer": "Ford Motor Company and Ford Credit",
+    "type": "Corporate",
+    "sector": "Automotive",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://s205.q4cdn.com/882619693/files/doc_downloads/Sustainable-Financing-Framework_November_v17_FINAL_with-FWP-Legend.pdf",
+    "framework_year": 2021,
+    "spo": null
+  },
+  {
+    "id": "southern-company-2021",
+    "issuer": "Southern Company",
+    "type": "Corporate",
+    "sector": "Electric utility",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://s27.q4cdn.com/273397814/files/doc_downloads/Southern_Company_Sustainable_Financing_Framework_rev.pdf",
+    "framework_year": 2021,
+    "spo": "https://mstar-sustops-cdn-mainwebsite-s3.s3.amazonaws.com/docs/default-source/spos/southern-company-sustainable-financing-framework-second-party-opinion.pdf"
+  },
+  {
+    "id": "pge-2023",
+    "issuer": "PG&E Corporation / Pacific Gas and Electric",
+    "type": "Corporate",
+    "sector": "Electric utility",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://s21.q4cdn.com/673114418/files/doc_downloads/2023/03/pg-e-sustainable-finance-framework-2023-03-06-_final.pdf",
+    "framework_year": 2023,
+    "spo": "https://s21.q4cdn.com/673114418/files/doc_downloads/2023/03/pg-e_spo-report_uop_2023mar06_1.pdf"
+  },
+  {
+    "id": "edison-international-2021",
+    "issuer": "Edison International / Southern California Edison",
+    "type": "Corporate",
+    "sector": "Electric utility",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://www.edison.com/_gallery/get_file/?file_id=6384eba5b3aed3130020113f&file_ext=.pdf&page_id=",
+    "framework_year": 2021,
+    "spo": "https://www.edison.com/_gallery/get_file/?file_id=634a12b68ed7df0e03e0e42b&ir=1&file_ext=.pdf"
+  },
+  {
+    "id": "wells-fargo-2021",
+    "issuer": "Wells Fargo",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "US",
+    "lens": "New York and US",
+    "framework": "https://www.wellsfargo.com/assets/pdf/about/corporate-responsibility/sustainability-bond-framework.pdf",
+    "framework_year": 2021,
+    "spo": "https://www.wellsfargo.com/assets/pdf/about/corporate-responsibility/sustainability-bond-opinion.pdf"
+  },
+  {
+    "id": "brookfield-renewable-2024",
+    "issuer": "Brookfield Renewable",
+    "type": "Corporate",
+    "sector": "Renewable power",
+    "country": "Canada",
+    "lens": "New York and US",
+    "framework": "https://bep.brookfield.com/sites/brookfield-bep-v2/files/Brookfield-BEP-IR-V2/responsibility/brookfield-renewable-green-financing-framework-2024.pdf",
+    "framework_year": 2024,
+    "spo": "https://bep.brookfield.com/sites/brookfield-bep-v2/files/Brookfield-BEP-IR-V2/responsibility/brookfield-renewable-green-financing-framework-spo-report-2024.pdf"
+  }
+]

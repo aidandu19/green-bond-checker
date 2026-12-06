@@ -1,0 +1,254 @@
+[
+  {
+    "id": "kingdom-of-saudi-arabia-2024",
+    "issuer": "Kingdom of Saudi Arabia",
+    "type": "Sovereign",
+    "sector": "Sovereign",
+    "country": "Saudi Arabia",
+    "lens": "In the news",
+    "framework": "https://www.ndmc.gov.sa/documents/d/national-debt-management-center/khuzama-final-pdf",
+    "framework_year": 2024,
+    "spo": "https://www.ndmc.gov.sa/documents/d/national-debt-management-center/second-party-opinion-government-of-saudi-arabia-march-2024-pdf",
+    "news": {
+      "headline": "The Gulf's Green Rush: Financing the Future, or Just Repainting It?",
+      "publisher": "Arab Gulf States Institute in Washington",
+      "date": "2026-02-10",
+      "url": "https://agsi.org/analysis/the-gulfs-green-rush-financing-the-future-or-just-repainting-it/",
+      "summary": "The analysis discussed Saudi Arabia's debut sovereign green bond and argued that Gulf green issuance tends to track oil prices, suggesting issuers may still treat green finance as optional rather than central to capital allocation."
+    }
+  },
+  {
+    "id": "brazil-2023",
+    "issuer": "Federative Republic of Brazil",
+    "type": "Sovereign",
+    "sector": "Sovereign",
+    "country": "Brazil",
+    "lens": "In the news",
+    "framework": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/49628_1540099/Arcabouco%20Ingles%20v1.pdf",
+    "framework_year": 2023,
+    "spo": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/47789_1505517/anexos/21060_1484718/Federative%20Republic%20of%20Brazil%20Sustainable%20Bond%20Second%20Party%20Opinion%202023%5B53%5D.pdf",
+    "news": {
+      "headline": "In Brazil, a fight over offshore drilling tests Lula's climate ambitions",
+      "publisher": "Al Jazeera",
+      "date": "2025-06-17",
+      "url": "https://www.aljazeera.com/news/2025/6/17/in-brazil-a-fight-over-offshore-drilling-tests-lulas-climate-ambitions",
+      "summary": "The report covered critics who said the government's auction of oil blocks, including near the mouth of the Amazon, sat uneasily with Brazil's climate commitments ahead of COP30."
+    }
+  },
+  {
+    "id": "masdar-2023",
+    "issuer": "Abu Dhabi Future Energy Company (Masdar)",
+    "type": "Corporate",
+    "sector": "Renewable energy",
+    "country": "United Arab Emirates",
+    "lens": "In the news",
+    "framework": "https://masdar.ae/-/media/Corporate/Downloads/Investors/Masdar%20Green%20Finance%202023.pdf",
+    "framework_year": 2023,
+    "spo": "https://masdar.ae/ar/-/media/corporate%20revamp/downloads/investors/assessment-abu-dhabi-future-energy-company-pjsc-masdar.pdf",
+    "news": {
+      "headline": "Masdar - green flagship or soiled by oil? UAE's clean energy pioneer faces COP28 spotlight",
+      "publisher": "Recharge",
+      "date": "2023-01-26",
+      "url": "https://www.rechargenews.com/news/2-1-1393363",
+      "summary": "Recharge examined scrutiny of Masdar as its chairman faced criticism over also leading ADNOC and presiding over COP28, while the company argued its renewables record makes it a force for climate good."
+    }
+  },
+  {
+    "id": "poland-2025",
+    "issuer": "Republic of Poland",
+    "type": "Sovereign",
+    "sector": "Sovereign",
+    "country": "Poland",
+    "lens": "In the news",
+    "framework": "https://www.gov.pl/attachment/ca3a00e7-e7bf-41fc-a357-83310f7cb257",
+    "framework_year": 2025,
+    "spo": "https://www.gov.pl/attachment/d296fe15-e9a0-4e69-8628-b579a2692917",
+    "news": {
+      "headline": "Has HSBC Accidentally Backed a \u00a3600 Million 'Green' Scheme to Boost Poland's Coal?",
+      "publisher": "DeSmog",
+      "date": "2016-12-20",
+      "url": "https://www.desmog.com/2016/12/20/has-hsbc-accidentally-backed-600-million-green-scheme-boost-poland-coal",
+      "summary": "DeSmog questioned whether proceeds of Poland's first sovereign green bond could end up supporting a domestic energy sector still largely reliant on coal."
+    }
+  },
+  {
+    "id": "mexico-2020",
+    "issuer": "United Mexican States",
+    "type": "Sovereign",
+    "sector": "Sovereign",
+    "country": "Mexico",
+    "lens": "In the news",
+    "framework": "https://www.finanzaspublicas.hacienda.gob.mx/work/models/Finanzas_Publicas/docs/ori/Espanol/SDG/UMS-SDG_Sustainable_Bond_Framework.pdf",
+    "framework_year": 2020,
+    "spo": "https://www.finanzaspublicas.hacienda.gob.mx/work/models/Finanzas_Publicas/docs/ori/Espanol/SDG/2021_VigeoEiris_SPO_SHCP.pdf",
+    "news": {
+      "headline": "Mexico's ESG Bond Has Skeptics Questioning Do-Good Bona Fides",
+      "publisher": "Bloomberg",
+      "date": "2020-12-14",
+      "url": "https://www.bloomberg.com/news/articles/2020-12-14/as-esg-tests-new-frontiers-mexico-s-bond-sale-raises-concerns",
+      "summary": "Bloomberg reported that skeptics questioned whether Mexico's SDG bond would genuinely advance social and environmental goals, citing greenwashing risk as issuance grows from countries with weaker controls."
+    }
+  },
+  {
+    "id": "neste-2024",
+    "issuer": "Neste Oyj",
+    "type": "Corporate",
+    "sector": "Renewable fuels",
+    "country": "Finland",
+    "lens": "In the news",
+    "framework": "https://www.neste.com/files/pdf/7HhFnc8wCZ4wCbKmroWeAd-Neste_Green_Finance_Framework_2024.pdf",
+    "framework_year": 2024,
+    "spo": null,
+    "news": {
+      "headline": "Top green jet fuel producer linked to suspect waste-oil supply chain",
+      "publisher": "Climate Home News",
+      "date": "2026-03-23",
+      "url": "https://www.climatechangenews.com/2026/03/23/top-green-jet-fuel-producer-linked-to-suspect-waste-oil-supply-chain/",
+      "summary": "Climate Home News and SVT reported that Neste's largest Malaysian used-cooking-oil supplier accepted fresh palm oil during a waste-oil collection drive, raising questions about the waste-based feedstock claims behind its fuels."
+    }
+  },
+  {
+    "id": "state-bank-of-india-2017",
+    "issuer": "State Bank of India",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "India",
+    "lens": "In the news",
+    "framework": "https://sbi.co.in/documents/17836/24259/Green+Bond+Framework.pdf",
+    "framework_year": 2017,
+    "spo": null,
+    "news": {
+      "headline": "Green bond comment January 2021: Carmichael coal mine furore heralds next wave of market evolution",
+      "publisher": "Environmental Finance",
+      "date": "2020-12-31",
+      "url": "https://www.environmental-finance.com/content/analysis/green-bond-comment-january-2021-carmichael-coal-mine-furore-heralds-next-wave-of-market-evolution.html",
+      "summary": "The commentary described green bond investors, some of whom divested, pressing SBI over a potential loan to Adani's Carmichael coal mine, and argued their pushback had limited influence on the bank."
+    }
+  },
+  {
+    "id": "mufg-2024",
+    "issuer": "Mitsubishi UFJ Financial Group",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "Japan",
+    "lens": "In the news",
+    "framework": "https://www.mufg.jp/dam/ir/fixed_income/greenbond/pdf/fw202407_en.pdf",
+    "framework_year": 2024,
+    "spo": "https://www.mufg.jp/dam/ir/fixed_income/greenbond/pdf/opinion202407_en.pdf",
+    "news": {
+      "headline": "Shareholders send MUFG a stark climate warning",
+      "publisher": "BankTrack (350.org Japan, Kiko Network, Market Forces, RAN)",
+      "date": "2021-06-29",
+      "url": "https://www.banktrack.org/article/shareholders_send_mufg_a_stark_climate_warning",
+      "summary": "The NGOs said MUFG's net zero pledge lacked near-term targets, full financed-emissions reporting, a complete coal exit and broad limits on oil, gas and deforestation financing."
+    }
+  },
+  {
+    "id": "mizuho-2025",
+    "issuer": "Mizuho Financial Group",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "Japan",
+    "lens": "In the news",
+    "framework": "https://www.banktrack.org/download/green_bond_framework_3",
+    "framework_year": 2025,
+    "spo": null,
+    "news": {
+      "headline": "Environmental shareholder activism comes to Japan as Mizuho faces climate resolution",
+      "publisher": "Reuters (via Investing.com)",
+      "date": "2020-06-22",
+      "url": "https://www.investing.com/news/stock-market-news/environmental-shareholder-activism-comes-to-japan-as-mizuho-faces-climate-resolution-2208260",
+      "summary": "Reuters reported that Mizuho shareholders would vote on Japan's first climate resolution, which pressed the bank to curb coal project lending and had backing from proxy advisers and pension funds."
+    }
+  },
+  {
+    "id": "cez-2024",
+    "issuer": "CEZ Group",
+    "type": "Corporate",
+    "sector": "Utilities",
+    "country": "Czech Republic",
+    "lens": "In the news",
+    "framework": "https://cez.cz/webpublic/file/edee/2024/05/cez_framework_25.04_final.pdf",
+    "framework_year": 2024,
+    "spo": "https://www.iss-corporate.com/file/documents/spo/spo-20240510-CEZ.pdf",
+    "news": {
+      "headline": "Green Deal or greenwashing? Activists highlight problematic sponsors of major summit",
+      "publisher": "Greenpeace Czech Republic",
+      "date": "2023-09-26",
+      "url": "https://www.greenpeace.org/czech/tiskova-zprava/19443/green-deal-or-greenwashing-activists-highlight-problematic-sponsors-of-major-summit/",
+      "summary": "Greenpeace argued that CEZ's plan to keep the Bilina coal mine running to 2035 or later contradicted its environmentally friendly self-image, calling this greenwashing."
+    }
+  },
+  {
+    "id": "societe-generale-2026",
+    "issuer": "Societe Generale",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "France",
+    "lens": "In the news",
+    "framework": "https://www.societegenerale.com/sites/default/files/documents/2026-04/sustainable-financing-framework-2026.pdf",
+    "framework_year": 2026,
+    "spo": "https://www.societegenerale.com/sites/default/files/documents/2026-04/iss-corporate-second-party-opinion-2026.pdf",
+    "news": {
+      "headline": "Shale gas: three French banks finance a gas project in Texas that harms the climate",
+      "publisher": "Disclose",
+      "date": "2023-04-27",
+      "url": "https://disclose.ngo/en/article/shale-gas-three-french-banks-finance-a-gas-project-in-texas-that-harms-the-climate",
+      "summary": "Disclose reported that Societe Generale was linked to financing the Corpus Christi LNG expansion despite a policy excluding new North American LNG projects, and that the bank declined to answer specific questions."
+    }
+  },
+  {
+    "id": "santander-2019",
+    "issuer": "Banco Santander",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "Spain",
+    "lens": "In the news",
+    "framework": "https://www.santander.com/content/dam/santander-com/en/contenido-paginas/nuestro-compromiso/financiaci%C3%B3n-de-proyectos-sostenibles/do-Santander-Green-Bond-Framework-en.pdf",
+    "framework_year": 2019,
+    "spo": null,
+    "news": {
+      "headline": "Santander backed major South American deforester Cresud despite net zero pledge",
+      "publisher": "Global Witness (republished by BankTrack)",
+      "date": "2025-05-15",
+      "url": "https://www.banktrack.org/article/santander_backed_major_south_american_deforester_cresud_despite_net_zero_pledge",
+      "summary": "Global Witness said Santander helped arrange about $1.3 billion for agribusiness group Cresud, which it linked to large-scale forest clearance, after the bank adopted deforestation and net zero commitments; Santander disputed aspects of the findings."
+    }
+  },
+  {
+    "id": "credit-agricole-2023",
+    "issuer": "Credit Agricole Group",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "France",
+    "lens": "In the news",
+    "framework": "https://www.credit-agricole.com/pdfPreview/200345",
+    "framework_year": 2023,
+    "spo": "https://www.iss-corporate.com/file/documents/spo/spo-%2020231117_Credit%20Agricole_UOP.pdf",
+    "news": {
+      "headline": "Climate Pledges Haven't Stopped These European Banks From Financing LNG",
+      "publisher": "DeSmog",
+      "date": "2024-06-12",
+      "url": "https://www.desmog.com/2024/06/12/climate-pledges-havent-stopped-these-european-banks-from-financing-lng",
+      "summary": "DeSmog listed Credit Agricole among financiers of Germany's Stade LNG terminal, noting this came despite the bank being praised for exiting other LNG projects."
+    }
+  },
+  {
+    "id": "sumitomo-mitsui-financial-group-2022",
+    "issuer": "Sumitomo Mitsui Financial Group / SMBC",
+    "type": "Financial",
+    "sector": "Banking",
+    "country": "Japan",
+    "lens": "In the news",
+    "framework": "https://www.smfg.co.jp/english/sustainability/materiality/environment/procurement/pdf/green_finance_framework_2022.pdf",
+    "framework_year": 2022,
+    "spo": "https://www.smfg.co.jp/sustainability/materiality/environment/procurement/pdf/framework_opinion_2022.pdf",
+    "news": {
+      "headline": "Shareholders urge Japanese companies to take urgent climate action",
+      "publisher": "BankTrack (350.org Japan, FoE Japan, Kiko Network, Market Forces, RAN)",
+      "date": "2022-06-29",
+      "url": "https://www.banktrack.org/article/shareholders_urge_japanese_companies_to_take_urgent_climate_action",
+      "summary": "The NGOs said investor support for a climate proposal at SMBC Group's AGM showed shareholders viewed the bank's net zero efforts as insufficient."
+    }
+  }
+]
