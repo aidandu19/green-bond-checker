@@ -2,6 +2,8 @@
 
 **Reads green bond frameworks the way a second-party-opinion reviewer does, at scale: 100 frameworks, 2,247 pages, twenty yes/no checks each against the ICMA Green Bond Principles. Every answer cites the page and sentence behind it, and code confirms the sentence is really in the PDF.**
 
+**Live explorer: [aidandu19.github.io/green-bond-checker](https://aidandu19.github.io/green-bond-checker/)**
+
 ![Tour of the explorer](docs/img/tour.gif)
 
 Green bond frameworks say what the money can fund. Investors are meant to read them; most rely on a second-party opinion the issuer paid for. This tool gives a fast, transparent first read and shows which frameworks deserve a second look, and why, with the quote to prove it.
