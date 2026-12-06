@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Green Bond Claim Checker</title><style>
+:root{--bg:#f3f5f1;--ink:#17201a;--muted:#617066;--line:#dde3dc;--g:#2f7a4a;--a:#d39a21;--r:#b9402e;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,-apple-system,Segoe UI,sans-serif}
+header{padding:30px 34px 6px}h1{margin:0;font-size:25px}.sub{color:var(--muted);max-width:860px;margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:18px;padding:18px 34px 34px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+h2{font-size:17px;margin:0}.tag{color:var(--muted);font-size:12px}
+.big{font-size:34px;font-weight:700;line-height:1}.big small{font-size:12px;color:var(--muted);font-weight:500;display:block;text-align:right}
+.badge{display:inline-block;padding:3px 10px;border-radius:999px;color:#fff;font-size:12px;font-weight:600;margin-top:10px}
+.row{display:grid;grid-template-columns:170px 1fr 38px;align-items:center;gap:8px;margin:7px 0;font-size:12.5px}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%}
+h3{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:16px 0 6px}
+ul{margin:0;padding-left:18px}li{margin:3px 0}.p{color:var(--muted);font-variant-numeric:tabular-nums}
+footer{color:var(--muted);font-size:12px;padding:0 34px 30px}
+</style></head><body><header><h1>Green Bond Claim Checker</h1>
+<div class="sub">Each framework is read against the four core components of the ICMA Green Bond Principles, the two key recommendations, and three common greenwashing risks. The model answers twenty yes/no questions; the scores and the risk level come from fixed rules in code.</div>
+<div class="sub" style="font-size:12px;margin-top:8px">Backend: claude (claude-sonnet-5-5)</div></header>
+<div class="grid"><div class="card"><div class="top"><div><h2>Alphabet Inc.</h2>
+<div class="tag">Corporate · US · has second-party opinion</div>
+<span class="badge" style="background:var(--g)">greenwashing risk: low</span></div>
+<div class="big" style="color:var(--g)">86<small>ICMA alignment</small></div></div>
+<div class="row"><span>Use of proceeds</span><div class="bar"><i style="width:83%;background:var(--g)"></i></div><span class="p">83%</span></div><div class="row"><span>Project selection</span><div class="bar"><i style="width:78%;background:var(--a)"></i></div><span class="p">78%</span></div><div class="row"><span>Management of proceeds</span><div class="bar"><i style="width:100%;background:var(--g)"></i></div><span class="p">100%</span></div><div class="row"><span>Reporting</span><div class="bar"><i style="width:86%;background:var(--g)"></i></div><span class="p">86%</span></div><div class="row"><span>External review</span><div class="bar"><i style="width:100%;background:var(--g)"></i></div><span class="p">100%</span></div><h3>Risk flags</h3><ul><li>None found</li></ul>
+<h3>Missing</h3><ul><li>An exclusion list closes the obvious loopholes. <span class='p'>(uop_exclusions, p=0.06)</span></li><li>A green project can still do local harm. <span class='p'>(pes_es_risk, p=0.08)</span></li><li>Impact numbers without method can&#x27;t be compared. <span class='p'>(rep_methodology, p=0.07)</span></li></ul>
+<h3>Unclear, read it yourself</h3><ul><li>None</li></ul></div><div class="card"><div class="top"><div><h2>Republic of Kenya</h2>
+<div class="tag">Sovereign · Africa</div>
+<span class="badge" style="background:var(--g)">greenwashing risk: low</span></div>
+<div class="big" style="color:var(--g)">84<small>ICMA alignment</small></div></div>
+<div class="row"><span>Use of proceeds</span><div class="bar"><i style="width:58%;background:var(--a)"></i></div><span class="p">58%</span></div><div class="row"><span>Project selection</span><div class="bar"><i style="width:100%;background:var(--g)"></i></div><span class="p">100%</span></div><div class="row"><span>Management of proceeds</span><div class="bar"><i style="width:83%;background:var(--g)"></i></div><span class="p">83%</span></div><div class="row"><span>Reporting</span><div class="bar"><i style="width:100%;background:var(--g)"></i></div><span class="p">100%</span></div><div class="row"><span>External review</span><div class="bar"><i style="width:100%;background:var(--g)"></i></div><span class="p">100%</span></div><h3>Risk flags</h3><ul><li>None found</li></ul>
+<h3>Missing</h3><ul><li>Thresholds are what separate a deep green project from a light one. <span class='p'>(uop_eligibility_criteria, p=0.20)</span></li><li>An exclusion list closes the obvious loopholes. <span class='p'>(uop_exclusions, p=0.08)</span></li></ul>
+<h3>Unclear, read it yourself</h3><ul><li>Self-reported allocation is hard to rely on. <span class='p'>(mop_verification, p=0.60)</span></li></ul></div><div class="card"><div class="top"><div><h2>UK Government (green gilts)</h2>
+<div class="tag">Sovereign · Europe · has second-party opinion</div>
+<span class="badge" style="background:var(--a)">greenwashing risk: medium</span></div>
+<div class="big" style="color:var(--g)">89<small>ICMA alignment</small></div></div>
+<div class="row"><span>Use of proceeds</span><div class="bar"><i style="width:75%;background:var(--a)"></i></div><span class="p">75%</span></div><div class="row"><span>Project selection</span><div class="bar"><i style="width:100%;background:var(--g)"></i></div><span class="p">100%</span></div><div class="row"><span>Management of proceeds</span><div class="bar"><i style="width:100%;background:var(--g)"></i></div><span class="p">100%</span></div><div class="row"><span>Reporting</span><div class="bar"><i style="width:93%;background:var(--g)"></i></div><span class="p">93%</span></div><div class="row"><span>External review</span><div class="bar"><i style="width:83%;background:var(--g)"></i></div><span class="p">83%</span></div><h3>Risk flags</h3><ul><li>Tax expenditures are hard to trace and hard to measure. <span class='p'>(risk_general_budget, p=0.93)</span></li></ul>
+<h3>Missing</h3><ul><li>Thresholds are what separate a deep green project from a light one. <span class='p'>(uop_eligibility_criteria, p=0.12)</span></li></ul>
+<h3>Unclear, read it yourself</h3><ul><li>Impact numbers without method can&#x27;t be compared. <span class='p'>(rep_methodology, p=0.60)</span></li><li>Taxonomy alignment makes the green claim checkable. <span class='p'>(ext_taxonomy, p=0.50)</span></li></ul></div></div>
+<footer>Sources: issuer frameworks and second-party opinions as published. Research demo, not investment advice.</footer></body></html>

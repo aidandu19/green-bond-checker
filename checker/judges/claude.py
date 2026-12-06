@@ -55,7 +55,8 @@ class ClaudeJudge:
         if resp.get("is_error"):
             raise RuntimeError(f"claude CLI failed: {resp.get('result')}")
         u = resp.get("usage", {})
-        return resp["result"], u.get("input_tokens", 0), u.get("output_tokens", 0)
+        tin = u.get("input_tokens", 0) + u.get("cache_creation_input_tokens", 0) + u.get("cache_read_input_tokens", 0)
+        return resp["result"], tin, u.get("output_tokens", 0)
 
     def judge(self, state: dict, checks=CHECKS) -> Judgement:
         p = self.prompt(state, checks)
@@ -70,6 +71,7 @@ class ClaudeJudge:
         if missing:
             raise RuntimeError(f"Claude skipped checks: {sorted(missing)}")
         pin, pout = PRICES.get(self.model, (0, 0))
+        # Through the CLI the run is billed to a subscription, so cost is an estimate at API list prices.
         return Judgement(backend="claude", model=self.model, answers=answers, seconds=dt,
                          input_tokens=tin, output_tokens=tout, cost_usd=(tin * pin + tout * pout) / 1e6,
                          raw={"text": text})

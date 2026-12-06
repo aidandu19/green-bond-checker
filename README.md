@@ -4,7 +4,15 @@
 
 Why it matters: green bond issuance runs to hundreds of billions a year, and every deal comes with a framework that investors are meant to read and few have time to. Second-party opinions are paid for by the issuer. A fast, transparent first read lets an investor see in a minute which frameworks are thin on reporting, vague on use of proceeds, or quietly fund gas.
 
-> Status: corpus, checks, scoring and both model backends are built and tested. The first live run waits on API keys, so no results are published yet.
+![Scorecards for Alphabet, Kenya and the UK](docs/img/scorecards.png)
+
+## First results (Claude backend, Dec 2026)
+
+- **All three frameworks score 84 to 89 on ICMA alignment**, which matches the market's view that they are mainstream, well-structured frameworks. The useful output is the gaps.
+- **Agrees with the paid reviewer on the UK.** The checker flags that the UK framework sets no measurable eligibility thresholds. The UK's second-party opinion makes the same point about energy efficiency ("there is not a specific savings threshold"). It also flags that proceeds can fund tax reliefs and subsidies, which sets the UK's greenwashing risk to medium.
+- **Disagrees with the paid reviewer on Alphabet.** The checker finds no description of how environmental and social risks of funded projects are managed in the framework. Sustainalytics calls Alphabet "well positioned" on those risks, but that judgment rests on company-wide policies rather than the framework text. Both can be right, and that's exactly the distinction an investor should see.
+- **Kenya's** gaps are the absence of measurable thresholds and of an exclusion list.
+- **Stable.** A repeat run gave the same gaps and flags, with alignment scores moving by at most 2 points.
 
 ## What it checks
 
