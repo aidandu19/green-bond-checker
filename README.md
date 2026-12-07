@@ -23,6 +23,21 @@ Green bond frameworks say what the money can fund. Investors are meant to read t
 
 Every flag says what the framework text allows, with the page. None of it is a finding that a bond is greenwashing: frameworks set rules, and what was financed is in the allocation reports.
 
+## Promise vs Spend (new)
+
+**[Live page: aidandu19.github.io/green-bond-checker/spend.html](https://aidandu19.github.io/green-bond-checker/spend.html)**
+
+A framework says what the money *can* fund. The allocation report says what it *did* fund. For 18 issuers already scored here, the latest allocation report was read and scored on seven fixed rules (amounts by category, unallocated balance, refinancing share, impact numbers, an external check on allocation, report age, and whether spend can be traced to projects). Promise is the framework's ICMA alignment; the gap between the two is the headline.
+
+- **Pools, not projects.** 65% of Barclays' reported green allocation is a pool of existing mortgages on efficient homes. JPMorgan and Citi also match bonds to loan pools, so money can't be traced to a new project.
+- **Green money at refineries.** Repsol's 2017 green bond went 65% to efficiency upgrades at refining and chemical plants. The latest report is from 2020.
+- **One broad line, no outside check.** Saudi Arabia's euro green bond put 75% into one land-use category through budget programmes, 62% of it operating spend, with no impact numbers and no independent verification.
+- **Mostly paying for the past.** Adani Green (100%), Germany (97%, by design), Saudi Arabia (69%) and PG&E (60%) refinanced more than half.
+- **No report at all.** Egypt, whose framework scores highest on promise in this set (96), and Amazon publish no allocation report for their bonds.
+- **Who shows their work.** Ørsted, Verizon, Brazil and Orlen score 85 on spend. Orlen, an oil refiner, publishes a clean renewables-only report with KPMG assurance of allocation and impact.
+
+Rules: [`checker/spend.py`](checker/spend.py). Data: [`data/allocation/reports.json`](data/allocation/reports.json). Quotes are re-checked against the PDF text by [`scripts/verify_allocation.py`](scripts/verify_allocation.py).
+
 ## The explorer
 
 `site/index.html` is one static file. Four lenses (New York and US, in the news, South Africa and Africa, global benchmarks), a risk map, filters, a "read these first" list, and a scorecard for each issuer with ICMA component bars, every flag and gap with its quote and a link to the exact PDF page, the second-party opinion where one exists, and for news-lens issuers the article that put them there. The method page lists every check and every framework that was found but not scored, with the reason.
