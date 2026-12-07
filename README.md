@@ -4,6 +4,12 @@
 
 **Live explorer: [aidandu19.github.io/green-bond-checker](https://aidandu19.github.io/green-bond-checker/)**
 
+## Launch film
+
+[![55-second launch film, click for the version with sound](docs/media/launch.gif)](docs/media/launch.mp4)
+
+**Why I built it.** Every green bond promises to fund something green, but most investors never read the framework and rely on a review the issuer paid for. I wanted to see which green investments really go to good causes, and which are greenwashing.
+
 ![Tour of the explorer](docs/img/tour.gif)
 
 Green bond frameworks say what the money can fund. Investors are meant to read them; most rely on a second-party opinion the issuer paid for. This tool gives a fast, transparent first read and shows which frameworks deserve a second look, and why, with the quote to prove it.
