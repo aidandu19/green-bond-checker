@@ -19,7 +19,7 @@ SPOs are written by professional reviewers about the same documents. Agreement w
 An African sovereign, a G7 sovereign and a US tech company. If the same twenty questions give sensible answers across all three, the checks are general enough.
 
 ## 7. Lenses, not one ranking
-A single leaderboard of 85 frameworks invites the wrong comparison: a Japanese transition bond and a Visa sustainability bond are not peers. The explorer groups issuers into four lenses a reader actually asks about (New York and US, in the news, South Africa and Africa, global benchmarks) and ranks within each.
+A single leaderboard of 100 frameworks invites the wrong comparison: a Japanese transition bond and a Visa sustainability bond are not peers. The explorer groups issuers into four lenses a reader actually asks about (New York and US, in the news, South Africa and Africa, global benchmarks) and ranks within each.
 
 ## 8. "Flag", never "greenwashing"
 The page says a framework allows something investors usually question, with the quote. It never says an issuer is greenwashing. Frameworks set rules; what was financed is in the allocation reports.

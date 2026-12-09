@@ -8,11 +8,9 @@
 
 [![55-second launch film, click for the version with sound](docs/media/launch.gif)](docs/media/launch.mp4)
 
-**Why I built it.** Every green bond promises to fund something green, but most investors never read the framework and rely on a review the issuer paid for. I wanted to see which green investments really go to good causes, and which are greenwashing.
+**Why I built it.** Every green bond comes with a framework that says what the money can fund. Investors are meant to read it, but most rely on a second-party opinion the issuer paid for. I wanted a fast, transparent first read that shows which frameworks deserve a second look, and why, with the quote to prove it.
 
 ![Tour of the explorer](docs/img/tour.gif)
-
-Green bond frameworks say what the money can fund. Investors are meant to read them; most rely on a second-party opinion the issuer paid for. This tool gives a fast, transparent first read and shows which frameworks deserve a second look, and why, with the quote to prove it.
 
 ## Findings (Dec 2026, Claude backend)
 
@@ -65,6 +63,6 @@ python3 -m checker.batch --workers 4     # fetch, read and score every framework
 python3 -m checker.explorer              # writes site/index.html
 ```
 
-Read next: [docs/DESIGN.md](docs/DESIGN.md), [docs/ITERATION_LOG.md](docs/ITERATION_LOG.md), [docs/TALK_TRACK.md](docs/TALK_TRACK.md).
+Read next: [docs/DESIGN.md](docs/DESIGN.md), [docs/ITERATION_LOG.md](docs/ITERATION_LOG.md), [docs/SUMMARY.md](docs/SUMMARY.md).
 
 Frameworks, opinions and articles are public documents from their publishers and are linked, not redistributed. Research demo by Aidan Du Preez, not investment advice.
